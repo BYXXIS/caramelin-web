@@ -1,0 +1,9 @@
+{
+  "name": "caramelin-catalogo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Catálogo público Caramelin con pedidos por WhatsApp",
+  "scripts": {
+    "start": "npx serve ."
+  }
+}

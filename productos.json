@@ -1,0 +1,3101 @@
+[
+  {
+    "id": "nuevo-064",
+    "name": "vitrina acrilica de 4 niveles",
+    "category": "Hogar y otros",
+    "description": "",
+    "unitPrice": 35,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 33
+      }
+    ],
+    "priceNote": "",
+    "image": "assets/products/nuevos/nuevo-064-1.jpg",
+    "secondImage": "assets/products/nuevos/nuevo-064-2.webp"
+  },
+  {
+    "id": "nuevo-063",
+    "name": "vitrina acrilica de 3 niveles",
+    "category": "Hogar y otros",
+    "description": "",
+    "unitPrice": 32,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 30
+      }
+    ],
+    "priceNote": "",
+    "image": "assets/products/nuevos/nuevo-063-1.webp",
+    "secondImage": "assets/products/nuevos/nuevo-063-2.jpg"
+  },
+  {
+    "id": "nuevo-062",
+    "name": "marcadores Glitter de doble punta 24 colores",
+    "category": "Accesorios y moda",
+    "description": "",
+    "unitPrice": 11,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 10
+      }
+    ],
+    "priceNote": "",
+    "image": "assets/products/nuevos/nuevo-062-1.webp",
+    "secondImage": "assets/products/nuevos/nuevo-062-2.jpg"
+  },
+  {
+    "id": "nuevo-061",
+    "name": "lentes de natacion",
+    "category": "Accesorios y moda",
+    "description": "",
+    "unitPrice": 3,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 2
+      }
+    ],
+    "priceNote": "",
+    "image": "assets/products/nuevos/nuevo-061-1.webp",
+    "secondImage": null
+  },
+  {
+    "id": "nuevo-059",
+    "name": "LEGO Moto Deportiva |+470 Piezas",
+    "category": "Juguetes y colección",
+    "description": "",
+    "unitPrice": 46,
+    "tiers": [],
+    "priceNote": "",
+    "image": "assets/products/nuevos/nuevo-059-1.webp",
+    "secondImage": "assets/products/nuevos/nuevo-059-2.webp"
+  },
+  {
+    "id": "nuevo-058",
+    "name": "LEGO Moto Deportiva |+470 Piezas",
+    "category": "Juguetes y colección",
+    "description": "",
+    "unitPrice": 46,
+    "tiers": [],
+    "priceNote": "",
+    "image": "assets/products/nuevos/nuevo-058-1.jpg",
+    "secondImage": "assets/products/nuevos/nuevo-058-2.webp"
+  },
+  {
+    "id": "nuevo-056",
+    "name": "Peluche Jesús",
+    "category": "Juguetes y colección",
+    "description": "Peluche Jesús que Respira y Transmite Paz Luz, Sonidos y Movimiento",
+    "unitPrice": 37,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 35
+      }
+    ],
+    "priceNote": "",
+    "image": "assets/products/nuevos/nuevo-056-1.jpg",
+    "secondImage": "assets/products/nuevos/nuevo-056-2.jpg",
+    "active": false
+  },
+  {
+    "id": "nuevo-055",
+    "name": "auto deportivo rojo con control remoto",
+    "category": "Juguetes y colección",
+    "description": "",
+    "unitPrice": 55,
+    "tiers": [],
+    "priceNote": "",
+    "image": "assets/products/nuevos/nuevo-055-1.webp",
+    "secondImage": "assets/products/nuevos/nuevo-055-2.jpg"
+  },
+  {
+    "id": "nuevo-054",
+    "name": "Porsche Racing 386 Piezas Control Remoto",
+    "category": "Juguetes y colección",
+    "description": "Carro Armable Porsche Racing 386 Piezas Control Remoto",
+    "unitPrice": 55,
+    "tiers": [],
+    "priceNote": "",
+    "image": "assets/products/nuevos/nuevo-054-1.jpg",
+    "secondImage": "assets/products/nuevos/nuevo-054-2.webp"
+  },
+  {
+    "id": "nuevo-053",
+    "name": "Camioneta Lego, Control Remoto",
+    "category": "Juguetes y colección",
+    "description": "camioneta pick-up armable de bloques de construcción a control remoto, que parece corresponder al set Jiqile No. 70006 (\"Racing\", de 369 piezas)",
+    "unitPrice": 55,
+    "tiers": [],
+    "priceNote": "",
+    "image": "assets/products/nuevos/nuevo-053-1.webp",
+    "secondImage": "assets/products/nuevos/nuevo-053-2.webp"
+  },
+  {
+    "id": "ficha-4",
+    "name": "Colores profesionales · 260 piezas",
+    "category": "Papelería y K-pop",
+    "description": "",
+    "unitPrice": 95,
+    "tiers": [],
+    "priceNote": "",
+    "image": "assets/products/nuevos/ficha-4-1.png",
+    "secondImage": "assets/products/nuevos/ficha-4-2.jpg",
+    "page": 4,
+    "active": true
+  },
+  {
+    "id": "ficha-5",
+    "name": "Promo tinta Epson + 500 hojas A4",
+    "category": "Papelería y K-pop",
+    "description": "",
+    "unitPrice": 33,
+    "tiers": [],
+    "priceNote": "",
+    "image": "assets/products/nuevos/ficha-5-1.png",
+    "secondImage": null,
+    "page": 5
+  },
+  {
+    "id": "ficha-7",
+    "name": "Exhibidor de carros a escala",
+    "category": "Juguetes y colección",
+    "description": "",
+    "unitPrice": 34,
+    "tiers": [],
+    "priceNote": "",
+    "image": "assets/products/nuevos/ficha-7-1.jpg",
+    "secondImage": null,
+    "page": 7
+  },
+  {
+    "id": "ficha-8",
+    "name": "Cajita de velas navideñas · 4 piezas",
+    "category": "Hogar y otros",
+    "description": "",
+    "unitPrice": 7,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 5.5
+      }
+    ],
+    "priceNote": "",
+    "image": "assets/products/nuevos/ficha-8-1.webp",
+    "secondImage": null,
+    "page": 8
+  },
+  {
+    "id": "ficha-10",
+    "name": "Ganchitos Reno",
+    "category": "Accesorios y moda",
+    "description": "",
+    "unitPrice": 3.5,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 2.5
+      }
+    ],
+    "priceNote": "",
+    "image": "assets/products/nuevos/ficha-10-1.jpg",
+    "secondImage": "assets/products/nuevos/ficha-10-2.webp",
+    "page": 10
+  },
+  {
+    "id": "ficha-15",
+    "name": "Organizador acrílico · 5 niveles",
+    "category": "Hogar y otros",
+    "description": "",
+    "unitPrice": 12,
+    "tiers": [],
+    "priceNote": "",
+    "image": "assets/products/nuevos/ficha-15-1.png",
+    "secondImage": null,
+    "page": 15
+  },
+  {
+    "id": "ficha-16",
+    "name": "Disfraz de Chucky para mascota",
+    "category": "Mascotas",
+    "description": "",
+    "unitPrice": null,
+    "tiers": [],
+    "priceNote": "Precio por unidad: consultar.",
+    "image": "assets/products/nuevos/ficha-16-1.png",
+    "secondImage": null,
+    "page": 16
+  },
+  {
+    "id": "ficha-17",
+    "name": "Figura Goku · Dragon Ball",
+    "category": "Juguetes y colección",
+    "description": "",
+    "unitPrice": 52,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 50
+      }
+    ],
+    "priceNote": "Precio indicado en la ficha",
+    "image": "assets/products/product-017.jpg",
+    "secondImage": "assets/products/product-alt-017.jpg",
+    "page": 17,
+    "active": false
+  },
+  {
+    "id": "ficha-20",
+    "name": "Bicicleta deportiva armable",
+    "category": "Juguetes y colección",
+    "description": "",
+    "unitPrice": 12.5,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 11
+      }
+    ],
+    "priceNote": "",
+    "image": "assets/products/nuevos/ficha-20-1.webp",
+    "secondImage": "assets/products/nuevos/ficha-20-2.webp",
+    "page": 20
+  },
+  {
+    "id": "ficha-21",
+    "name": "Carritos Hot Wheels · colección",
+    "category": "Juguetes y colección",
+    "description": "",
+    "unitPrice": 7,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 6.5
+      }
+    ],
+    "priceNote": "",
+    "image": "assets/products/nuevos/ficha-21-1.png",
+    "secondImage": null,
+    "page": 21
+  },
+  {
+    "id": "ficha-25",
+    "name": "Alcancía mini market",
+    "category": "Hogar y otros",
+    "description": "",
+    "unitPrice": 14,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 12
+      }
+    ],
+    "priceNote": "",
+    "image": "assets/products/nuevos/ficha-25-1.jpg",
+    "secondImage": "assets/products/nuevos/ficha-25-2.jpg",
+    "page": 25
+  },
+  {
+    "id": "ficha-26",
+    "name": "Taza y vaso navideño",
+    "category": "Hogar y otros",
+    "description": "",
+    "unitPrice": null,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 7
+      }
+    ],
+    "priceNote": "Precio por unidad: consultar.",
+    "image": "assets/products/nuevos/ficha-26-1.png",
+    "secondImage": null,
+    "page": 26
+  },
+  {
+    "id": "ficha-27",
+    "name": "Mini bicicleta estática",
+    "category": "Juguetes y colección",
+    "description": "",
+    "unitPrice": 69,
+    "tiers": [],
+    "priceNote": "",
+    "image": "assets/products/nuevos/ficha-27-1.jpg",
+    "secondImage": null,
+    "page": 27
+  },
+  {
+    "id": "ficha-29",
+    "name": "Protector de auto · 49 × 106 cm",
+    "category": "Hogar y otros",
+    "description": "",
+    "unitPrice": 6.5,
+    "tiers": [],
+    "priceNote": "",
+    "image": "assets/products/nuevos/ficha-29-1.jpg",
+    "secondImage": "assets/products/nuevos/ficha-29-2.webp",
+    "page": 29
+  },
+  {
+    "id": "ficha-30",
+    "name": "Toallitas húmedas para mascota · 80 piezas",
+    "category": "Mascotas",
+    "description": "",
+    "unitPrice": 5.5,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 4
+      }
+    ],
+    "priceNote": "",
+    "image": "assets/products/nuevos/ficha-30-1.png",
+    "secondImage": null,
+    "page": 30
+  },
+  {
+    "id": "ficha-32",
+    "name": "Lámpara tulipán",
+    "category": "Hogar y otros",
+    "description": "",
+    "unitPrice": null,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 4.5
+      }
+    ],
+    "priceNote": "Precio por unidad: consultar.",
+    "image": "assets/products/nuevos/ficha-32-1.webp",
+    "secondImage": "assets/products/nuevos/ficha-32-2.jpg",
+    "page": 32
+  },
+  {
+    "id": "ficha-35",
+    "name": "Sombrero Luffy",
+    "category": "Accesorios y moda",
+    "description": "",
+    "unitPrice": 13,
+    "tiers": [],
+    "priceNote": "",
+    "image": "assets/products/nuevos/ficha-35-1.webp",
+    "secondImage": "assets/products/nuevos/ficha-35-2.jpg",
+    "page": 35
+  },
+  {
+    "id": "ficha-36",
+    "name": "Bolsa organizadora · juego de 4",
+    "category": "Accesorios y moda",
+    "description": "",
+    "unitPrice": 2.5,
+    "tiers": [],
+    "priceNote": "",
+    "image": "assets/products/nuevos/ficha-36-1.jpg",
+    "secondImage": "assets/products/nuevos/ficha-36-2.jpg",
+    "page": 36
+  },
+  {
+    "id": "ficha-37",
+    "name": "Organizador · 15 × 11 cm",
+    "category": "Hogar y otros",
+    "description": "",
+    "unitPrice": 3.5,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 2.5
+      }
+    ],
+    "priceNote": "",
+    "image": "assets/products/nuevos/ficha-37-1.jpg",
+    "secondImage": "assets/products/nuevos/ficha-37-2.jpg",
+    "page": 37
+  },
+  {
+    "id": "ficha-40",
+    "name": "Pashmina Mickey · 180 × 70 cm",
+    "category": "Accesorios y moda",
+    "description": "",
+    "unitPrice": 20,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 18.5
+      }
+    ],
+    "priceNote": "",
+    "image": "assets/products/nuevos/ficha-40-1.webp",
+    "secondImage": "assets/products/nuevos/ficha-40-2.jpg",
+    "page": 40
+  },
+  {
+    "id": "ficha-45",
+    "name": "Carterita brillante",
+    "category": "Accesorios y moda",
+    "description": "",
+    "unitPrice": 16,
+    "tiers": [],
+    "priceNote": "",
+    "image": "assets/products/nuevos/ficha-45-1.jpg",
+    "secondImage": "assets/products/nuevos/ficha-45-2.jpg",
+    "page": 45
+  },
+  {
+    "id": "ficha-46",
+    "name": "Cuenco elevado · 15 × 11 cm",
+    "category": "Mascotas",
+    "description": "",
+    "unitPrice": 4,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 3
+      }
+    ],
+    "priceNote": "",
+    "image": "assets/products/nuevos/ficha-46-1.jpg",
+    "secondImage": "assets/products/nuevos/ficha-46-2.jpg",
+    "page": 46
+  },
+  {
+    "id": "ficha-47",
+    "name": "Vincha globo Mickey y Minnie",
+    "category": "Accesorios y moda",
+    "description": "",
+    "unitPrice": null,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 1.2
+      }
+    ],
+    "priceNote": "Precio por unidad: consultar.",
+    "image": "assets/products/nuevos/ficha-47-1.jpg",
+    "secondImage": "assets/products/nuevos/ficha-47-2.jpg",
+    "page": 47
+  },
+  {
+    "id": "ficha-48",
+    "name": "Lámpara gatito",
+    "category": "Hogar y otros",
+    "description": "",
+    "unitPrice": 15,
+    "tiers": [
+      {
+        "minimum": 12,
+        "unitPrice": 13.5
+      }
+    ],
+    "priceNote": "",
+    "image": "assets/products/nuevos/ficha-48-1.webp",
+    "secondImage": "assets/products/nuevos/ficha-48-2.jpg",
+    "page": 48
+  },
+  {
+    "id": "ficha-49",
+    "name": "Juguete pollito",
+    "category": "Juguetes y colección",
+    "description": "",
+    "unitPrice": 5,
+    "tiers": [],
+    "priceNote": "",
+    "image": "assets/products/nuevos/ficha-49-1.webp",
+    "secondImage": "assets/products/nuevos/ficha-49-2.webp",
+    "page": 49
+  },
+  {
+    "id": "ficha-50",
+    "name": "Bolsa Snoopy · 40 × 30 cm",
+    "category": "Accesorios y moda",
+    "description": "",
+    "unitPrice": 17,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 15.9
+      }
+    ],
+    "priceNote": "",
+    "image": "assets/products/nuevos/ficha-50-1.png",
+    "secondImage": "assets/products/nuevos/ficha-50-2.webp",
+    "page": 50
+  },
+  {
+    "id": "ficha-51",
+    "name": "Soporte de sombrero · 56 × 30 cm",
+    "category": "Accesorios y moda",
+    "description": "",
+    "unitPrice": null,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 5
+      }
+    ],
+    "priceNote": "Precio por unidad: consultar.",
+    "image": "assets/products/nuevos/ficha-51-1.jpg",
+    "secondImage": "assets/products/nuevos/ficha-51-2.webp",
+    "page": 51
+  },
+  {
+    "id": "ficha-52",
+    "name": "Globo Chikawa · 60 × 45 cm",
+    "category": "Juguetes y colección",
+    "description": "",
+    "unitPrice": 5,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 3.5
+      }
+    ],
+    "priceNote": "",
+    "image": "assets/products/nuevos/ficha-52-1.jpg",
+    "secondImage": "assets/products/nuevos/ficha-52-2.jpg",
+    "page": 52
+  },
+  {
+    "id": "ficha-53",
+    "name": "Neceser Mickey / Stitch · 20 × 10 × 7 cm",
+    "category": "Hogar y otros",
+    "description": "",
+    "unitPrice": 13,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 11.5
+      }
+    ],
+    "priceNote": "",
+    "image": "assets/products/nuevos/ficha-53-1.jpg",
+    "secondImage": "assets/products/nuevos/ficha-53-2.png",
+    "page": 53
+  },
+  {
+    "id": "ficha-56",
+    "name": "Mochila Zoo",
+    "category": "Accesorios y moda",
+    "description": "",
+    "unitPrice": 35,
+    "tiers": [],
+    "priceNote": "",
+    "image": "assets/products/nuevos/ficha-56-1.png",
+    "secondImage": null,
+    "page": 56
+  },
+  {
+    "id": "ficha-57",
+    "name": "Pulidor de callos",
+    "category": "Belleza y cuidado",
+    "description": "",
+    "unitPrice": 8.5,
+    "tiers": [],
+    "priceNote": "",
+    "image": "assets/products/nuevos/ficha-57-1.jpg",
+    "secondImage": "assets/products/nuevos/ficha-57-2.webp",
+    "page": 57
+  },
+  {
+    "id": "ficha-58",
+    "name": "Tutsi pop gigante · 40 cm",
+    "category": "Juguetes y colección",
+    "description": "",
+    "unitPrice": null,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 4
+      }
+    ],
+    "priceNote": "Precio por unidad: consultar.",
+    "image": "assets/products/nuevos/ficha-58-1.jpg",
+    "secondImage": null,
+    "page": 58
+  },
+  {
+    "id": "ficha-59",
+    "name": "Protector de aluminio · 10 piezas",
+    "category": "Hogar y otros",
+    "description": "",
+    "unitPrice": 2,
+    "tiers": [],
+    "priceNote": "",
+    "image": "assets/products/nuevos/ficha-59-1.webp",
+    "secondImage": "assets/products/nuevos/ficha-59-2.jpg",
+    "page": 59
+  },
+  {
+    "id": "ficha-63",
+    "name": "Porta lapicero One Piece",
+    "category": "Papelería y K-pop",
+    "description": "",
+    "unitPrice": 30,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 26
+      }
+    ],
+    "priceNote": "",
+    "image": "assets/products/nuevos/ficha-63-1.png",
+    "secondImage": null,
+    "page": 63
+  },
+  {
+    "id": "ficha-65",
+    "name": "Soporte de aluminio",
+    "category": "Hogar y otros",
+    "description": "",
+    "unitPrice": null,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 3
+      },
+      {
+        "minimum": 12,
+        "unitPrice": 2.5
+      }
+    ],
+    "priceNote": "2 unidades: S/ 3.00 c/u · 12 unidades: S/ 2.50 c/u.",
+    "image": "assets/products/product-065.jpg",
+    "secondImage": "assets/products/product-alt-065.jpg",
+    "page": 65
+  },
+  {
+    "id": "ficha-66",
+    "name": "Gorro ruso",
+    "category": "Accesorios y moda",
+    "description": "",
+    "unitPrice": 9.5,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 8.5
+      }
+    ],
+    "priceNote": "Precio indicado en la ficha",
+    "image": "assets/products/product-066.jpg",
+    "secondImage": "assets/products/product-alt-066.jpg",
+    "page": 66
+  },
+  {
+    "id": "ficha-67",
+    "name": "Sellos Stitch y Sanrio · 60 piezas",
+    "category": "Papelería y K-pop",
+    "description": "",
+    "unitPrice": 19,
+    "tiers": [],
+    "priceNote": "Precio indicado en la ficha",
+    "image": "assets/products/product-067.jpg",
+    "secondImage": "assets/products/product-alt-067.jpg",
+    "page": 67
+  },
+  {
+    "id": "ficha-68",
+    "name": "Lapicero One Piece · tinta negra",
+    "category": "Papelería y K-pop",
+    "description": "",
+    "unitPrice": null,
+    "tiers": [
+      {
+        "minimum": 12,
+        "unitPrice": 1.5
+      }
+    ],
+    "priceNote": "Desde 12 unidades: S/ 1.50 c/u (12 por S/ 18.00).",
+    "image": "assets/products/product-068.jpg",
+    "secondImage": "assets/products/product-alt-068.jpg",
+    "page": 68
+  },
+  {
+    "id": "ficha-69",
+    "name": "Mochilas Zootopia · pareja",
+    "category": "Accesorios y moda",
+    "description": "",
+    "unitPrice": 59,
+    "tiers": [],
+    "priceNote": "Precio indicado en la ficha",
+    "image": "assets/products/product-069.jpg",
+    "secondImage": "assets/products/product-alt-069.jpg",
+    "page": 69
+  },
+  {
+    "id": "ficha-70",
+    "name": "Medias Snoopy · 5 pares",
+    "category": "Accesorios y moda",
+    "description": "",
+    "unitPrice": 17,
+    "tiers": [],
+    "priceNote": "Precio indicado en la ficha",
+    "image": "assets/products/product-070.jpg",
+    "secondImage": "assets/products/product-alt-070.jpg",
+    "page": 70
+  },
+  {
+    "id": "ficha-71",
+    "name": "Respirador para peluche",
+    "category": "Juguetes y colección",
+    "description": "",
+    "unitPrice": 12.5,
+    "tiers": [],
+    "priceNote": "Precio indicado en la ficha",
+    "image": "assets/products/product-071.jpg",
+    "secondImage": null,
+    "page": 71
+  },
+  {
+    "id": "ficha-73",
+    "name": "Termo con 2 tazas · 500 ml",
+    "category": "Hogar y otros",
+    "description": "",
+    "unitPrice": 9,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 8
+      }
+    ],
+    "priceNote": "Precio indicado en la ficha",
+    "image": "assets/products/product-073.jpg",
+    "secondImage": "assets/products/product-alt-073.jpg",
+    "page": 73
+  },
+  {
+    "id": "ficha-76",
+    "name": "Pulsera 7 chakras",
+    "category": "Accesorios y moda",
+    "description": "",
+    "unitPrice": 4.5,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 3.5
+      }
+    ],
+    "priceNote": "Precio indicado en la ficha",
+    "image": "assets/products/product-076.jpg",
+    "secondImage": null,
+    "page": 76
+  },
+  {
+    "id": "ficha-77",
+    "name": "Pelota interactiva",
+    "category": "Juguetes y colección",
+    "description": "",
+    "unitPrice": 7,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 5.5
+      }
+    ],
+    "priceNote": "",
+    "image": "assets/products/product-077.jpg",
+    "secondImage": "assets/products/product-alt-077.jpg",
+    "page": 77
+  },
+  {
+    "id": "ficha-78",
+    "name": "Cajita de medias deportivas",
+    "category": "Accesorios y moda",
+    "description": "",
+    "unitPrice": 13.5,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 12.5
+      }
+    ],
+    "priceNote": "Precio indicado en la ficha",
+    "image": "assets/products/product-078.jpg",
+    "secondImage": "assets/products/product-alt-078.jpg",
+    "page": 78
+  },
+  {
+    "id": "ficha-79",
+    "name": "Reloj con encendedor",
+    "category": "Accesorios y moda",
+    "description": "",
+    "unitPrice": 18,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 16
+      }
+    ],
+    "priceNote": "Precio indicado en la ficha",
+    "image": "assets/products/product-079.jpg",
+    "secondImage": "assets/products/product-alt-079.jpg",
+    "page": 79
+  },
+  {
+    "id": "ficha-80",
+    "name": "Cuaderno Snoopy / Chikawa · paquete de 4",
+    "category": "Papelería y K-pop",
+    "description": "",
+    "unitPrice": 43,
+    "tiers": [],
+    "priceNote": "Precio indicado en la ficha",
+    "image": "assets/products/product-080.jpg",
+    "secondImage": "assets/products/product-alt-080.jpg",
+    "page": 80
+  },
+  {
+    "id": "ficha-81",
+    "name": "Borrador de verduras",
+    "category": "Papelería y K-pop",
+    "description": "",
+    "unitPrice": 5,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 4.5
+      }
+    ],
+    "priceNote": "Precio indicado en la ficha",
+    "image": "assets/products/product-081.jpg",
+    "secondImage": "assets/products/product-alt-081.jpg",
+    "page": 81
+  },
+  {
+    "id": "ficha-82",
+    "name": "Corrector de postura",
+    "category": "Hogar y otros",
+    "description": "",
+    "unitPrice": 7,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 5.5
+      }
+    ],
+    "priceNote": "Precio indicado en la ficha",
+    "image": "assets/products/product-082.jpg",
+    "secondImage": null,
+    "page": 82
+  },
+  {
+    "id": "ficha-84",
+    "name": "Sombrero carnero",
+    "category": "Accesorios y moda",
+    "description": "",
+    "unitPrice": 5.5,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 4.5
+      }
+    ],
+    "priceNote": "Precio indicado en la ficha",
+    "image": "assets/products/product-084.jpg",
+    "secondImage": "assets/products/product-alt-084.jpg",
+    "page": 84
+  },
+  {
+    "id": "ficha-86",
+    "name": "Crema exfoliante de leche · 1 L",
+    "category": "Belleza y cuidado",
+    "description": "",
+    "unitPrice": 21,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 20
+      }
+    ],
+    "priceNote": "Precio indicado en la ficha",
+    "image": "assets/products/product-086.jpg",
+    "secondImage": "assets/products/product-alt-086.jpg",
+    "page": 86
+  },
+  {
+    "id": "ficha-87",
+    "name": "Medias deportivas unisex",
+    "category": "Accesorios y moda",
+    "description": "",
+    "unitPrice": null,
+    "tiers": [
+      {
+        "minimum": 12,
+        "unitPrice": 1.0416666666666667
+      }
+    ],
+    "priceNote": "Paquete de 12: S/ 12.50 en total.",
+    "image": "assets/products/product-087.jpg",
+    "secondImage": "assets/products/product-alt-087.jpg",
+    "page": 87
+  },
+  {
+    "id": "ficha-88",
+    "name": "Esfera Stitch · 10 cm",
+    "category": "Juguetes y colección",
+    "description": "",
+    "unitPrice": 17,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 15
+      }
+    ],
+    "priceNote": "Precio indicado en la ficha",
+    "image": "assets/products/product-088.jpg",
+    "secondImage": "assets/products/product-alt-088.jpg",
+    "page": 88
+  },
+  {
+    "id": "ficha-89",
+    "name": "Esfera Luffy One Piece · 10 cm",
+    "category": "Juguetes y colección",
+    "description": "",
+    "unitPrice": 17,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 15
+      }
+    ],
+    "priceNote": "Precio indicado en la ficha",
+    "image": "assets/products/product-089.jpg",
+    "secondImage": "assets/products/product-alt-089.jpg",
+    "page": 89
+  },
+  {
+    "id": "ficha-90",
+    "name": "Esfera Tanjiro y Nezuko Kamado · 10 cm",
+    "category": "Juguetes y colección",
+    "description": "",
+    "unitPrice": 17,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 15
+      }
+    ],
+    "priceNote": "Precio indicado en la ficha",
+    "image": "assets/products/product-090.jpg",
+    "secondImage": "assets/products/product-alt-090.jpg",
+    "page": 90
+  },
+  {
+    "id": "ficha-91",
+    "name": "Sopladora 48 W",
+    "category": "Hogar y otros",
+    "description": "",
+    "unitPrice": 39,
+    "tiers": [],
+    "priceNote": "Precio indicado en la ficha",
+    "image": "assets/products/product-091.jpg",
+    "secondImage": "assets/products/product-alt-091.jpg",
+    "page": 91
+  },
+  {
+    "id": "ficha-92",
+    "name": "Mini masajeador portátil",
+    "category": "Hogar y otros",
+    "description": "",
+    "unitPrice": 6,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 4
+      }
+    ],
+    "priceNote": "Precio indicado en la ficha",
+    "image": "assets/products/product-092.jpg",
+    "secondImage": "assets/products/product-alt-092.jpg",
+    "page": 92
+  },
+  {
+    "id": "ficha-93",
+    "name": "Bolsita NICE · 15 × 10.5 × 10 cm",
+    "category": "Hogar y otros",
+    "description": "",
+    "unitPrice": null,
+    "tiers": [
+      {
+        "minimum": 10,
+        "unitPrice": 2.25
+      }
+    ],
+    "priceNote": "Paquete de 10: S/ 22.50 en total.",
+    "image": "assets/products/product-093.jpg",
+    "secondImage": "assets/products/product-alt-093.jpg",
+    "page": 93
+  },
+  {
+    "id": "ficha-94",
+    "name": "Pantuflas · talla 36/37",
+    "category": "Accesorios y moda",
+    "description": "",
+    "unitPrice": 5,
+    "tiers": [],
+    "priceNote": "Precio indicado en la ficha",
+    "image": "assets/products/product-094.jpg",
+    "secondImage": "assets/products/product-alt-094.jpg",
+    "page": 94
+  },
+  {
+    "id": "ficha-95",
+    "name": "Monedero Renzo Costa",
+    "category": "Accesorios y moda",
+    "description": "",
+    "unitPrice": 10,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 8
+      }
+    ],
+    "priceNote": "Precio indicado en la ficha",
+    "image": "assets/products/product-095.jpg",
+    "secondImage": "assets/products/product-alt-095.jpg",
+    "page": 95
+  },
+  {
+    "id": "ficha-96",
+    "name": "Organizador de maquillaje",
+    "category": "Belleza y cuidado",
+    "description": "",
+    "unitPrice": 7.9,
+    "tiers": [],
+    "priceNote": "Precio indicado en la ficha",
+    "image": "assets/products/product-096.jpg",
+    "secondImage": "assets/products/product-alt-096.jpg",
+    "page": 96
+  },
+  {
+    "id": "ficha-97",
+    "name": "Trío de tazas · 350 ml",
+    "category": "Hogar y otros",
+    "description": "Surtido entre los tres modelos; no se escoge modelo.",
+    "unitPrice": 30.5,
+    "tiers": [],
+    "priceNote": "Precio indicado en la ficha",
+    "image": "assets/products/product-097.jpg",
+    "secondImage": "assets/products/product-alt-097.jpg",
+    "page": 97
+  },
+  {
+    "id": "ficha-98",
+    "name": "Secador de ropa",
+    "category": "Belleza y cuidado",
+    "description": "",
+    "unitPrice": 30,
+    "tiers": [],
+    "priceNote": "Precio indicado en la ficha",
+    "image": "assets/products/product-098.jpg",
+    "secondImage": "assets/products/product-alt-098.jpg",
+    "page": 98
+  },
+  {
+    "id": "ficha-99",
+    "name": "Kit de oído",
+    "category": "Hogar y otros",
+    "description": "",
+    "unitPrice": 2,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 1.5
+      }
+    ],
+    "priceNote": "Precio indicado en la ficha",
+    "image": "assets/products/product-099.jpg",
+    "secondImage": "assets/products/product-alt-099.jpg",
+    "page": 99
+  },
+  {
+    "id": "ficha-101",
+    "name": "Parche para limpieza facial · 24 piezas",
+    "category": "Belleza y cuidado",
+    "description": "",
+    "unitPrice": 6,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 4
+      }
+    ],
+    "priceNote": "Precio indicado en la ficha",
+    "image": "assets/products/product-101.jpg",
+    "secondImage": "assets/products/product-alt-101.jpg",
+    "page": 101
+  },
+  {
+    "id": "ficha-102",
+    "name": "Calefactor cuadrado",
+    "category": "Hogar y otros",
+    "description": "",
+    "unitPrice": 16,
+    "tiers": [],
+    "priceNote": "Precio indicado en la ficha",
+    "image": "assets/products/product-102.jpg",
+    "secondImage": "assets/products/product-alt-102.jpg",
+    "page": 102
+  },
+  {
+    "id": "ficha-103",
+    "name": "Rosas encapsuladas con luces",
+    "category": "Hogar y otros",
+    "description": "",
+    "unitPrice": 9,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 7
+      }
+    ],
+    "priceNote": "Precio indicado en la ficha",
+    "image": "assets/products/product-103.jpg",
+    "secondImage": "assets/products/product-alt-103.jpg",
+    "page": 103
+  },
+  {
+    "id": "ficha-105",
+    "name": "Bolso reutilizable · 45 × 11 × 35 cm",
+    "category": "Accesorios y moda",
+    "description": "18 soles la docena completa",
+    "unitPrice": 18,
+    "tiers": [],
+    "priceNote": "",
+    "image": "assets/products/product-105.jpg",
+    "secondImage": "assets/products/product-alt-105.jpg",
+    "page": 105
+  },
+  {
+    "id": "ficha-106",
+    "name": "Mini waflera corazón",
+    "category": "Hogar y otros",
+    "description": "",
+    "unitPrice": 17,
+    "tiers": [],
+    "priceNote": "Precio indicado en la ficha",
+    "image": "assets/products/product-106.jpg",
+    "secondImage": "assets/products/product-alt-106.jpg",
+    "page": 106
+  },
+  {
+    "id": "ficha-107",
+    "name": "Pelador de frutas y verduras",
+    "category": "Hogar y otros",
+    "description": "",
+    "unitPrice": 20,
+    "tiers": [],
+    "priceNote": "Precio indicado en la ficha",
+    "image": "assets/products/product-107.jpg",
+    "secondImage": "assets/products/product-alt-107.jpg",
+    "page": 107
+  },
+  {
+    "id": "ficha-108",
+    "name": "Panty efecto piel",
+    "category": "Accesorios y moda",
+    "description": "",
+    "unitPrice": 9,
+    "tiers": [],
+    "priceNote": "Precio indicado en la ficha",
+    "image": "assets/products/product-108.jpg",
+    "secondImage": "assets/products/product-alt-108.jpg",
+    "page": 108
+  },
+  {
+    "id": "ficha-109",
+    "name": "Juguete gatito recargable",
+    "category": "Juguetes y colección",
+    "description": "",
+    "unitPrice": 18,
+    "tiers": [],
+    "priceNote": "Precio indicado en la ficha",
+    "image": "assets/products/product-109.jpg",
+    "secondImage": "assets/products/product-alt-109.jpg",
+    "page": 109
+  },
+  {
+    "id": "ficha-110",
+    "name": "Stanley para mamá · 1 L",
+    "category": "Hogar y otros",
+    "description": "",
+    "unitPrice": 21,
+    "tiers": [],
+    "priceNote": "Precio indicado en la ficha",
+    "image": "assets/products/product-110.jpg",
+    "secondImage": "assets/products/product-alt-110.jpg",
+    "page": 110
+  },
+  {
+    "id": "ficha-111",
+    "name": "Polerón oversize",
+    "category": "Accesorios y moda",
+    "description": "",
+    "unitPrice": 24,
+    "tiers": [],
+    "priceNote": "Precio indicado en la ficha",
+    "image": "assets/products/product-111.jpg",
+    "secondImage": "assets/products/product-alt-111.jpg",
+    "page": 111
+  },
+  {
+    "id": "ficha-112",
+    "name": "Protector para asiento de auto",
+    "category": "Hogar y otros",
+    "description": "",
+    "unitPrice": 6.5,
+    "tiers": [],
+    "priceNote": "Precio indicado en la ficha",
+    "image": "assets/products/product-112.jpg",
+    "secondImage": "assets/products/product-alt-112.jpg",
+    "page": 112
+  },
+  {
+    "id": "ficha-113",
+    "name": "Dispensador de píldoras",
+    "category": "Hogar y otros",
+    "description": "",
+    "unitPrice": 5,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 3.5
+      }
+    ],
+    "priceNote": "Precio indicado en la ficha",
+    "image": "assets/products/product-113.jpg",
+    "secondImage": "assets/products/product-alt-113.jpg",
+    "page": 113
+  },
+  {
+    "id": "ficha-114",
+    "name": "Organizador de huellitas · 28 × 28 × 24 cm",
+    "category": "Mascotas",
+    "description": "",
+    "unitPrice": 11,
+    "tiers": [],
+    "priceNote": "Precio indicado en la ficha",
+    "image": "assets/products/product-114.jpg",
+    "secondImage": "assets/products/product-alt-114.jpg",
+    "page": 114
+  },
+  {
+    "id": "ficha-115",
+    "name": "Peine desenredante",
+    "category": "Belleza y cuidado",
+    "description": "",
+    "unitPrice": 3,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 2
+      }
+    ],
+    "priceNote": "Precio indicado en la ficha",
+    "image": "assets/products/product-115.jpg",
+    "secondImage": "assets/products/product-alt-115.jpg",
+    "page": 115
+  },
+  {
+    "id": "ficha-118",
+    "name": "Mangas tattoo",
+    "category": "Accesorios y moda",
+    "description": "",
+    "unitPrice": null,
+    "tiers": [
+      {
+        "minimum": 12,
+        "unitPrice": 1.125
+      }
+    ],
+    "priceNote": "Paquete de 12: S/ 13.50 en total.",
+    "image": "assets/products/product-118.jpg",
+    "secondImage": "assets/products/product-alt-118.jpg",
+    "page": 118
+  },
+  {
+    "id": "ficha-119",
+    "name": "Borrador kawaii · 22 piezas",
+    "category": "Papelería y K-pop",
+    "description": "",
+    "unitPrice": 6.5,
+    "tiers": [],
+    "priceNote": "Precio indicado en la ficha",
+    "image": "assets/products/product-119.jpg",
+    "secondImage": "assets/products/product-alt-119.jpg",
+    "page": 119
+  },
+  {
+    "id": "ficha-120",
+    "name": "Post-it transparente",
+    "category": "Papelería y K-pop",
+    "description": "12 soles la docena",
+    "unitPrice": 12,
+    "tiers": [],
+    "priceNote": "",
+    "image": "assets/products/product-120.jpg",
+    "secondImage": "assets/products/product-alt-120.jpg",
+    "page": 120
+  },
+  {
+    "id": "ficha-121",
+    "name": "Forro fácil para cuadernos · 10 piezas",
+    "category": "Papelería y K-pop",
+    "description": "",
+    "unitPrice": 5,
+    "tiers": [],
+    "priceNote": "Precio indicado en la ficha",
+    "image": "assets/products/product-121.jpg",
+    "secondImage": "assets/products/product-alt-121.jpg",
+    "page": 121
+  },
+  {
+    "id": "ficha-123",
+    "name": "Lapicero K-pop · 10 cargas",
+    "category": "Papelería y K-pop",
+    "description": "",
+    "unitPrice": 2,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 1.5
+      }
+    ],
+    "priceNote": "Precio indicado en la ficha",
+    "image": "assets/products/product-123.jpg",
+    "secondImage": "assets/products/product-alt-123.jpg",
+    "page": 123
+  },
+  {
+    "id": "ficha-124",
+    "name": "Cartuchera K-pop alto relieve",
+    "category": "Papelería y K-pop",
+    "description": "",
+    "unitPrice": null,
+    "tiers": [
+      {
+        "minimum": 12,
+        "unitPrice": 2.0833333333333335
+      }
+    ],
+    "priceNote": "Paquete de 12: S/ 25.00 en total.",
+    "image": "assets/products/product-124.jpg",
+    "secondImage": "assets/products/product-alt-124.jpg",
+    "page": 124
+  },
+  {
+    "id": "ficha-125",
+    "name": "Tablero K-pop · A4",
+    "category": "Papelería y K-pop",
+    "description": "",
+    "unitPrice": 1.5,
+    "tiers": [],
+    "priceNote": "Precio indicado en la ficha",
+    "image": "assets/products/product-125.jpg",
+    "secondImage": "assets/products/product-alt-125.jpg",
+    "page": 125
+  },
+  {
+    "id": "ficha-126",
+    "name": "Lego cuadro de rosas",
+    "category": "Juguetes y colección",
+    "description": "",
+    "unitPrice": 21,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 20
+      }
+    ],
+    "priceNote": "Precio indicado en la ficha",
+    "image": "assets/products/product-126.jpg",
+    "secondImage": "assets/products/product-alt-126.jpg",
+    "page": 126
+  },
+  {
+    "id": "ficha-128",
+    "name": "Tinta Epson botella 544",
+    "category": "Papelería y K-pop",
+    "description": "",
+    "unitPrice": 29,
+    "tiers": [],
+    "priceNote": "Precio indicado en la ficha",
+    "image": "assets/products/product-128.jpg",
+    "secondImage": "assets/products/product-alt-128.jpg",
+    "page": 128
+  },
+  {
+    "id": "ficha-129",
+    "name": "Protector de teléfono kawaii",
+    "category": "Accesorios y moda",
+    "description": "",
+    "unitPrice": 3,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 2
+      }
+    ],
+    "priceNote": "Precio indicado en la ficha",
+    "image": "assets/products/product-129.jpg",
+    "secondImage": "assets/products/product-alt-129.jpg",
+    "page": 129
+  },
+  {
+    "id": "ficha-130",
+    "name": "Juguete interactivo para gato",
+    "category": "Juguetes y colección",
+    "description": "",
+    "unitPrice": 18,
+    "tiers": [],
+    "priceNote": "Precio indicado en la ficha",
+    "image": "assets/products/product-130.jpg",
+    "secondImage": "assets/products/product-alt-130.jpg",
+    "page": 130
+  },
+  {
+    "id": "ficha-133",
+    "name": "Hojas bond Atlas · 500 piezas",
+    "category": "Papelería y K-pop",
+    "description": "",
+    "unitPrice": 11,
+    "tiers": [],
+    "priceNote": "Precio indicado en la ficha",
+    "image": "assets/products/product-133.jpg",
+    "secondImage": "assets/products/product-alt-133.jpg",
+    "page": 133
+  },
+  {
+    "id": "ficha-134",
+    "name": "Piedra depiladora con mango",
+    "category": "Belleza y cuidado",
+    "description": "",
+    "unitPrice": 2.5,
+    "tiers": [
+      {
+        "minimum": 12,
+        "unitPrice": 2
+      }
+    ],
+    "priceNote": "Precio indicado en la ficha",
+    "image": "assets/products/product-134.jpg",
+    "secondImage": "assets/products/product-alt-134.jpg",
+    "page": 134
+  },
+  {
+    "id": "ficha-136",
+    "name": "Perfume de bolsillo Tous y Dior",
+    "category": "Belleza y cuidado",
+    "description": "",
+    "unitPrice": 7,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 5
+      }
+    ],
+    "priceNote": "Precio indicado en la ficha",
+    "image": "assets/products/product-136.jpg",
+    "secondImage": "assets/products/product-alt-136.jpg",
+    "page": 136
+  },
+  {
+    "id": "ficha-137",
+    "name": "Llavero de girasol",
+    "category": "Hogar y otros",
+    "description": "",
+    "unitPrice": null,
+    "tiers": [],
+    "priceNote": "Consultar precio.",
+    "image": "assets/products/product-137.jpg",
+    "secondImage": "assets/products/product-alt-137.jpg",
+    "page": 137
+  },
+  {
+    "id": "ficha-138",
+    "name": "Conjunto de moda",
+    "category": "Accesorios y moda",
+    "description": "",
+    "unitPrice": 10,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 9.5
+      }
+    ],
+    "priceNote": "Precio indicado en la ficha",
+    "image": "assets/products/product-138.jpg",
+    "secondImage": "assets/products/product-alt-138.jpg",
+    "page": 138
+  },
+  {
+    "id": "ficha-139",
+    "name": "Maquinilla de afeitar",
+    "category": "Belleza y cuidado",
+    "description": "",
+    "unitPrice": 4,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 3
+      }
+    ],
+    "priceNote": "Precio indicado en la ficha",
+    "image": "assets/products/product-139.jpg",
+    "secondImage": "assets/products/product-alt-139.jpg",
+    "page": 139
+  },
+  {
+    "id": "ficha-140",
+    "name": "Mascota Lafufu",
+    "category": "Juguetes y colección",
+    "description": "",
+    "unitPrice": 12,
+    "tiers": [],
+    "priceNote": "Precio indicado en la ficha",
+    "image": "assets/products/product-140.jpg",
+    "secondImage": "assets/products/product-alt-140.jpg",
+    "page": 140
+  },
+  {
+    "id": "ficha-141",
+    "name": "Caballito Lafufu",
+    "category": "Juguetes y colección",
+    "description": "",
+    "unitPrice": 10,
+    "tiers": [],
+    "priceNote": "Precio indicado en la ficha",
+    "image": "assets/products/product-141.jpg",
+    "secondImage": "assets/products/product-alt-141.jpg",
+    "page": 141
+  },
+  {
+    "id": "ficha-142",
+    "name": "Masajeador facial",
+    "category": "Belleza y cuidado",
+    "description": "",
+    "unitPrice": 10,
+    "tiers": [],
+    "priceNote": "Precio indicado en la ficha",
+    "image": "assets/products/product-142.jpg",
+    "secondImage": "assets/products/product-alt-142.jpg",
+    "page": 142
+  },
+  {
+    "id": "ficha-143",
+    "name": "Polito andino",
+    "category": "Accesorios y moda",
+    "description": "",
+    "unitPrice": 3.5,
+    "tiers": [],
+    "priceNote": "Precio indicado en la ficha",
+    "image": "assets/products/product-143.jpg",
+    "secondImage": "assets/products/product-alt-143.jpg",
+    "page": 143
+  },
+  {
+    "id": "ficha-144",
+    "name": "Pollerita andina",
+    "category": "Accesorios y moda",
+    "description": "",
+    "unitPrice": 3.5,
+    "tiers": [],
+    "priceNote": "Precio indicado en la ficha",
+    "image": "assets/products/product-144.jpg",
+    "secondImage": "assets/products/product-alt-144.jpg",
+    "page": 144
+  },
+  {
+    "id": "ficha-145",
+    "name": "Bolsas de agradecimiento · 30 cm",
+    "category": "Hogar y otros",
+    "description": "",
+    "unitPrice": null,
+    "tiers": [
+      {
+        "minimum": 12,
+        "unitPrice": 1.3333333333333333
+      }
+    ],
+    "priceNote": "Paquete de 12: S/ 16.00 en total.",
+    "image": "assets/products/product-145.jpg",
+    "secondImage": "assets/products/product-alt-145.jpg",
+    "page": 145
+  },
+  {
+    "id": "ficha-146",
+    "name": "Calentador para hombre · estándar",
+    "category": "Accesorios y moda",
+    "description": "",
+    "unitPrice": 8.5,
+    "tiers": [],
+    "priceNote": "Precio indicado en la ficha",
+    "image": "assets/products/product-146.jpg",
+    "secondImage": "assets/products/product-alt-146.jpg",
+    "page": 146
+  },
+  {
+    "id": "ficha-147",
+    "name": "Lapicero gel Labubu",
+    "category": "Papelería y K-pop",
+    "description": "",
+    "unitPrice": null,
+    "tiers": [
+      {
+        "minimum": 12,
+        "unitPrice": 0.6666666666666666
+      }
+    ],
+    "priceNote": "Paquete de 12: S/ 8.00 en total.",
+    "image": "assets/products/product-147.jpg",
+    "secondImage": "assets/products/product-alt-147.jpg",
+    "page": 147
+  },
+  {
+    "id": "ficha-148",
+    "name": "Mitones de dama · felpa",
+    "category": "Accesorios y moda",
+    "description": "",
+    "unitPrice": 4,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 3
+      }
+    ],
+    "priceNote": "Precio indicado en la ficha",
+    "image": "assets/products/product-148.jpg",
+    "secondImage": "assets/products/product-alt-148.jpg",
+    "page": 148
+  },
+  {
+    "id": "ficha-149",
+    "name": "Encendedor temático",
+    "category": "Hogar y otros",
+    "description": "",
+    "unitPrice": 6,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 4.5
+      }
+    ],
+    "priceNote": "Precio indicado en la ficha",
+    "image": "assets/products/product-149.jpg",
+    "secondImage": "assets/products/product-alt-149.jpg",
+    "page": 149
+  },
+  {
+    "id": "ficha-150",
+    "name": "Limpiador de brocha de maquillaje",
+    "category": "Belleza y cuidado",
+    "description": "",
+    "unitPrice": 12,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 11
+      }
+    ],
+    "priceNote": "Precio indicado en la ficha",
+    "image": "assets/products/product-150.jpg",
+    "secondImage": "assets/products/product-alt-150.jpg",
+    "page": 150
+  },
+  {
+    "id": "ficha-151",
+    "name": "Destornillador eléctrico · 45 piezas",
+    "category": "Hogar y otros",
+    "description": "",
+    "unitPrice": 24,
+    "tiers": [],
+    "priceNote": "Precio indicado en la ficha",
+    "image": "assets/products/product-151.jpg",
+    "secondImage": "assets/products/product-alt-151.jpg",
+    "page": 151
+  },
+  {
+    "id": "ficha-152",
+    "name": "Collar Stitch y Ángela",
+    "category": "Accesorios y moda",
+    "description": "",
+    "unitPrice": 4.5,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 3.5
+      }
+    ],
+    "priceNote": "Precio indicado en la ficha",
+    "image": "assets/products/product-152.jpg",
+    "secondImage": "assets/products/product-alt-152.jpg",
+    "page": 152
+  },
+  {
+    "id": "ficha-153",
+    "name": "Mochila morral",
+    "category": "Accesorios y moda",
+    "description": "",
+    "unitPrice": 10.5,
+    "tiers": [],
+    "priceNote": "Precio indicado en la ficha",
+    "image": "assets/products/product-153.jpg",
+    "secondImage": "assets/products/product-alt-153.jpg",
+    "page": 153
+  },
+  {
+    "id": "ficha-154",
+    "name": "Set de tazas de vidrio · 6 piezas",
+    "category": "Hogar y otros",
+    "description": "",
+    "unitPrice": 18,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 17
+      }
+    ],
+    "priceNote": "Precio indicado en la ficha",
+    "image": "assets/products/product-154.jpg",
+    "secondImage": "assets/products/product-alt-154.jpg",
+    "page": 154
+  },
+  {
+    "id": "ficha-155",
+    "name": "Gancho Labubu",
+    "category": "Accesorios y moda",
+    "description": "",
+    "unitPrice": 3,
+    "tiers": [],
+    "priceNote": "Precio indicado en la ficha",
+    "image": "assets/products/product-155.jpg",
+    "secondImage": "assets/products/product-alt-155.jpg",
+    "page": 155
+  },
+  {
+    "id": "ficha-157",
+    "name": "Individual Disney",
+    "category": "Hogar y otros",
+    "description": "",
+    "unitPrice": null,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 2
+      },
+      {
+        "minimum": 12,
+        "unitPrice": 1.5
+      }
+    ],
+    "priceNote": "2 unidades: S/ 2.00 c/u · 12 unidades: S/ 1.50 c/u.",
+    "image": "assets/products/product-157.jpg",
+    "secondImage": "assets/products/product-alt-157.jpg",
+    "page": 157
+  },
+  {
+    "id": "ficha-158",
+    "name": "Set de reglas Capibara premium",
+    "category": "Papelería y K-pop",
+    "description": "",
+    "unitPrice": null,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 3.5
+      },
+      {
+        "minimum": 12,
+        "unitPrice": 2.9
+      }
+    ],
+    "priceNote": "2 unidades: S/ 3.50 c/u · 12 unidades: S/ 2.90 c/u.",
+    "image": "assets/products/product-158.jpg",
+    "secondImage": "assets/products/product-alt-158.jpg",
+    "page": 158
+  },
+  {
+    "id": "ficha-159",
+    "name": "Stickers 3D Capibara · 8 piezas",
+    "category": "Papelería y K-pop",
+    "description": "",
+    "unitPrice": 3,
+    "tiers": [],
+    "priceNote": "Precio indicado en la ficha",
+    "image": "assets/products/product-159.jpg",
+    "secondImage": "assets/products/product-alt-159.jpg",
+    "page": 159
+  },
+  {
+    "id": "ficha-160",
+    "name": "Set de toma todo Capibara · 3 piezas",
+    "category": "Hogar y otros",
+    "description": "",
+    "unitPrice": 10.5,
+    "tiers": [],
+    "priceNote": "Precio indicado en la ficha",
+    "image": "assets/products/product-160.jpg",
+    "secondImage": "assets/products/product-alt-160.jpg",
+    "page": 160
+  },
+  {
+    "id": "ficha-161",
+    "name": "Globo Labubu",
+    "category": "Juguetes y colección",
+    "description": "",
+    "unitPrice": 3.5,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 2.5
+      }
+    ],
+    "priceNote": "Precio indicado en la ficha",
+    "image": "assets/products/product-161.jpg",
+    "secondImage": "assets/products/product-alt-161.jpg",
+    "page": 161
+  },
+  {
+    "id": "ficha-162",
+    "name": "Juego de sol y luna",
+    "category": "Hogar y otros",
+    "description": "",
+    "unitPrice": 13.5,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 12.5
+      }
+    ],
+    "priceNote": "Precio indicado en la ficha",
+    "image": "assets/products/product-162.jpg",
+    "secondImage": "assets/products/product-alt-162.jpg",
+    "page": 162
+  },
+  {
+    "id": "ficha-163",
+    "name": "Cartuchera Capibara tubito",
+    "category": "Papelería y K-pop",
+    "description": "",
+    "unitPrice": 5,
+    "tiers": [],
+    "priceNote": "Precio indicado en la ficha",
+    "image": "assets/products/product-163.jpg",
+    "secondImage": "assets/products/product-alt-163.jpg",
+    "page": 163
+  },
+  {
+    "id": "ficha-165",
+    "name": "Alfombrilla para lavadero",
+    "category": "Hogar y otros",
+    "description": "",
+    "unitPrice": null,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 3.5
+      },
+      {
+        "minimum": 12,
+        "unitPrice": 3
+      }
+    ],
+    "priceNote": "2 unidades: S/ 3.50 c/u · 12 unidades: S/ 3.00 c/u.",
+    "image": "assets/products/product-165.jpg",
+    "secondImage": "assets/products/product-alt-165.jpg",
+    "page": 165
+  },
+  {
+    "id": "ficha-166",
+    "name": "Cartuchera Capibara premium",
+    "category": "Papelería y K-pop",
+    "description": "",
+    "unitPrice": 6,
+    "tiers": [],
+    "priceNote": "Precio indicado en la ficha",
+    "image": "assets/products/product-166.jpg",
+    "secondImage": "assets/products/product-alt-166.jpg",
+    "page": 166
+  },
+  {
+    "id": "ficha-167",
+    "name": "Collar corazón flechado",
+    "category": "Accesorios y moda",
+    "description": "",
+    "unitPrice": 12,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 11.5
+      }
+    ],
+    "priceNote": "Precio indicado en la ficha",
+    "image": "assets/products/product-167.jpg",
+    "secondImage": "assets/products/product-alt-167.jpg",
+    "page": 167
+  },
+  {
+    "id": "ficha-168",
+    "name": "Cartuchera Capibara con pin",
+    "category": "Papelería y K-pop",
+    "description": "",
+    "unitPrice": 12,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 11
+      }
+    ],
+    "priceNote": "Precio indicado en la ficha",
+    "image": "assets/products/product-168.jpg",
+    "secondImage": "assets/products/product-alt-168.jpg",
+    "page": 168
+  },
+  {
+    "id": "ficha-169",
+    "name": "Stickers Capibara · modelo 2",
+    "category": "Papelería y K-pop",
+    "description": "",
+    "unitPrice": null,
+    "tiers": [
+      {
+        "minimum": 50,
+        "unitPrice": 0.2
+      },
+      {
+        "minimum": 100,
+        "unitPrice": 0.17
+      }
+    ],
+    "priceNote": "50 unidades: S/ 10.00 en total · 100 unidades: S/ 17.00 en total.",
+    "image": "assets/products/product-169.jpg",
+    "secondImage": "assets/products/product-alt-169.jpg",
+    "page": 169
+  },
+  {
+    "id": "ficha-170",
+    "name": "Cúter Bob esponja Capibara",
+    "category": "Hogar y otros",
+    "description": "",
+    "unitPrice": 1.5,
+    "tiers": [],
+    "priceNote": "Precio indicado en la ficha",
+    "image": "assets/products/product-170.jpg",
+    "secondImage": "assets/products/product-alt-170.jpg",
+    "page": 170
+  },
+  {
+    "id": "ficha-171",
+    "name": "Gorro de natación",
+    "category": "Accesorios y moda",
+    "description": "",
+    "unitPrice": 4.5,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 3.5
+      }
+    ],
+    "priceNote": "Precio indicado en la ficha",
+    "image": "assets/products/product-171.jpg",
+    "secondImage": "assets/products/product-alt-171.jpg",
+    "page": 171
+  },
+  {
+    "id": "ficha-172",
+    "name": "Brazalete Capibara electrónico · 25 cm",
+    "category": "Hogar y otros",
+    "description": "",
+    "unitPrice": 12,
+    "tiers": [],
+    "priceNote": "Precio indicado en la ficha",
+    "image": "assets/products/product-172.jpg",
+    "secondImage": "assets/products/product-alt-172.jpg",
+    "page": 172
+  },
+  {
+    "id": "ficha-173",
+    "name": "Vincha Capibara",
+    "category": "Accesorios y moda",
+    "description": "",
+    "unitPrice": 5,
+    "tiers": [],
+    "priceNote": "Precio indicado en la ficha",
+    "image": "assets/products/product-173.jpg",
+    "secondImage": "assets/products/product-alt-173.jpg",
+    "page": 173
+  },
+  {
+    "id": "ficha-174",
+    "name": "Balines de hidrogel · 5000 piezas",
+    "category": "Hogar y otros",
+    "description": "",
+    "unitPrice": null,
+    "tiers": [
+      {
+        "minimum": 12,
+        "unitPrice": 1
+      }
+    ],
+    "priceNote": "Paquete de 12: S/ 12.00 en total.",
+    "image": "assets/products/product-174.jpg",
+    "secondImage": "assets/products/product-alt-174.jpg",
+    "page": 174
+  },
+  {
+    "id": "ficha-175",
+    "name": "Perro boxeador interactivo",
+    "category": "Hogar y otros",
+    "description": "",
+    "unitPrice": 9,
+    "tiers": [],
+    "priceNote": "Precio indicado en la ficha",
+    "image": "assets/products/product-175.jpg",
+    "secondImage": "assets/products/product-alt-175.jpg",
+    "page": 175
+  },
+  {
+    "id": "ficha-176",
+    "name": "Bola de hielo facial",
+    "category": "Belleza y cuidado",
+    "description": "",
+    "unitPrice": null,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 3
+      },
+      {
+        "minimum": 12,
+        "unitPrice": 2.7
+      }
+    ],
+    "priceNote": "2 unidades: S/ 3.00 c/u · 12 unidades: S/ 2.70 c/u.",
+    "image": "assets/products/product-176.jpg",
+    "secondImage": "assets/products/product-alt-176.jpg",
+    "page": 176
+  },
+  {
+    "id": "ficha-177",
+    "name": "Sachet de burbujas",
+    "category": "Hogar y otros",
+    "description": "",
+    "unitPrice": null,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 3.5
+      },
+      {
+        "minimum": 12,
+        "unitPrice": 3
+      }
+    ],
+    "priceNote": "2 unidades: S/ 3.50 c/u · 12 unidades: S/ 3.00 c/u.",
+    "image": "assets/products/product-177.jpg",
+    "secondImage": "assets/products/product-alt-177.jpg",
+    "page": 177
+  },
+  {
+    "id": "ficha-178",
+    "name": "Clips de sellado de bolsas · 4 piezas",
+    "category": "Hogar y otros",
+    "description": "",
+    "unitPrice": 2.2,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 1.2
+      }
+    ],
+    "priceNote": "Precio indicado en la ficha",
+    "image": "assets/products/product-178.jpg",
+    "secondImage": "assets/products/product-alt-178.jpg",
+    "page": 178
+  },
+  {
+    "id": "ficha-179",
+    "name": "Anillos Capibara",
+    "category": "Accesorios y moda",
+    "description": "",
+    "unitPrice": 6,
+    "tiers": [],
+    "priceNote": "Precio indicado en la ficha",
+    "image": "assets/products/product-179.jpg",
+    "secondImage": "assets/products/product-alt-179.jpg",
+    "page": 179
+  },
+  {
+    "id": "ficha-180",
+    "name": "Mini humidificador silencioso",
+    "category": "Hogar y otros",
+    "description": "",
+    "unitPrice": 7,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 5
+      }
+    ],
+    "priceNote": "Precio indicado en la ficha",
+    "image": "assets/products/product-180.jpg",
+    "secondImage": "assets/products/product-alt-180.jpg",
+    "page": 180
+  },
+  {
+    "id": "ficha-183",
+    "name": "Globos metálicos Capibara y Kuromi",
+    "category": "Juguetes y colección",
+    "description": "",
+    "unitPrice": null,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 3
+      },
+      {
+        "minimum": 12,
+        "unitPrice": 2.8
+      }
+    ],
+    "priceNote": "2 unidades: S/ 3.00 c/u · 12 unidades: S/ 2.80 c/u.",
+    "image": "assets/products/product-183.jpg",
+    "secondImage": "assets/products/product-alt-183.jpg",
+    "page": 183
+  },
+  {
+    "id": "ficha-184",
+    "name": "Men Expert · unisex",
+    "category": "Hogar y otros",
+    "description": "",
+    "unitPrice": 15,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 13.5
+      }
+    ],
+    "priceNote": "Precio indicado en la ficha",
+    "image": "assets/products/product-184.jpg",
+    "secondImage": "assets/products/product-alt-184.jpg",
+    "page": 184
+  },
+  {
+    "id": "ficha-185",
+    "name": "Anillo Sanrio",
+    "category": "Accesorios y moda",
+    "description": "",
+    "unitPrice": null,
+    "tiers": [
+      {
+        "minimum": 12,
+        "unitPrice": 0.875
+      }
+    ],
+    "priceNote": "Paquete de 12: S/ 10.50 en total.",
+    "image": "assets/products/product-185.jpg",
+    "secondImage": "assets/products/product-alt-185.jpg",
+    "page": 185
+  },
+  {
+    "id": "ficha-186",
+    "name": "Cadena de serpiente",
+    "category": "Accesorios y moda",
+    "description": "",
+    "unitPrice": 11,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 9.9
+      }
+    ],
+    "priceNote": "Precio indicado en la ficha",
+    "image": "assets/products/product-186.jpg",
+    "secondImage": "assets/products/product-alt-186.jpg",
+    "page": 186
+  },
+  {
+    "id": "ficha-187",
+    "name": "Cepillo dental en forma de U",
+    "category": "Belleza y cuidado",
+    "description": "",
+    "unitPrice": 2.5,
+    "tiers": [],
+    "priceNote": "Precio indicado en la ficha",
+    "image": "assets/products/product-187.jpg",
+    "secondImage": "assets/products/product-alt-187.jpg",
+    "page": 187
+  },
+  {
+    "id": "ficha-188",
+    "name": "Globo de Kuromi",
+    "category": "Juguetes y colección",
+    "description": "",
+    "unitPrice": null,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 3.5
+      },
+      {
+        "minimum": 12,
+        "unitPrice": 3
+      }
+    ],
+    "priceNote": "2 unidades: S/ 3.50 c/u · 12 unidades: S/ 3.00 c/u.",
+    "image": "assets/products/product-188.jpg",
+    "secondImage": "assets/products/product-alt-188.jpg",
+    "page": 188
+  },
+  {
+    "id": "ficha-189",
+    "name": "Globo iluminado",
+    "category": "Juguetes y colección",
+    "description": "",
+    "unitPrice": 5,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 3.5
+      }
+    ],
+    "priceNote": "Precio indicado en la ficha",
+    "image": "assets/products/product-189.jpg",
+    "secondImage": "assets/products/product-alt-189.jpg",
+    "page": 189
+  },
+  {
+    "id": "ficha-191",
+    "name": "Reloj Hello Kitty",
+    "category": "Accesorios y moda",
+    "description": "",
+    "unitPrice": 11,
+    "tiers": [],
+    "priceNote": "Precio indicado en la ficha",
+    "image": "assets/products/product-191.jpg",
+    "secondImage": "assets/products/product-alt-191.jpg",
+    "page": 191
+  },
+  {
+    "id": "ficha-192",
+    "name": "Estera antiadherente reutilizable",
+    "category": "Hogar y otros",
+    "description": "",
+    "unitPrice": 6,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 4.9
+      }
+    ],
+    "priceNote": "Precio indicado en la ficha",
+    "image": "assets/products/product-192.jpg",
+    "secondImage": "assets/products/product-alt-192.jpg",
+    "page": 192
+  },
+  {
+    "id": "ficha-193",
+    "name": "Moldes reutilizables · paquete de 12",
+    "category": "Hogar y otros",
+    "description": "",
+    "unitPrice": 6.5,
+    "tiers": [],
+    "priceNote": "Precio indicado en la ficha",
+    "image": "assets/products/product-193.jpg",
+    "secondImage": "assets/products/product-alt-193.jpg",
+    "page": 193
+  },
+  {
+    "id": "ficha-194",
+    "name": "Esponja multiuso",
+    "category": "Hogar y otros",
+    "description": "",
+    "unitPrice": 4,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 3
+      }
+    ],
+    "priceNote": "Precio indicado en la ficha",
+    "image": "assets/products/product-194.jpg",
+    "secondImage": "assets/products/product-alt-194.jpg",
+    "page": 194
+  },
+  {
+    "id": "ficha-195",
+    "name": "Cartuchera Sanrio",
+    "category": "Papelería y K-pop",
+    "description": "",
+    "unitPrice": 11,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 9.5
+      }
+    ],
+    "priceNote": "Precio indicado en la ficha",
+    "image": "assets/products/product-195.jpg",
+    "secondImage": "assets/products/product-alt-195.jpg",
+    "page": 195
+  },
+  {
+    "id": "ficha-196",
+    "name": "Cartuchera Disney",
+    "category": "Papelería y K-pop",
+    "description": "",
+    "unitPrice": 12,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 10
+      }
+    ],
+    "priceNote": "Precio indicado en la ficha",
+    "image": "assets/products/product-196.jpg",
+    "secondImage": "assets/products/product-alt-196.jpg",
+    "page": 196
+  },
+  {
+    "id": "ficha-197",
+    "name": "Cartuchera Marvel / Disney",
+    "category": "Papelería y K-pop",
+    "description": "",
+    "unitPrice": 12,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 10
+      }
+    ],
+    "priceNote": "Precio indicado en la ficha",
+    "image": "assets/products/product-197.jpg",
+    "secondImage": "assets/products/product-alt-197.jpg",
+    "page": 197
+  },
+  {
+    "id": "ficha-198",
+    "name": "Rosa mágica",
+    "category": "Juguetes y colección",
+    "description": "",
+    "unitPrice": 4,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 3
+      }
+    ],
+    "priceNote": "Precio indicado en la ficha",
+    "image": "assets/products/product-198.jpg",
+    "secondImage": "assets/products/product-alt-198.jpg",
+    "page": 198
+  },
+  {
+    "id": "ficha-199",
+    "name": "Pulsera de la amistad",
+    "category": "Accesorios y moda",
+    "description": "",
+    "unitPrice": null,
+    "tiers": [
+      {
+        "minimum": 3,
+        "unitPrice": 3
+      },
+      {
+        "minimum": 12,
+        "unitPrice": 2.5
+      }
+    ],
+    "priceNote": "3 unidades: S/ 3.00 c/u · 12 unidades: S/ 2.50 c/u.",
+    "image": "assets/products/product-199.jpg",
+    "secondImage": "assets/products/product-alt-199.jpg",
+    "page": 199
+  },
+  {
+    "id": "ficha-200",
+    "name": "Ganchos",
+    "category": "Accesorios y moda",
+    "description": "",
+    "unitPrice": null,
+    "tiers": [
+      {
+        "minimum": 3,
+        "unitPrice": 5.5
+      },
+      {
+        "minimum": 12,
+        "unitPrice": 4.5
+      }
+    ],
+    "priceNote": "3 unidades: S/ 5.50 c/u · 12 unidades: S/ 4.50 c/u.",
+    "image": "assets/products/product-200.jpg",
+    "secondImage": "assets/products/product-alt-200.jpg",
+    "page": 200
+  },
+  {
+    "id": "ficha-201",
+    "name": "Flotador colchón",
+    "category": "Juguetes y colección",
+    "description": "",
+    "unitPrice": 10.5,
+    "tiers": [],
+    "priceNote": "",
+    "image": "assets/products/product-201.jpg",
+    "secondImage": "assets/products/product-alt-201.jpg",
+    "page": 201
+  },
+  {
+    "id": "nuevo-002",
+    "name": "Libro para colorear Bobbie Good · A4",
+    "category": "Papelería y K-pop",
+    "description": "Tamaño A4 (29 × 21 cm), 48 hojas. Diseños surtidos.",
+    "unitPrice": 10,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 9
+      }
+    ],
+    "priceNote": "",
+    "image": "assets/products/nuevos/nuevo-002-1.png",
+    "secondImage": "assets/products/nuevos/nuevo-002-2.jpg",
+    "page": null
+  },
+  {
+    "id": "nuevo-005",
+    "name": "Cuaderno One Piece · pack de 4",
+    "category": "Papelería y K-pop",
+    "description": "Pack de 4 cuadernos tamaño A4.",
+    "unitPrice": 50,
+    "tiers": [],
+    "priceNote": "",
+    "image": "assets/products/nuevos/nuevo-005-1.png",
+    "secondImage": null,
+    "page": null
+  },
+  {
+    "id": "nuevo-006",
+    "name": "Vincha Ratatouille",
+    "category": "Accesorios y moda",
+    "description": "Vincha decorativa con personaje de Ratatouille.",
+    "unitPrice": 10,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 9
+      }
+    ],
+    "priceNote": "",
+    "image": "assets/products/nuevos/vincha-ratatouille.jpg",
+    "secondImage": null,
+    "page": null
+  },
+  {
+    "id": "nuevo-010",
+    "name": "Paños de cocina · 50 piezas",
+    "category": "Hogar y otros",
+    "description": "Paquete de 50 paños de cocina.",
+    "unitPrice": 5,
+    "tiers": [],
+    "priceNote": "",
+    "image": "assets/products/nuevos/nuevo-010-1.webp",
+    "secondImage": "assets/products/nuevos/nuevo-010-2.jpg",
+    "page": null
+  },
+  {
+    "id": "nuevo-011",
+    "name": "Cartas BTS · 55 piezas",
+    "category": "Papelería y K-pop",
+    "description": "Paquete de 55 cartas BTS.",
+    "unitPrice": 9,
+    "tiers": [],
+    "priceNote": "",
+    "image": "assets/products/nuevos/nuevo-011-1.png",
+    "secondImage": null,
+    "page": null
+  },
+  {
+    "id": "nuevo-015",
+    "name": "Dúo de peluches Luffy y Zoro · 20 cm",
+    "category": "Juguetes y colección",
+    "description": "Set de 2 peluches de Luffy y Zoro. Miden aproximadamente 20 cm.",
+    "unitPrice": 39,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 37
+      }
+    ],
+    "priceNote": "",
+    "image": "assets/products/nuevos/nuevo-015-1.png",
+    "secondImage": null,
+    "page": null
+  },
+  {
+    "id": "nuevo-016",
+    "name": "Panel navideño · 3 × 2 m",
+    "category": "Hogar y otros",
+    "description": "Panel decorativo navideño de 3 × 2 metros. Diseño surtido.",
+    "unitPrice": 28,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 26
+      }
+    ],
+    "priceNote": "",
+    "image": "assets/products/nuevos/panel-navideno-1.jpg",
+    "secondImage": "assets/products/nuevos/panel-navideno-2.jpg",
+    "page": null
+  },
+  {
+    "id": "nuevo-017",
+    "name": "Set armable R2-D2 · 102+ piezas",
+    "category": "Juguetes y colección",
+    "description": "Set de bloques armables inspirado en R2-D2. Incluye más de 102 piezas.",
+    "unitPrice": 16.5,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 15.5
+      }
+    ],
+    "priceNote": "",
+    "image": "assets/products/nuevos/lego-r2d2.jpg",
+    "secondImage": null,
+    "page": null
+  },
+  {
+    "id": "nuevo-018",
+    "name": "Set armable WALL-E · 217 piezas",
+    "category": "Juguetes y colección",
+    "description": "Set de bloques armables WALL-E de 217 piezas.",
+    "unitPrice": 19.5,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 18.5
+      }
+    ],
+    "priceNote": "",
+    "image": "assets/products/nuevos/lego-walle.jpg",
+    "secondImage": null,
+    "page": null
+  },
+  {
+    "id": "nuevo-020",
+    "name": "Cojín surtido · 32 × 32 cm",
+    "category": "Hogar y otros",
+    "description": "Diseños surtidos. Medida aproximada: 32 × 32 cm.",
+    "unitPrice": 7.5,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 6.5
+      }
+    ],
+    "priceNote": "",
+    "image": "assets/products/nuevos/cojines.jpg",
+    "secondImage": null,
+    "page": null
+  },
+  {
+    "id": "nuevo-025",
+    "name": "Llego teclado sensorial",
+    "category": "Juguetes y colección",
+    "description": "",
+    "unitPrice": 7.5,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 6.5
+      }
+    ],
+    "priceNote": "",
+    "image": "assets/products/nuevos/nuevo-025-1.png",
+    "secondImage": null
+  },
+  {
+    "id": "nuevo-030",
+    "name": "ESFERAS DE DRAGON BALL Z",
+    "category": "Juguetes y colección",
+    "description": "Presentación caja",
+    "unitPrice": 30,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 28
+      }
+    ],
+    "priceNote": "",
+    "image": "assets/products/nuevos/nuevo-030-1.jpg",
+    "secondImage": null
+  },
+  {
+    "id": "nuevo-031",
+    "name": "Moto armable YANG JIAN · 890 piezas",
+    "category": "Juguetes y colección",
+    "description": "Set de construcción para armar una motocicleta deportiva en bloques. Incluye 890 piezas y está recomendado para mayores de 6 años.",
+    "unitPrice": 55,
+    "tiers": [],
+    "priceNote": "",
+    "image": "assets/products/nuevos/nuevo-031-1.png",
+    "secondImage": "assets/products/nuevos/nuevo-031-2.png"
+  },
+  {
+    "id": "nuevo-032",
+    "name": "Moto armable YANG JIAN · 890 piezas",
+    "category": "Juguetes y colección",
+    "description": "Set de construcción para armar una motocicleta deportiva en bloques. Incluye 890 piezas y está recomendado para mayores de 6 años.",
+    "unitPrice": 55,
+    "tiers": [],
+    "priceNote": "",
+    "image": "assets/products/nuevos/nuevo-032-1.png",
+    "secondImage": "assets/products/nuevos/nuevo-032-2.png"
+  },
+  {
+    "id": "nuevo-033",
+    "name": "Moto armable YANG JIAN · 890 piezas",
+    "category": "Juguetes y colección",
+    "description": "Set de construcción para armar una motocicleta deportiva en bloques. Incluye 890 piezas y está recomendado para mayores de 6 años.",
+    "unitPrice": 55,
+    "tiers": [],
+    "priceNote": "",
+    "image": "assets/products/nuevos/nuevo-033-1.png",
+    "secondImage": "assets/products/nuevos/nuevo-033-2.png"
+  },
+  {
+    "id": "nuevo-034",
+    "name": "Organizador de cables",
+    "category": "Hogar y otros",
+    "description": "",
+    "unitPrice": 3,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 2
+      }
+    ],
+    "priceNote": "",
+    "image": "assets/products/nuevos/nuevo-034-1.jpg",
+    "secondImage": "assets/products/nuevos/nuevo-034-2.jpg"
+  },
+  {
+    "id": "nuevo-043",
+    "name": "Teclado sensorial",
+    "category": "Juguetes y colección",
+    "description": "",
+    "unitPrice": 6.5,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 5.5
+      }
+    ],
+    "priceNote": "",
+    "image": "assets/products/nuevos/nuevo-043-1.png",
+    "secondImage": null
+  },
+  {
+    "id": "nuevo-044",
+    "name": "Calendario de escritorio Snoopy y hello kitty 2027",
+    "category": "Papelería y K-pop",
+    "description": "Calendario de escritorio con espiral, diseño de Snoopy y páginas ilustradas. Ideal para organizar tus días y decorar tu espacio.",
+    "unitPrice": 7,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 6
+      }
+    ],
+    "priceNote": "",
+    "image": "assets/products/nuevos/nuevo-044-1.png",
+    "secondImage": "assets/products/nuevos/nuevo-044-2.png"
+  },
+  {
+    "id": "nuevo-045",
+    "name": "Paraguas",
+    "category": "Accesorios y moda",
+    "description": "Paraguas compacto plegable de 92 cm de diámetro. Mide aproximadamente 24.5 cm cerrado e incluye funda para guardarlo. Práctico para llevar en la cartera o mochila y protegerte de la lluvia.",
+    "unitPrice": 7.5,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 6.5
+      }
+    ],
+    "priceNote": "",
+    "image": "assets/products/nuevos/nuevo-045-1.jpg",
+    "secondImage": null
+  },
+  {
+    "id": "nuevo-047",
+    "name": "pistola de juguete armable",
+    "category": "Juguetes y colección",
+    "description": "",
+    "unitPrice": 25,
+    "tiers": [],
+    "priceNote": "",
+    "image": "assets/products/nuevos/nuevo-047-1.jpg",
+    "secondImage": "assets/products/nuevos/nuevo-047-2.jpg"
+  },
+  {
+    "id": "nuevo-049",
+    "name": "VENTILADOR PORTATIL ESCRITORIO",
+    "category": "Accesorios y moda",
+    "description": "",
+    "unitPrice": 13,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 11.5
+      }
+    ],
+    "priceNote": "",
+    "image": "assets/products/nuevos/nuevo-049-1.jpg",
+    "secondImage": "assets/products/nuevos/nuevo-049-2.jpeg"
+  },
+  {
+    "id": "nuevo-050",
+    "name": "Adornos navideños",
+    "category": "Juguetes y colección",
+    "description": "",
+    "unitPrice": 9,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 7.49
+      }
+    ],
+    "priceNote": "",
+    "image": "assets/products/nuevos/nuevo-050-1.webp",
+    "secondImage": "assets/products/nuevos/nuevo-050-2.webp"
+  },
+  {
+    "id": "nuevo-052",
+    "name": "luces decorativas LED",
+    "category": "Hogar y otros",
+    "description": "",
+    "unitPrice": 16.5,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 15.5
+      }
+    ],
+    "priceNote": "",
+    "image": "assets/products/nuevos/nuevo-052-1.png",
+    "secondImage": "assets/products/nuevos/nuevo-052-2.png"
+  },
+  {
+    "id": "nuevo-065",
+    "name": "Bebedero para mascotas",
+    "category": "Mascotas",
+    "description": "",
+    "unitPrice": 55,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 55
+      }
+    ],
+    "priceNote": "",
+    "image": "assets/products/nuevos/nuevo-065-1.jpeg",
+    "secondImage": "assets/products/nuevos/nuevo-065-2.jpeg"
+  },
+  {
+    "id": "nuevo-066",
+    "name": "Ventilador de mano",
+    "category": "Accesorios y moda",
+    "description": "",
+    "unitPrice": 13,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 12
+      }
+    ],
+    "priceNote": "",
+    "image": "assets/products/nuevos/nuevo-066-1.jpeg",
+    "secondImage": "assets/products/nuevos/nuevo-066-2.jpeg"
+  },
+  {
+    "id": "nuevo-068",
+    "name": "Tableta magica",
+    "category": "Juguetes y colección",
+    "description": "",
+    "unitPrice": 5,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 3.5
+      }
+    ],
+    "priceNote": "",
+    "image": "assets/products/nuevos/nuevo-068-1.jpeg",
+    "secondImage": "assets/products/nuevos/nuevo-068-2.jpeg"
+  },
+  {
+    "id": "nuevo-069",
+    "name": "Ventilador osito",
+    "category": "Accesorios y moda",
+    "description": "",
+    "unitPrice": 9,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 8
+      }
+    ],
+    "priceNote": "",
+    "image": "assets/products/nuevos/nuevo-069-1.jpeg",
+    "secondImage": null
+  },
+  {
+    "id": "nuevo-070",
+    "name": "Lego girasol",
+    "category": "Juguetes y colección",
+    "description": "",
+    "unitPrice": 27,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 26
+      }
+    ],
+    "priceNote": "",
+    "image": "assets/products/nuevos/nuevo-070-1.jpeg",
+    "secondImage": "assets/products/nuevos/nuevo-070-2.jpeg"
+  },
+  {
+    "id": "nuevo-071",
+    "name": "Lego girasol",
+    "category": "Juguetes y colección",
+    "description": "",
+    "unitPrice": 15,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 14
+      }
+    ],
+    "priceNote": "",
+    "image": "assets/products/nuevos/nuevo-071-1.jpeg",
+    "secondImage": null
+  },
+  {
+    "id": "nuevo-072",
+    "name": "Lego barco",
+    "category": "Juguetes y colección",
+    "description": "",
+    "unitPrice": 62,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 60
+      }
+    ],
+    "priceNote": "",
+    "image": "assets/products/nuevos/nuevo-072-1.jpeg",
+    "secondImage": "assets/products/nuevos/nuevo-072-2.jpeg"
+  },
+  {
+    "id": "nuevo-073",
+    "name": "Ventilador kwaii",
+    "category": "Accesorios y moda",
+    "description": "",
+    "unitPrice": 10.5,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 9.5
+      }
+    ],
+    "priceNote": "",
+    "image": "assets/products/nuevos/nuevo-073-1.jpeg",
+    "secondImage": "assets/products/nuevos/nuevo-073-2.jpeg"
+  },
+  {
+    "id": "nuevo-074",
+    "name": "Ventilador de mano",
+    "category": "Accesorios y moda",
+    "description": "",
+    "unitPrice": 18,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 16.5
+      }
+    ],
+    "priceNote": "",
+    "image": "assets/products/nuevos/nuevo-074-1.jpeg",
+    "secondImage": "assets/products/nuevos/nuevo-074-2.jpeg"
+  },
+  {
+    "id": "nuevo-075",
+    "name": "Electro mosquito",
+    "category": "Hogar y otros",
+    "description": "",
+    "unitPrice": 6.5,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 5.5
+      }
+    ],
+    "priceNote": "",
+    "image": "assets/products/nuevos/nuevo-075-1.jpeg",
+    "secondImage": null
+  },
+  {
+    "id": "nuevo-076",
+    "name": "Lego formula 1",
+    "category": "Juguetes y colección",
+    "description": "",
+    "unitPrice": 21,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 19
+      }
+    ],
+    "priceNote": "",
+    "image": "assets/products/nuevos/nuevo-076-1.jpeg",
+    "secondImage": null
+  },
+  {
+    "id": "nuevo-077",
+    "name": "Lego motors",
+    "category": "Juguetes y colección",
+    "description": "",
+    "unitPrice": 21,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 19
+      }
+    ],
+    "priceNote": "",
+    "image": "assets/products/nuevos/nuevo-077-1.jpeg",
+    "secondImage": null
+  },
+  {
+    "id": "nuevo-078",
+    "name": "Raqueta electrica",
+    "category": "Hogar y otros",
+    "description": "",
+    "unitPrice": 23,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 22
+      }
+    ],
+    "priceNote": "",
+    "image": "assets/products/nuevos/nuevo-078-1.jpeg",
+    "secondImage": null
+  },
+  {
+    "id": "nuevo-080",
+    "name": "Ventilador kuromi",
+    "category": "Accesorios y moda",
+    "description": "",
+    "unitPrice": 14,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 13
+      }
+    ],
+    "priceNote": "",
+    "image": "assets/products/nuevos/nuevo-080-1.jpeg",
+    "secondImage": null
+  },
+  {
+    "id": "nuevo-081",
+    "name": "Ventilador conejo",
+    "category": "Accesorios y moda",
+    "description": "",
+    "unitPrice": 11,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 10
+      }
+    ],
+    "priceNote": "",
+    "image": "assets/products/nuevos/nuevo-081-1.jpeg",
+    "secondImage": null
+  },
+  {
+    "id": "nuevo-082",
+    "name": "Ventilador kwaii",
+    "category": "Belleza y cuidado",
+    "description": "",
+    "unitPrice": 10.5,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 9.5
+      }
+    ],
+    "priceNote": "",
+    "image": "assets/products/nuevos/nuevo-082-1.jpeg",
+    "secondImage": null
+  },
+  {
+    "id": "nuevo-083",
+    "name": "Crea tu squishy",
+    "category": "Juguetes y colección",
+    "description": "",
+    "unitPrice": 28,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 26
+      }
+    ],
+    "priceNote": "",
+    "image": "assets/products/nuevos/nuevo-083-1.jpeg",
+    "secondImage": null
+  },
+  {
+    "id": "nuevo-084",
+    "name": "Mini aire acondicionado",
+    "category": "Hogar y otros",
+    "description": "",
+    "unitPrice": 22,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 21
+      }
+    ],
+    "priceNote": "",
+    "image": "assets/products/nuevos/nuevo-084-1.jpeg",
+    "secondImage": null
+  },
+  {
+    "id": "nuevo-085",
+    "name": "Pelador de frutas",
+    "category": "Hogar y otros",
+    "description": "",
+    "unitPrice": 20,
+    "tiers": [],
+    "priceNote": "",
+    "image": "assets/products/nuevos/nuevo-085-1.jpeg",
+    "secondImage": null
+  },
+  {
+    "id": "nuevo-086",
+    "name": "Mini moto",
+    "category": "Juguetes y colección",
+    "description": "",
+    "unitPrice": 5.5,
+    "tiers": [],
+    "priceNote": "",
+    "image": "assets/products/nuevos/nuevo-086-1.jpeg",
+    "secondImage": null
+  }
+]

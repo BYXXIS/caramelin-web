@@ -1,21 +1,5 @@
 [
   {
-    "id": "nuevo-087",
-    "name": "ANDRE VALENTIN",
-    "category": "Juguetes y colección",
-    "description": "",
-    "unitPrice": 13,
-    "tiers": [
-      {
-        "minimum": 212,
-        "unitPrice": 12
-      }
-    ],
-    "priceNote": "",
-    "image": "assets/products/nuevos/nuevo-087-1.png",
-    "secondImage": null
-  },
-  {
     "id": "nuevo-064",
     "name": "vitrina acrilica de 4 niveles",
     "category": "Hogar y otros",

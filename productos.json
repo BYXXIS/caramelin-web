@@ -137,7 +137,8 @@
     ],
     "priceNote": "",
     "image": "assets/products/nuevos/nuevo-089-1.jpeg",
-    "secondImage": null
+    "secondImage": null,
+    "active": false
   },
   {
     "id": "nuevo-088",

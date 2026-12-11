@@ -1,5 +1,177 @@
 [
   {
+    "id": "nuevo-098",
+    "name": "piernitas",
+    "category": "Accesorios y moda",
+    "description": "",
+    "unitPrice": 6,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 5
+      }
+    ],
+    "priceNote": "",
+    "image": "assets/products/nuevos/nuevo-098-1.jpeg",
+    "secondImage": null
+  },
+  {
+    "id": "nuevo-097",
+    "name": "llavero teclado",
+    "category": "Juguetes y colección",
+    "description": "",
+    "unitPrice": 4.5,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 3.5
+      }
+    ],
+    "priceNote": "",
+    "image": "assets/products/nuevos/nuevo-097-1.jpeg",
+    "secondImage": null
+  },
+  {
+    "id": "nuevo-096",
+    "name": "mesa de bloques",
+    "category": "Juguetes y colección",
+    "description": "",
+    "unitPrice": 40,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 39
+      }
+    ],
+    "priceNote": "",
+    "image": "assets/products/nuevos/nuevo-096-1.jpeg",
+    "secondImage": null
+  },
+  {
+    "id": "nuevo-095",
+    "name": "ventilador de mano",
+    "category": "Accesorios y moda",
+    "description": "",
+    "unitPrice": 12,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 10
+      }
+    ],
+    "priceNote": "",
+    "image": "assets/products/nuevos/nuevo-095-1.jpeg",
+    "secondImage": null
+  },
+  {
+    "id": "nuevo-094",
+    "name": "set de autos",
+    "category": "Juguetes y colección",
+    "description": "",
+    "unitPrice": 30,
+    "tiers": [],
+    "priceNote": "",
+    "image": "assets/products/nuevos/nuevo-094-1.jpeg",
+    "secondImage": null
+  },
+  {
+    "id": "nuevo-093",
+    "name": "cascada de humo",
+    "category": "Hogar y otros",
+    "description": "",
+    "unitPrice": 5.5,
+    "tiers": [],
+    "priceNote": "",
+    "image": "assets/products/nuevos/nuevo-093-1.jpeg",
+    "secondImage": null
+  },
+  {
+    "id": "nuevo-092",
+    "name": "pulsera",
+    "category": "Accesorios y moda",
+    "description": "",
+    "unitPrice": 4.5,
+    "tiers": [],
+    "priceNote": "",
+    "image": "assets/products/nuevos/nuevo-092-1.jpeg",
+    "secondImage": null
+  },
+  {
+    "id": "nuevo-091",
+    "name": "Silver crest",
+    "category": "Hogar y otros",
+    "description": "",
+    "unitPrice": 56,
+    "tiers": [],
+    "priceNote": "",
+    "image": "assets/products/nuevos/nuevo-091-1.jpeg",
+    "secondImage": null
+  },
+  {
+    "id": "nuevo-090",
+    "name": "vaso oso navideño",
+    "category": "Hogar y otros",
+    "description": "",
+    "unitPrice": 8,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 7
+      }
+    ],
+    "priceNote": "",
+    "image": "assets/products/nuevos/nuevo-090-1.jpeg",
+    "secondImage": null
+  },
+  {
+    "id": "nuevo-089",
+    "name": "alfombra refrescante para mascotas",
+    "category": "Mascotas",
+    "description": "",
+    "unitPrice": 37,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 35
+      }
+    ],
+    "priceNote": "",
+    "image": "assets/products/nuevos/nuevo-089-1.jpeg",
+    "secondImage": null
+  },
+  {
+    "id": "nuevo-088",
+    "name": "alfombra refrescante para mascotas",
+    "category": "Mascotas",
+    "description": "",
+    "unitPrice": 51,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 49
+      }
+    ],
+    "priceNote": "",
+    "image": "assets/products/nuevos/nuevo-088-1.jpeg",
+    "secondImage": null
+  },
+  {
+    "id": "nuevo-087",
+    "name": "alfombra refrescante para mascotas",
+    "category": "Mascotas",
+    "description": "",
+    "unitPrice": 19,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 17
+      }
+    ],
+    "priceNote": "",
+    "image": "assets/products/nuevos/nuevo-087-1.jpeg",
+    "secondImage": null
+  },
+  {
     "id": "nuevo-064",
     "name": "vitrina acrilica de 4 niveles",
     "category": "Hogar y otros",
@@ -90,16 +262,16 @@
     "name": "Peluche Jesús",
     "category": "Juguetes y colección",
     "description": "Peluche Jesús que Respira y Transmite Paz Luz, Sonidos y Movimiento",
-    "unitPrice": 37,
+    "unitPrice": 33,
     "tiers": [
       {
         "minimum": 2,
-        "unitPrice": 35
+        "unitPrice": 31
       }
     ],
     "priceNote": "",
-    "image": "assets/products/nuevos/nuevo-056-1.jpg",
-    "secondImage": "assets/products/nuevos/nuevo-056-2.jpg",
+    "image": "assets/products/nuevos/nuevo-056-1.jpeg",
+    "secondImage": null,
     "active": false
   },
   {
@@ -764,23 +936,6 @@
     "image": "assets/products/product-073.jpg",
     "secondImage": "assets/products/product-alt-073.jpg",
     "page": 73
-  },
-  {
-    "id": "ficha-76",
-    "name": "Pulsera 7 chakras",
-    "category": "Accesorios y moda",
-    "description": "",
-    "unitPrice": 4.5,
-    "tiers": [
-      {
-        "minimum": 2,
-        "unitPrice": 3.5
-      }
-    ],
-    "priceNote": "Precio indicado en la ficha",
-    "image": "assets/products/product-076.jpg",
-    "secondImage": null,
-    "page": 76
   },
   {
     "id": "ficha-77",
@@ -2898,7 +3053,8 @@
     ],
     "priceNote": "",
     "image": "assets/products/nuevos/nuevo-072-1.jpeg",
-    "secondImage": "assets/products/nuevos/nuevo-072-2.jpeg"
+    "secondImage": "assets/products/nuevos/nuevo-072-2.jpeg",
+    "active": false
   },
   {
     "id": "nuevo-073",
@@ -2933,22 +3089,6 @@
     "secondImage": "assets/products/nuevos/nuevo-074-2.jpeg"
   },
   {
-    "id": "nuevo-075",
-    "name": "Electro mosquito",
-    "category": "Hogar y otros",
-    "description": "",
-    "unitPrice": 6.5,
-    "tiers": [
-      {
-        "minimum": 2,
-        "unitPrice": 5.5
-      }
-    ],
-    "priceNote": "",
-    "image": "assets/products/nuevos/nuevo-075-1.jpeg",
-    "secondImage": null
-  },
-  {
     "id": "nuevo-076",
     "name": "Lego formula 1",
     "category": "Juguetes y colección",
@@ -2981,22 +3121,6 @@
     "secondImage": null
   },
   {
-    "id": "nuevo-078",
-    "name": "Raqueta electrica",
-    "category": "Hogar y otros",
-    "description": "",
-    "unitPrice": 23,
-    "tiers": [
-      {
-        "minimum": 2,
-        "unitPrice": 22
-      }
-    ],
-    "priceNote": "",
-    "image": "assets/products/nuevos/nuevo-078-1.jpeg",
-    "secondImage": null
-  },
-  {
     "id": "nuevo-080",
     "name": "Ventilador kuromi",
     "category": "Accesorios y moda",
@@ -3013,22 +3137,6 @@
     "secondImage": null
   },
   {
-    "id": "nuevo-081",
-    "name": "Ventilador conejo",
-    "category": "Accesorios y moda",
-    "description": "",
-    "unitPrice": 11,
-    "tiers": [
-      {
-        "minimum": 2,
-        "unitPrice": 10
-      }
-    ],
-    "priceNote": "",
-    "image": "assets/products/nuevos/nuevo-081-1.jpeg",
-    "secondImage": null
-  },
-  {
     "id": "nuevo-082",
     "name": "Ventilador kwaii",
     "category": "Belleza y cuidado",
@@ -3042,38 +3150,6 @@
     ],
     "priceNote": "",
     "image": "assets/products/nuevos/nuevo-082-1.jpeg",
-    "secondImage": null
-  },
-  {
-    "id": "nuevo-083",
-    "name": "Crea tu squishy",
-    "category": "Juguetes y colección",
-    "description": "",
-    "unitPrice": 28,
-    "tiers": [
-      {
-        "minimum": 2,
-        "unitPrice": 26
-      }
-    ],
-    "priceNote": "",
-    "image": "assets/products/nuevos/nuevo-083-1.jpeg",
-    "secondImage": null
-  },
-  {
-    "id": "nuevo-084",
-    "name": "Mini aire acondicionado",
-    "category": "Hogar y otros",
-    "description": "",
-    "unitPrice": 22,
-    "tiers": [
-      {
-        "minimum": 2,
-        "unitPrice": 21
-      }
-    ],
-    "priceNote": "",
-    "image": "assets/products/nuevos/nuevo-084-1.jpeg",
     "secondImage": null
   },
   {

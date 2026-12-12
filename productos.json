@@ -1,5 +1,192 @@
 [
   {
+    "id": "nuevo-110",
+    "name": "audifonos P9",
+    "category": "Accesorios y moda",
+    "description": "",
+    "unitPrice": 10.5,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 9.5
+      }
+    ],
+    "priceNote": "",
+    "image": "assets/products/nuevos/nuevo-110-1.jpeg",
+    "secondImage": null
+  },
+  {
+    "id": "nuevo-109",
+    "name": "baston",
+    "category": "Accesorios y moda",
+    "description": "",
+    "unitPrice": 22,
+    "tiers": [],
+    "priceNote": "",
+    "image": "assets/products/nuevos/nuevo-109-1.jpeg",
+    "secondImage": null
+  },
+  {
+    "id": "nuevo-108",
+    "name": "mini ventilador portatil",
+    "category": "Accesorios y moda",
+    "description": "",
+    "unitPrice": 18,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 17
+      }
+    ],
+    "priceNote": "",
+    "image": "assets/products/nuevos/nuevo-108-1.jpeg",
+    "secondImage": null
+  },
+  {
+    "id": "nuevo-107",
+    "name": "mini ventilador",
+    "category": "Accesorios y moda",
+    "description": "",
+    "unitPrice": 9,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 8
+      }
+    ],
+    "priceNote": "",
+    "image": "assets/products/nuevos/nuevo-107-1.jpeg",
+    "secondImage": null
+  },
+  {
+    "id": "nuevo-106",
+    "name": "mini ventilador",
+    "category": "Accesorios y moda",
+    "description": "",
+    "unitPrice": 19,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 17
+      }
+    ],
+    "priceNote": "",
+    "image": "assets/products/nuevos/nuevo-106-1.jpeg",
+    "secondImage": null
+  },
+  {
+    "id": "nuevo-105",
+    "name": "mecha de construccion",
+    "category": "Juguetes y colección",
+    "description": "",
+    "unitPrice": 54,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 53
+      }
+    ],
+    "priceNote": "",
+    "image": "assets/products/nuevos/nuevo-105-1.jpeg",
+    "secondImage": null
+  },
+  {
+    "id": "nuevo-104",
+    "name": "optimus",
+    "category": "Juguetes y colección",
+    "description": "",
+    "unitPrice": 43,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 42
+      }
+    ],
+    "priceNote": "",
+    "image": "assets/products/nuevos/nuevo-104-1.jpeg",
+    "secondImage": null
+  },
+  {
+    "id": "nuevo-103",
+    "name": "bumblebee",
+    "category": "Juguetes y colección",
+    "description": "",
+    "unitPrice": 43,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 42
+      }
+    ],
+    "priceNote": "",
+    "image": "assets/products/nuevos/nuevo-103-1.jpeg",
+    "secondImage": null
+  },
+  {
+    "id": "nuevo-102",
+    "name": "formula 1",
+    "category": "Juguetes y colección",
+    "description": "",
+    "unitPrice": 97,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 96
+      }
+    ],
+    "priceNote": "",
+    "image": "assets/products/nuevos/nuevo-102-1.jpeg",
+    "secondImage": null
+  },
+  {
+    "id": "nuevo-101",
+    "name": "castillo",
+    "category": "Juguetes y colección",
+    "description": "",
+    "unitPrice": 43,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 42
+      }
+    ],
+    "priceNote": "",
+    "image": "assets/products/nuevos/nuevo-101-1.jpeg",
+    "secondImage": null
+  },
+  {
+    "id": "nuevo-100",
+    "name": "avioneta",
+    "category": "Juguetes y colección",
+    "description": "",
+    "unitPrice": 46,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 45
+      }
+    ],
+    "priceNote": "",
+    "image": "assets/products/nuevos/nuevo-100-1.jpeg",
+    "secondImage": null
+  },
+  {
+    "id": "nuevo-099",
+    "name": "tanque militar",
+    "category": "Juguetes y colección",
+    "description": "",
+    "unitPrice": 46,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 45
+      }
+    ],
+    "priceNote": "",
+    "image": "assets/products/nuevos/nuevo-099-1.jpeg",
+    "secondImage": null
+  },
+  {
     "id": "nuevo-098",
     "name": "piernitas",
     "category": "Accesorios y moda",
@@ -121,39 +308,6 @@
     ],
     "priceNote": "",
     "image": "assets/products/nuevos/nuevo-090-1.jpeg",
-    "secondImage": null
-  },
-  {
-    "id": "nuevo-089",
-    "name": "alfombra refrescante para mascotas",
-    "category": "Mascotas",
-    "description": "",
-    "unitPrice": 37,
-    "tiers": [
-      {
-        "minimum": 2,
-        "unitPrice": 35
-      }
-    ],
-    "priceNote": "",
-    "image": "assets/products/nuevos/nuevo-089-1.jpeg",
-    "secondImage": null,
-    "active": false
-  },
-  {
-    "id": "nuevo-088",
-    "name": "alfombra refrescante para mascotas",
-    "category": "Mascotas",
-    "description": "",
-    "unitPrice": 51,
-    "tiers": [
-      {
-        "minimum": 2,
-        "unitPrice": 49
-      }
-    ],
-    "priceNote": "",
-    "image": "assets/products/nuevos/nuevo-088-1.jpeg",
     "secondImage": null
   },
   {
@@ -402,24 +556,6 @@
     "image": "assets/products/nuevos/ficha-16-1.png",
     "secondImage": null,
     "page": 16
-  },
-  {
-    "id": "ficha-17",
-    "name": "Figura Goku · Dragon Ball",
-    "category": "Juguetes y colección",
-    "description": "",
-    "unitPrice": 52,
-    "tiers": [
-      {
-        "minimum": 2,
-        "unitPrice": 50
-      }
-    ],
-    "priceNote": "Precio indicado en la ficha",
-    "image": "assets/products/product-017.jpg",
-    "secondImage": "assets/products/product-alt-017.jpg",
-    "page": 17,
-    "active": false
   },
   {
     "id": "ficha-20",
@@ -920,23 +1056,6 @@
     "image": "assets/products/product-071.jpg",
     "secondImage": null,
     "page": 71
-  },
-  {
-    "id": "ficha-73",
-    "name": "Termo con 2 tazas · 500 ml",
-    "category": "Hogar y otros",
-    "description": "",
-    "unitPrice": 9,
-    "tiers": [
-      {
-        "minimum": 2,
-        "unitPrice": 8
-      }
-    ],
-    "priceNote": "Precio indicado en la ficha",
-    "image": "assets/products/product-073.jpg",
-    "secondImage": "assets/products/product-alt-073.jpg",
-    "page": 73
   },
   {
     "id": "ficha-77",
@@ -2660,29 +2779,12 @@
     "page": null
   },
   {
-    "id": "nuevo-011",
-    "name": "Cartas BTS · 55 piezas",
-    "category": "Papelería y K-pop",
-    "description": "Paquete de 55 cartas BTS.",
-    "unitPrice": 9,
-    "tiers": [],
-    "priceNote": "",
-    "image": "assets/products/nuevos/nuevo-011-1.png",
-    "secondImage": null,
-    "page": null
-  },
-  {
     "id": "nuevo-015",
     "name": "Dúo de peluches Luffy y Zoro · 20 cm",
     "category": "Juguetes y colección",
     "description": "Set de 2 peluches de Luffy y Zoro. Miden aproximadamente 20 cm.",
-    "unitPrice": 39,
-    "tiers": [
-      {
-        "minimum": 2,
-        "unitPrice": 37
-      }
-    ],
+    "unitPrice": 37,
+    "tiers": [],
     "priceNote": "",
     "image": "assets/products/nuevos/nuevo-015-1.png",
     "secondImage": null,
@@ -3162,17 +3264,6 @@
     "tiers": [],
     "priceNote": "",
     "image": "assets/products/nuevos/nuevo-085-1.jpeg",
-    "secondImage": null
-  },
-  {
-    "id": "nuevo-086",
-    "name": "Mini moto",
-    "category": "Juguetes y colección",
-    "description": "",
-    "unitPrice": 5.5,
-    "tiers": [],
-    "priceNote": "",
-    "image": "assets/products/nuevos/nuevo-086-1.jpeg",
     "secondImage": null
   }
 ]

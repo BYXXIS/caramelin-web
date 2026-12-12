@@ -1,5 +1,27 @@
 [
   {
+    "id": "nuevo-112",
+    "name": "mesa",
+    "category": "Hogar y otros",
+    "description": "",
+    "unitPrice": null,
+    "tiers": [],
+    "priceNote": "Precio por unidad: consultar.",
+    "image": "assets/products/nuevos/nuevo-112-1.jpeg",
+    "secondImage": null
+  },
+  {
+    "id": "nuevo-111",
+    "name": "ducha portatil",
+    "category": "Hogar y otros",
+    "description": "",
+    "unitPrice": 25,
+    "tiers": [],
+    "priceNote": "",
+    "image": "assets/products/nuevos/nuevo-111-1.jpeg",
+    "secondImage": null
+  },
+  {
     "id": "nuevo-110",
     "name": "audifonos P9",
     "category": "Accesorios y moda",

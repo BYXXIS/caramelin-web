@@ -1,5 +1,96 @@
 [
   {
+    "id": "nuevo-118",
+    "name": "Set de Harry Potter",
+    "category": "Juguetes y colección",
+    "description": "",
+    "unitPrice": 89,
+    "tiers": [],
+    "priceNote": "",
+    "image": "assets/products/nuevos/nuevo-118-1.jpeg",
+    "secondImage": null
+  },
+  {
+    "id": "nuevo-117",
+    "name": "Lego deportivo",
+    "category": "Juguetes y colección",
+    "description": "",
+    "unitPrice": 40,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 38
+      }
+    ],
+    "priceNote": "",
+    "image": "assets/products/nuevos/nuevo-117-1.jpeg",
+    "secondImage": null
+  },
+  {
+    "id": "nuevo-116",
+    "name": "Lego deportivo",
+    "category": "Juguetes y colección",
+    "description": "",
+    "unitPrice": 40,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 38
+      }
+    ],
+    "priceNote": "",
+    "image": "assets/products/nuevos/nuevo-116-1.png",
+    "secondImage": null
+  },
+  {
+    "id": "nuevo-115",
+    "name": "Lego deportivo",
+    "category": "Juguetes y colección",
+    "description": "",
+    "unitPrice": 40,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 38
+      }
+    ],
+    "priceNote": "",
+    "image": "assets/products/nuevos/nuevo-115-1.png",
+    "secondImage": null
+  },
+  {
+    "id": "nuevo-114",
+    "name": "mini ventilador",
+    "category": "Accesorios y moda",
+    "description": "",
+    "unitPrice": 22,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 20
+      }
+    ],
+    "priceNote": "",
+    "image": "assets/products/nuevos/nuevo-114-1.jpeg",
+    "secondImage": null
+  },
+  {
+    "id": "nuevo-113",
+    "name": "Porta papel navideño",
+    "category": "Hogar y otros",
+    "description": "",
+    "unitPrice": 7,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 6
+      }
+    ],
+    "priceNote": "",
+    "image": "assets/products/nuevos/nuevo-113-1.jpeg",
+    "secondImage": null
+  },
+  {
     "id": "nuevo-112",
     "name": "mesa",
     "category": "Hogar y otros",
@@ -333,22 +424,6 @@
     "secondImage": null
   },
   {
-    "id": "nuevo-087",
-    "name": "alfombra refrescante para mascotas",
-    "category": "Mascotas",
-    "description": "",
-    "unitPrice": 19,
-    "tiers": [
-      {
-        "minimum": 2,
-        "unitPrice": 17
-      }
-    ],
-    "priceNote": "",
-    "image": "assets/products/nuevos/nuevo-087-1.jpeg",
-    "secondImage": null
-  },
-  {
     "id": "nuevo-064",
     "name": "vitrina acrilica de 4 niveles",
     "category": "Hogar y otros",
@@ -461,28 +536,6 @@
     "priceNote": "",
     "image": "assets/products/nuevos/nuevo-055-1.webp",
     "secondImage": "assets/products/nuevos/nuevo-055-2.jpg"
-  },
-  {
-    "id": "nuevo-054",
-    "name": "Porsche Racing 386 Piezas Control Remoto",
-    "category": "Juguetes y colección",
-    "description": "Carro Armable Porsche Racing 386 Piezas Control Remoto",
-    "unitPrice": 55,
-    "tiers": [],
-    "priceNote": "",
-    "image": "assets/products/nuevos/nuevo-054-1.jpg",
-    "secondImage": "assets/products/nuevos/nuevo-054-2.webp"
-  },
-  {
-    "id": "nuevo-053",
-    "name": "Camioneta Lego, Control Remoto",
-    "category": "Juguetes y colección",
-    "description": "camioneta pick-up armable de bloques de construcción a control remoto, que parece corresponder al set Jiqile No. 70006 (\"Racing\", de 369 piezas)",
-    "unitPrice": 55,
-    "tiers": [],
-    "priceNote": "",
-    "image": "assets/products/nuevos/nuevo-053-1.webp",
-    "secondImage": "assets/products/nuevos/nuevo-053-2.webp"
   },
   {
     "id": "ficha-4",
@@ -837,23 +890,6 @@
     "image": "assets/products/nuevos/ficha-49-1.webp",
     "secondImage": "assets/products/nuevos/ficha-49-2.webp",
     "page": 49
-  },
-  {
-    "id": "ficha-50",
-    "name": "Bolsa Snoopy · 40 × 30 cm",
-    "category": "Accesorios y moda",
-    "description": "",
-    "unitPrice": 17,
-    "tiers": [
-      {
-        "minimum": 2,
-        "unitPrice": 15.9
-      }
-    ],
-    "priceNote": "",
-    "image": "assets/products/nuevos/ficha-50-1.png",
-    "secondImage": "assets/products/nuevos/ficha-50-2.webp",
-    "page": 50
   },
   {
     "id": "ficha-51",
@@ -3037,22 +3073,6 @@
     "secondImage": "assets/products/nuevos/nuevo-049-2.jpeg"
   },
   {
-    "id": "nuevo-050",
-    "name": "Adornos navideños",
-    "category": "Juguetes y colección",
-    "description": "",
-    "unitPrice": 9,
-    "tiers": [
-      {
-        "minimum": 2,
-        "unitPrice": 7.49
-      }
-    ],
-    "priceNote": "",
-    "image": "assets/products/nuevos/nuevo-050-1.webp",
-    "secondImage": "assets/products/nuevos/nuevo-050-2.webp"
-  },
-  {
     "id": "nuevo-052",
     "name": "luces decorativas LED",
     "category": "Hogar y otros",
@@ -3179,7 +3199,7 @@
     "priceNote": "",
     "image": "assets/products/nuevos/nuevo-072-1.jpeg",
     "secondImage": "assets/products/nuevos/nuevo-072-2.jpeg",
-    "active": false
+    "active": true
   },
   {
     "id": "nuevo-073",
@@ -3196,22 +3216,6 @@
     "priceNote": "",
     "image": "assets/products/nuevos/nuevo-073-1.jpeg",
     "secondImage": "assets/products/nuevos/nuevo-073-2.jpeg"
-  },
-  {
-    "id": "nuevo-074",
-    "name": "Ventilador de mano",
-    "category": "Accesorios y moda",
-    "description": "",
-    "unitPrice": 18,
-    "tiers": [
-      {
-        "minimum": 2,
-        "unitPrice": 16.5
-      }
-    ],
-    "priceNote": "",
-    "image": "assets/products/nuevos/nuevo-074-1.jpeg",
-    "secondImage": "assets/products/nuevos/nuevo-074-2.jpeg"
   },
   {
     "id": "nuevo-076",

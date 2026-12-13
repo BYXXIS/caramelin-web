@@ -4,11 +4,11 @@
     "name": "Squishy magico",
     "category": "Juguetes y colección",
     "description": "",
-    "unitPrice": 41,
+    "unitPrice": 44,
     "tiers": [
       {
         "minimum": 2,
-        "unitPrice": 39
+        "unitPrice": 42
       }
     ],
     "priceNote": "",

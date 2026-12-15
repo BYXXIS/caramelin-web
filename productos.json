@@ -1,5 +1,85 @@
 [
   {
+    "id": "nuevo-125",
+    "name": "Desodorante de arroz",
+    "category": "Belleza y cuidado",
+    "description": "",
+    "unitPrice": 6,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 4
+      }
+    ],
+    "priceNote": "",
+    "image": "assets/products/nuevos/nuevo-125-1.png",
+    "secondImage": null
+  },
+  {
+    "id": "nuevo-124",
+    "name": "foco led anti mosquito",
+    "category": "Hogar y otros",
+    "description": "",
+    "unitPrice": 13,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 11
+      }
+    ],
+    "priceNote": "",
+    "image": "assets/products/nuevos/nuevo-124-1.png",
+    "secondImage": null
+  },
+  {
+    "id": "nuevo-123",
+    "name": "Crea tu squishy",
+    "category": "Juguetes y colección",
+    "description": "",
+    "unitPrice": 30,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 28
+      }
+    ],
+    "priceNote": "",
+    "image": "assets/products/nuevos/nuevo-123-1.png",
+    "secondImage": null
+  },
+  {
+    "id": "nuevo-122",
+    "name": "abanico",
+    "category": "Accesorios y moda",
+    "description": "",
+    "unitPrice": 3.5,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 2.5
+      }
+    ],
+    "priceNote": "",
+    "image": "assets/products/nuevos/nuevo-122-1.png",
+    "secondImage": null
+  },
+  {
+    "id": "nuevo-121",
+    "name": "Lapicero grabadora de voz",
+    "category": "Juguetes y colección",
+    "description": "",
+    "unitPrice": 9,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 8
+      }
+    ],
+    "priceNote": "",
+    "image": "assets/products/nuevos/nuevo-121-1.png",
+    "secondImage": null
+  },
+  {
     "id": "nuevo-120",
     "name": "Squishy magico",
     "category": "Juguetes y colección",

@@ -183,22 +183,6 @@
     "secondImage": null
   },
   {
-    "id": "nuevo-107",
-    "name": "mini ventilador",
-    "category": "Accesorios y moda",
-    "description": "",
-    "unitPrice": 9,
-    "tiers": [
-      {
-        "minimum": 2,
-        "unitPrice": 8
-      }
-    ],
-    "priceNote": "",
-    "image": "assets/products/nuevos/nuevo-107-1.jpeg",
-    "secondImage": null
-  },
-  {
     "id": "nuevo-106",
     "name": "mini ventilador",
     "category": "Accesorios y moda",
@@ -562,7 +546,8 @@
     "tiers": [],
     "priceNote": "",
     "image": "assets/products/nuevos/nuevo-055-1.webp",
-    "secondImage": "assets/products/nuevos/nuevo-055-2.jpg"
+    "secondImage": "assets/products/nuevos/nuevo-055-2.jpg",
+    "active": false
   },
   {
     "id": "ficha-4",
@@ -1023,23 +1008,6 @@
     "page": 59
   },
   {
-    "id": "ficha-63",
-    "name": "Porta lapicero One Piece",
-    "category": "Papelería y K-pop",
-    "description": "",
-    "unitPrice": 30,
-    "tiers": [
-      {
-        "minimum": 2,
-        "unitPrice": 26
-      }
-    ],
-    "priceNote": "",
-    "image": "assets/products/nuevos/ficha-63-1.png",
-    "secondImage": null,
-    "page": 63
-  },
-  {
     "id": "ficha-65",
     "name": "Soporte de aluminio",
     "category": "Hogar y otros",
@@ -1306,23 +1274,6 @@
     "image": "assets/products/product-088.jpg",
     "secondImage": "assets/products/product-alt-088.jpg",
     "page": 88
-  },
-  {
-    "id": "ficha-89",
-    "name": "Esfera Luffy One Piece · 10 cm",
-    "category": "Juguetes y colección",
-    "description": "",
-    "unitPrice": 17,
-    "tiers": [
-      {
-        "minimum": 2,
-        "unitPrice": 15
-      }
-    ],
-    "priceNote": "Precio indicado en la ficha",
-    "image": "assets/products/product-089.jpg",
-    "secondImage": "assets/products/product-alt-089.jpg",
-    "page": 89
   },
   {
     "id": "ficha-90",

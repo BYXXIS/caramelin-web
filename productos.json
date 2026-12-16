@@ -16,22 +16,6 @@
     "secondImage": null
   },
   {
-    "id": "nuevo-124",
-    "name": "foco led anti mosquito",
-    "category": "Hogar y otros",
-    "description": "",
-    "unitPrice": 13,
-    "tiers": [
-      {
-        "minimum": 2,
-        "unitPrice": 11
-      }
-    ],
-    "priceNote": "",
-    "image": "assets/products/nuevos/nuevo-124-1.png",
-    "secondImage": null
-  },
-  {
     "id": "nuevo-123",
     "name": "Crea tu squishy",
     "category": "Juguetes y colección",

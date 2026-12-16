@@ -599,7 +599,7 @@
     "priceNote": "",
     "image": "assets/products/nuevos/nuevo-056-1.jpeg",
     "secondImage": null,
-    "active": false
+    "active": true
   },
   {
     "id": "nuevo-055",

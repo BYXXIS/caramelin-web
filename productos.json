@@ -45,7 +45,8 @@
     ],
     "priceNote": "",
     "image": "assets/products/nuevos/nuevo-123-1.png",
-    "secondImage": null
+    "secondImage": null,
+    "active": false
   },
   {
     "id": "nuevo-122",

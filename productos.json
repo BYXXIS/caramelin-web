@@ -559,8 +559,8 @@
       }
     ],
     "priceNote": "",
-    "image": "assets/products/nuevos/nuevo-062-1.webp",
-    "secondImage": "assets/products/nuevos/nuevo-062-2.jpg"
+    "image": "assets/products/nuevos/nuevo-062-1.png",
+    "secondImage": null
   },
   {
     "id": "nuevo-061",
@@ -870,8 +870,8 @@
     "unitPrice": 2.5,
     "tiers": [],
     "priceNote": "",
-    "image": "assets/products/nuevos/ficha-36-1.jpg",
-    "secondImage": "assets/products/nuevos/ficha-36-2.jpg",
+    "image": "assets/products/nuevos/ficha-36-1.png",
+    "secondImage": null,
     "page": 36
   },
   {
@@ -916,8 +916,8 @@
     "unitPrice": 16,
     "tiers": [],
     "priceNote": "",
-    "image": "assets/products/nuevos/ficha-45-1.jpg",
-    "secondImage": "assets/products/nuevos/ficha-45-2.jpg",
+    "image": "assets/products/nuevos/ficha-45-1.png",
+    "secondImage": null,
     "page": 45
   },
   {
@@ -996,8 +996,8 @@
       }
     ],
     "priceNote": "Precio por unidad: consultar.",
-    "image": "assets/products/nuevos/ficha-51-1.jpg",
-    "secondImage": "assets/products/nuevos/ficha-51-2.webp",
+    "image": "assets/products/nuevos/ficha-51-1.png",
+    "secondImage": null,
     "page": 51
   },
   {
@@ -1013,8 +1013,8 @@
       }
     ],
     "priceNote": "",
-    "image": "assets/products/nuevos/ficha-52-1.jpg",
-    "secondImage": "assets/products/nuevos/ficha-52-2.jpg",
+    "image": "assets/products/nuevos/ficha-52-1.png",
+    "secondImage": null,
     "page": 52
   },
   {
@@ -1054,8 +1054,8 @@
     "unitPrice": 8.5,
     "tiers": [],
     "priceNote": "",
-    "image": "assets/products/nuevos/ficha-57-1.jpg",
-    "secondImage": "assets/products/nuevos/ficha-57-2.webp",
+    "image": "assets/products/nuevos/ficha-57-1.png",
+    "secondImage": null,
     "page": 57
   },
   {
@@ -1097,15 +1097,11 @@
       {
         "minimum": 2,
         "unitPrice": 3
-      },
-      {
-        "minimum": 12,
-        "unitPrice": 2.5
       }
     ],
-    "priceNote": "2 unidades: S/ 3.00 c/u · 12 unidades: S/ 2.50 c/u.",
-    "image": "assets/products/product-065.jpg",
-    "secondImage": "assets/products/product-alt-065.jpg",
+    "priceNote": "Precio por unidad: consultar.",
+    "image": "assets/products/nuevos/ficha-65-1.png",
+    "secondImage": null,
     "page": 65
   },
   {
@@ -1132,9 +1128,9 @@
     "description": "",
     "unitPrice": 19,
     "tiers": [],
-    "priceNote": "Precio indicado en la ficha",
-    "image": "assets/products/product-067.jpg",
-    "secondImage": "assets/products/product-alt-067.jpg",
+    "priceNote": "",
+    "image": "assets/products/nuevos/ficha-67-1.png",
+    "secondImage": null,
     "page": 67
   },
   {
@@ -1149,9 +1145,9 @@
         "unitPrice": 1.5
       }
     ],
-    "priceNote": "Desde 12 unidades: S/ 1.50 c/u (12 por S/ 18.00).",
-    "image": "assets/products/product-068.jpg",
-    "secondImage": "assets/products/product-alt-068.jpg",
+    "priceNote": "Precio por unidad: consultar.",
+    "image": "assets/products/nuevos/ficha-68-1.png",
+    "secondImage": null,
     "page": 68
   },
   {
@@ -1161,9 +1157,9 @@
     "description": "",
     "unitPrice": 59,
     "tiers": [],
-    "priceNote": "Precio indicado en la ficha",
-    "image": "assets/products/product-069.jpg",
-    "secondImage": "assets/products/product-alt-069.jpg",
+    "priceNote": "",
+    "image": "assets/products/nuevos/ficha-69-1.png",
+    "secondImage": null,
     "page": 69
   },
   {
@@ -1173,9 +1169,9 @@
     "description": "",
     "unitPrice": 17,
     "tiers": [],
-    "priceNote": "Precio indicado en la ficha",
-    "image": "assets/products/product-070.jpg",
-    "secondImage": "assets/products/product-alt-070.jpg",
+    "priceNote": "",
+    "image": "assets/products/nuevos/ficha-70-1.png",
+    "secondImage": null,
     "page": 70
   },
   {
@@ -1185,8 +1181,8 @@
     "description": "",
     "unitPrice": 12.5,
     "tiers": [],
-    "priceNote": "Precio indicado en la ficha",
-    "image": "assets/products/product-071.jpg",
+    "priceNote": "",
+    "image": "assets/products/nuevos/ficha-71-1.png",
     "secondImage": null,
     "page": 71
   },
@@ -1203,8 +1199,8 @@
       }
     ],
     "priceNote": "",
-    "image": "assets/products/product-077.jpg",
-    "secondImage": "assets/products/product-alt-077.jpg",
+    "image": "assets/products/nuevos/ficha-77-1.png",
+    "secondImage": null,
     "page": 77
   },
   {
@@ -1219,9 +1215,9 @@
         "unitPrice": 12.5
       }
     ],
-    "priceNote": "Precio indicado en la ficha",
-    "image": "assets/products/product-078.jpg",
-    "secondImage": "assets/products/product-alt-078.jpg",
+    "priceNote": "",
+    "image": "assets/products/nuevos/ficha-78-1.png",
+    "secondImage": null,
     "page": 78
   },
   {
@@ -1236,9 +1232,9 @@
         "unitPrice": 16
       }
     ],
-    "priceNote": "Precio indicado en la ficha",
-    "image": "assets/products/product-079.jpg",
-    "secondImage": "assets/products/product-alt-079.jpg",
+    "priceNote": "",
+    "image": "assets/products/nuevos/ficha-79-1.png",
+    "secondImage": null,
     "page": 79
   },
   {
@@ -1248,9 +1244,9 @@
     "description": "",
     "unitPrice": 43,
     "tiers": [],
-    "priceNote": "Precio indicado en la ficha",
-    "image": "assets/products/product-080.jpg",
-    "secondImage": "assets/products/product-alt-080.jpg",
+    "priceNote": "",
+    "image": "assets/products/nuevos/ficha-80-1.png",
+    "secondImage": null,
     "page": 80
   },
   {
@@ -1265,9 +1261,9 @@
         "unitPrice": 4.5
       }
     ],
-    "priceNote": "Precio indicado en la ficha",
-    "image": "assets/products/product-081.jpg",
-    "secondImage": "assets/products/product-alt-081.jpg",
+    "priceNote": "",
+    "image": "assets/products/nuevos/ficha-81-1.png",
+    "secondImage": null,
     "page": 81
   },
   {
@@ -1282,8 +1278,8 @@
         "unitPrice": 5.5
       }
     ],
-    "priceNote": "Precio indicado en la ficha",
-    "image": "assets/products/product-082.jpg",
+    "priceNote": "",
+    "image": "assets/products/nuevos/ficha-82-1.png",
     "secondImage": null,
     "page": 82
   },
@@ -1299,9 +1295,9 @@
         "unitPrice": 4.5
       }
     ],
-    "priceNote": "Precio indicado en la ficha",
-    "image": "assets/products/product-084.jpg",
-    "secondImage": "assets/products/product-alt-084.jpg",
+    "priceNote": "",
+    "image": "assets/products/nuevos/ficha-84-1.png",
+    "secondImage": null,
     "page": 84
   },
   {
@@ -1316,9 +1312,9 @@
         "unitPrice": 20
       }
     ],
-    "priceNote": "Precio indicado en la ficha",
-    "image": "assets/products/product-086.jpg",
-    "secondImage": "assets/products/product-alt-086.jpg",
+    "priceNote": "",
+    "image": "assets/products/nuevos/ficha-86-1.png",
+    "secondImage": null,
     "page": 86
   },
   {
@@ -1327,15 +1323,10 @@
     "category": "Accesorios y moda",
     "description": "",
     "unitPrice": null,
-    "tiers": [
-      {
-        "minimum": 12,
-        "unitPrice": 1.0416666666666667
-      }
-    ],
-    "priceNote": "Paquete de 12: S/ 12.50 en total.",
-    "image": "assets/products/product-087.jpg",
-    "secondImage": "assets/products/product-alt-087.jpg",
+    "tiers": [],
+    "priceNote": "Precio por unidad: consultar.",
+    "image": "assets/products/nuevos/ficha-87-1.png",
+    "secondImage": null,
     "page": 87
   },
   {
@@ -1367,9 +1358,9 @@
         "unitPrice": 15
       }
     ],
-    "priceNote": "Precio indicado en la ficha",
-    "image": "assets/products/product-090.jpg",
-    "secondImage": "assets/products/product-alt-090.jpg",
+    "priceNote": "",
+    "image": "assets/products/nuevos/ficha-90-1.png",
+    "secondImage": null,
     "page": 90
   },
   {
@@ -1379,9 +1370,9 @@
     "description": "",
     "unitPrice": 39,
     "tiers": [],
-    "priceNote": "Precio indicado en la ficha",
-    "image": "assets/products/product-091.jpg",
-    "secondImage": "assets/products/product-alt-091.jpg",
+    "priceNote": "",
+    "image": "assets/products/nuevos/ficha-91-1.png",
+    "secondImage": null,
     "page": 91
   },
   {
@@ -1396,9 +1387,9 @@
         "unitPrice": 4
       }
     ],
-    "priceNote": "Precio indicado en la ficha",
-    "image": "assets/products/product-092.jpg",
-    "secondImage": "assets/products/product-alt-092.jpg",
+    "priceNote": "",
+    "image": "assets/products/nuevos/ficha-92-1.png",
+    "secondImage": null,
     "page": 92
   },
   {
@@ -1413,9 +1404,9 @@
         "unitPrice": 2.25
       }
     ],
-    "priceNote": "Paquete de 10: S/ 22.50 en total.",
-    "image": "assets/products/product-093.jpg",
-    "secondImage": "assets/products/product-alt-093.jpg",
+    "priceNote": "Precio por unidad: consultar.",
+    "image": "assets/products/nuevos/ficha-93-1.png",
+    "secondImage": null,
     "page": 93
   },
   {
@@ -1425,9 +1416,9 @@
     "description": "",
     "unitPrice": 5,
     "tiers": [],
-    "priceNote": "Precio indicado en la ficha",
-    "image": "assets/products/product-094.jpg",
-    "secondImage": "assets/products/product-alt-094.jpg",
+    "priceNote": "",
+    "image": "assets/products/nuevos/ficha-94-1.png",
+    "secondImage": null,
     "page": 94
   },
   {
@@ -1442,9 +1433,9 @@
         "unitPrice": 8
       }
     ],
-    "priceNote": "Precio indicado en la ficha",
-    "image": "assets/products/product-095.jpg",
-    "secondImage": "assets/products/product-alt-095.jpg",
+    "priceNote": "",
+    "image": "assets/products/nuevos/ficha-95-1.png",
+    "secondImage": null,
     "page": 95
   },
   {
@@ -3127,8 +3118,8 @@
       }
     ],
     "priceNote": "",
-    "image": "assets/products/nuevos/nuevo-049-1.jpg",
-    "secondImage": "assets/products/nuevos/nuevo-049-2.jpeg"
+    "image": "assets/products/nuevos/nuevo-049-1.png",
+    "secondImage": null
   },
   {
     "id": "nuevo-052",

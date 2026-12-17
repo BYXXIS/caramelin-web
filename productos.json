@@ -1,5 +1,48 @@
 [
   {
+    "id": "nuevo-129",
+    "name": "Visera con ventilador",
+    "category": "Juguetes y colección",
+    "description": "",
+    "unitPrice": 21,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 19
+      }
+    ],
+    "priceNote": "",
+    "image": "assets/products/nuevos/nuevo-129-1.png",
+    "secondImage": null
+  },
+  {
+    "id": "nuevo-128",
+    "name": "magic squishy",
+    "category": "Juguetes y colección",
+    "description": "",
+    "unitPrice": 15,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 13
+      }
+    ],
+    "priceNote": "",
+    "image": "assets/products/nuevos/nuevo-128-1.png",
+    "secondImage": null
+  },
+  {
+    "id": "nuevo-127",
+    "name": "set de squishy",
+    "category": "Juguetes y colección",
+    "description": "",
+    "unitPrice": 41,
+    "tiers": [],
+    "priceNote": "",
+    "image": "assets/products/nuevos/nuevo-127-1.png",
+    "secondImage": null
+  },
+  {
     "id": "nuevo-126",
     "name": "mochila gato",
     "category": "Juguetes y colección",
@@ -2897,23 +2940,6 @@
     ],
     "priceNote": "",
     "image": "assets/products/nuevos/lego-r2d2.jpg",
-    "secondImage": null,
-    "page": null
-  },
-  {
-    "id": "nuevo-018",
-    "name": "Set armable WALL-E · 217 piezas",
-    "category": "Juguetes y colección",
-    "description": "Set de bloques armables WALL-E de 217 piezas.",
-    "unitPrice": 19.5,
-    "tiers": [
-      {
-        "minimum": 2,
-        "unitPrice": 18.5
-      }
-    ],
-    "priceNote": "",
-    "image": "assets/products/nuevos/lego-walle.jpg",
     "secondImage": null,
     "page": null
   },

@@ -1,5 +1,117 @@
 [
   {
+    "id": "nuevo-136",
+    "name": "Pistola de Burbujas",
+    "category": "Juguetes y colección",
+    "description": "",
+    "unitPrice": 11,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 9
+      }
+    ],
+    "priceNote": "",
+    "image": "assets/products/nuevos/nuevo-136-1.png",
+    "secondImage": null
+  },
+  {
+    "id": "nuevo-135",
+    "name": "Pistola de Burbujas de Dinosaurio",
+    "category": "Juguetes y colección",
+    "description": "",
+    "unitPrice": 12,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 10.5
+      }
+    ],
+    "priceNote": "",
+    "image": "assets/products/nuevos/nuevo-135-1.png",
+    "secondImage": null
+  },
+  {
+    "id": "nuevo-134",
+    "name": "Tapa sol",
+    "category": "Hogar y otros",
+    "description": "",
+    "unitPrice": 15,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 13
+      }
+    ],
+    "priceNote": "",
+    "image": "assets/products/nuevos/nuevo-134-1.png",
+    "secondImage": null
+  },
+  {
+    "id": "nuevo-133",
+    "name": "ORGANIZADOR DE GORRAS",
+    "category": "Juguetes y colección",
+    "description": "",
+    "unitPrice": 10,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 8.5
+      }
+    ],
+    "priceNote": "",
+    "image": "assets/products/nuevos/nuevo-133-1.png",
+    "secondImage": null
+  },
+  {
+    "id": "nuevo-132",
+    "name": "lego a control remoto",
+    "category": "Juguetes y colección",
+    "description": "",
+    "unitPrice": 62,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 60
+      }
+    ],
+    "priceNote": "",
+    "image": "assets/products/nuevos/nuevo-132-1.png",
+    "secondImage": null
+  },
+  {
+    "id": "nuevo-131",
+    "name": "lego a control remoto",
+    "category": "Juguetes y colección",
+    "description": "",
+    "unitPrice": 62,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 60
+      }
+    ],
+    "priceNote": "",
+    "image": "assets/products/nuevos/nuevo-131-1.png",
+    "secondImage": null
+  },
+  {
+    "id": "nuevo-130",
+    "name": "visera ventilador",
+    "category": "Accesorios y moda",
+    "description": "",
+    "unitPrice": 21,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 19
+      }
+    ],
+    "priceNote": "",
+    "image": "assets/products/nuevos/nuevo-130-1.png",
+    "secondImage": null
+  },
+  {
     "id": "nuevo-129",
     "name": "Visera con ventilador",
     "category": "Juguetes y colección",
@@ -92,22 +204,6 @@
     "active": false
   },
   {
-    "id": "nuevo-122",
-    "name": "abanico",
-    "category": "Accesorios y moda",
-    "description": "",
-    "unitPrice": 3.5,
-    "tiers": [
-      {
-        "minimum": 2,
-        "unitPrice": 2.5
-      }
-    ],
-    "priceNote": "",
-    "image": "assets/products/nuevos/nuevo-122-1.png",
-    "secondImage": null
-  },
-  {
     "id": "nuevo-121",
     "name": "Lapicero grabadora de voz",
     "category": "Juguetes y colección",
@@ -132,18 +228,8 @@
     "tiers": [],
     "priceNote": "",
     "image": "assets/products/nuevos/nuevo-120-1.jpeg",
-    "secondImage": null
-  },
-  {
-    "id": "nuevo-118",
-    "name": "Set de Harry Potter",
-    "category": "Juguetes y colección",
-    "description": "",
-    "unitPrice": 89,
-    "tiers": [],
-    "priceNote": "",
-    "image": "assets/products/nuevos/nuevo-118-1.jpeg",
-    "secondImage": null
+    "secondImage": null,
+    "active": false
   },
   {
     "id": "nuevo-117",
@@ -191,22 +277,6 @@
     ],
     "priceNote": "",
     "image": "assets/products/nuevos/nuevo-115-1.png",
-    "secondImage": null
-  },
-  {
-    "id": "nuevo-113",
-    "name": "Porta papel navideño",
-    "category": "Hogar y otros",
-    "description": "",
-    "unitPrice": 7,
-    "tiers": [
-      {
-        "minimum": 2,
-        "unitPrice": 6
-      }
-    ],
-    "priceNote": "",
-    "image": "assets/products/nuevos/nuevo-113-1.jpeg",
     "secondImage": null
   },
   {
@@ -336,22 +406,6 @@
     ],
     "priceNote": "",
     "image": "assets/products/nuevos/nuevo-103-1.jpeg",
-    "secondImage": null
-  },
-  {
-    "id": "nuevo-102",
-    "name": "formula 1",
-    "category": "Juguetes y colección",
-    "description": "",
-    "unitPrice": 97,
-    "tiers": [
-      {
-        "minimum": 2,
-        "unitPrice": 96
-      }
-    ],
-    "priceNote": "",
-    "image": "assets/products/nuevos/nuevo-102-1.jpeg",
     "secondImage": null
   },
   {
@@ -613,23 +667,6 @@
     "secondImage": "assets/products/nuevos/nuevo-058-2.webp"
   },
   {
-    "id": "nuevo-056",
-    "name": "Peluche Jesús",
-    "category": "Juguetes y colección",
-    "description": "Peluche Jesús que Respira y Transmite Paz Luz, Sonidos y Movimiento",
-    "unitPrice": 33,
-    "tiers": [
-      {
-        "minimum": 2,
-        "unitPrice": 31
-      }
-    ],
-    "priceNote": "",
-    "image": "assets/products/nuevos/nuevo-056-1.jpeg",
-    "secondImage": null,
-    "active": true
-  },
-  {
     "id": "nuevo-055",
     "name": "auto deportivo rojo con control remoto",
     "category": "Juguetes y colección",
@@ -713,18 +750,6 @@
     "page": 10
   },
   {
-    "id": "ficha-15",
-    "name": "Organizador acrílico · 5 niveles",
-    "category": "Hogar y otros",
-    "description": "",
-    "unitPrice": 12,
-    "tiers": [],
-    "priceNote": "",
-    "image": "assets/products/nuevos/ficha-15-1.png",
-    "secondImage": null,
-    "page": 15
-  },
-  {
     "id": "ficha-16",
     "name": "Disfraz de Chucky para mascota",
     "category": "Mascotas",
@@ -735,23 +760,6 @@
     "image": "assets/products/nuevos/ficha-16-1.png",
     "secondImage": null,
     "page": 16
-  },
-  {
-    "id": "ficha-20",
-    "name": "Bicicleta deportiva armable",
-    "category": "Juguetes y colección",
-    "description": "",
-    "unitPrice": 12.5,
-    "tiers": [
-      {
-        "minimum": 2,
-        "unitPrice": 11
-      }
-    ],
-    "priceNote": "",
-    "image": "assets/products/nuevos/ficha-20-1.webp",
-    "secondImage": "assets/products/nuevos/ficha-20-2.webp",
-    "page": 20
   },
   {
     "id": "ficha-21",
@@ -805,18 +813,6 @@
     "page": 26
   },
   {
-    "id": "ficha-27",
-    "name": "Mini bicicleta estática",
-    "category": "Juguetes y colección",
-    "description": "",
-    "unitPrice": 69,
-    "tiers": [],
-    "priceNote": "",
-    "image": "assets/products/nuevos/ficha-27-1.jpg",
-    "secondImage": null,
-    "page": 27
-  },
-  {
     "id": "ficha-29",
     "name": "Protector de auto · 49 × 106 cm",
     "category": "Hogar y otros",
@@ -827,23 +823,6 @@
     "image": "assets/products/nuevos/ficha-29-1.jpg",
     "secondImage": "assets/products/nuevos/ficha-29-2.webp",
     "page": 29
-  },
-  {
-    "id": "ficha-30",
-    "name": "Toallitas húmedas para mascota · 80 piezas",
-    "category": "Mascotas",
-    "description": "",
-    "unitPrice": 5.5,
-    "tiers": [
-      {
-        "minimum": 2,
-        "unitPrice": 4
-      }
-    ],
-    "priceNote": "",
-    "image": "assets/products/nuevos/ficha-30-1.png",
-    "secondImage": null,
-    "page": 30
   },
   {
     "id": "ficha-32",
@@ -2098,18 +2077,6 @@
     "page": 150
   },
   {
-    "id": "ficha-151",
-    "name": "Destornillador eléctrico · 45 piezas",
-    "category": "Hogar y otros",
-    "description": "",
-    "unitPrice": 24,
-    "tiers": [],
-    "priceNote": "Precio indicado en la ficha",
-    "image": "assets/products/product-151.jpg",
-    "secondImage": "assets/products/product-alt-151.jpg",
-    "page": 151
-  },
-  {
     "id": "ficha-152",
     "name": "Collar Stitch y Ángela",
     "category": "Accesorios y moda",
@@ -2961,71 +2928,6 @@
     "page": null
   },
   {
-    "id": "nuevo-025",
-    "name": "Llego teclado sensorial",
-    "category": "Juguetes y colección",
-    "description": "",
-    "unitPrice": 7.5,
-    "tiers": [
-      {
-        "minimum": 2,
-        "unitPrice": 6.5
-      }
-    ],
-    "priceNote": "",
-    "image": "assets/products/nuevos/nuevo-025-1.png",
-    "secondImage": null
-  },
-  {
-    "id": "nuevo-030",
-    "name": "ESFERAS DE DRAGON BALL Z",
-    "category": "Juguetes y colección",
-    "description": "Presentación caja",
-    "unitPrice": 30,
-    "tiers": [
-      {
-        "minimum": 2,
-        "unitPrice": 28
-      }
-    ],
-    "priceNote": "",
-    "image": "assets/products/nuevos/nuevo-030-1.jpg",
-    "secondImage": null
-  },
-  {
-    "id": "nuevo-031",
-    "name": "Moto armable YANG JIAN · 890 piezas",
-    "category": "Juguetes y colección",
-    "description": "Set de construcción para armar una motocicleta deportiva en bloques. Incluye 890 piezas y está recomendado para mayores de 6 años.",
-    "unitPrice": 55,
-    "tiers": [],
-    "priceNote": "",
-    "image": "assets/products/nuevos/nuevo-031-1.png",
-    "secondImage": "assets/products/nuevos/nuevo-031-2.png"
-  },
-  {
-    "id": "nuevo-032",
-    "name": "Moto armable YANG JIAN · 890 piezas",
-    "category": "Juguetes y colección",
-    "description": "Set de construcción para armar una motocicleta deportiva en bloques. Incluye 890 piezas y está recomendado para mayores de 6 años.",
-    "unitPrice": 55,
-    "tiers": [],
-    "priceNote": "",
-    "image": "assets/products/nuevos/nuevo-032-1.png",
-    "secondImage": "assets/products/nuevos/nuevo-032-2.png"
-  },
-  {
-    "id": "nuevo-033",
-    "name": "Moto armable YANG JIAN · 890 piezas",
-    "category": "Juguetes y colección",
-    "description": "Set de construcción para armar una motocicleta deportiva en bloques. Incluye 890 piezas y está recomendado para mayores de 6 años.",
-    "unitPrice": 55,
-    "tiers": [],
-    "priceNote": "",
-    "image": "assets/products/nuevos/nuevo-033-1.png",
-    "secondImage": "assets/products/nuevos/nuevo-033-2.png"
-  },
-  {
     "id": "nuevo-034",
     "name": "Organizador de cables",
     "category": "Hogar y otros",
@@ -3040,22 +2942,6 @@
     "priceNote": "",
     "image": "assets/products/nuevos/nuevo-034-1.jpg",
     "secondImage": "assets/products/nuevos/nuevo-034-2.jpg"
-  },
-  {
-    "id": "nuevo-043",
-    "name": "Teclado sensorial",
-    "category": "Juguetes y colección",
-    "description": "",
-    "unitPrice": 6.5,
-    "tiers": [
-      {
-        "minimum": 2,
-        "unitPrice": 5.5
-      }
-    ],
-    "priceNote": "",
-    "image": "assets/products/nuevos/nuevo-043-1.png",
-    "secondImage": null
   },
   {
     "id": "nuevo-044",
@@ -3133,22 +3019,6 @@
     "secondImage": "assets/products/nuevos/nuevo-052-2.png"
   },
   {
-    "id": "nuevo-065",
-    "name": "Bebedero para mascotas",
-    "category": "Mascotas",
-    "description": "",
-    "unitPrice": 55,
-    "tiers": [
-      {
-        "minimum": 2,
-        "unitPrice": 55
-      }
-    ],
-    "priceNote": "",
-    "image": "assets/products/nuevos/nuevo-065-1.jpeg",
-    "secondImage": "assets/products/nuevos/nuevo-065-2.jpeg"
-  },
-  {
     "id": "nuevo-066",
     "name": "Ventilador de mano",
     "category": "Accesorios y moda",
@@ -3197,22 +3067,6 @@
     "secondImage": null
   },
   {
-    "id": "nuevo-070",
-    "name": "Lego girasol",
-    "category": "Juguetes y colección",
-    "description": "",
-    "unitPrice": 27,
-    "tiers": [
-      {
-        "minimum": 2,
-        "unitPrice": 26
-      }
-    ],
-    "priceNote": "",
-    "image": "assets/products/nuevos/nuevo-070-1.jpeg",
-    "secondImage": "assets/products/nuevos/nuevo-070-2.jpeg"
-  },
-  {
     "id": "nuevo-071",
     "name": "Lego girasol",
     "category": "Juguetes y colección",
@@ -3246,22 +3100,6 @@
     "active": true
   },
   {
-    "id": "nuevo-073",
-    "name": "Ventilador kwaii",
-    "category": "Accesorios y moda",
-    "description": "",
-    "unitPrice": 10.5,
-    "tiers": [
-      {
-        "minimum": 2,
-        "unitPrice": 9.5
-      }
-    ],
-    "priceNote": "",
-    "image": "assets/products/nuevos/nuevo-073-1.jpeg",
-    "secondImage": "assets/products/nuevos/nuevo-073-2.jpeg"
-  },
-  {
     "id": "nuevo-076",
     "name": "Lego formula 1",
     "category": "Juguetes y colección",
@@ -3291,38 +3129,6 @@
     ],
     "priceNote": "",
     "image": "assets/products/nuevos/nuevo-077-1.jpeg",
-    "secondImage": null
-  },
-  {
-    "id": "nuevo-080",
-    "name": "Ventilador kuromi",
-    "category": "Accesorios y moda",
-    "description": "",
-    "unitPrice": 14,
-    "tiers": [
-      {
-        "minimum": 2,
-        "unitPrice": 13
-      }
-    ],
-    "priceNote": "",
-    "image": "assets/products/nuevos/nuevo-080-1.jpeg",
-    "secondImage": null
-  },
-  {
-    "id": "nuevo-082",
-    "name": "Ventilador kwaii",
-    "category": "Belleza y cuidado",
-    "description": "",
-    "unitPrice": 10.5,
-    "tiers": [
-      {
-        "minimum": 2,
-        "unitPrice": 9.5
-      }
-    ],
-    "priceNote": "",
-    "image": "assets/products/nuevos/nuevo-082-1.jpeg",
     "secondImage": null
   },
   {

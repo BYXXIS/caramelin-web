@@ -219,23 +219,6 @@
     "secondImage": null
   },
   {
-    "id": "nuevo-123",
-    "name": "Crea tu squishy",
-    "category": "Juguetes y colección",
-    "description": "",
-    "unitPrice": 30,
-    "tiers": [
-      {
-        "minimum": 2,
-        "unitPrice": 28
-      }
-    ],
-    "priceNote": "",
-    "image": "assets/products/nuevos/nuevo-123-1.png",
-    "secondImage": null,
-    "active": false
-  },
-  {
     "id": "nuevo-121",
     "name": "Lapicero grabadora de voz",
     "category": "Juguetes y colección",

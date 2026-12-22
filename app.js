@@ -71,6 +71,13 @@ async function initializeStore() {
   const selections = {};
   const galleryIndexes = {};
   let activeCategory = "Todos";
+  const NEW_PRODUCT_WINDOW_MS = 24 * 60 * 60 * 1000;
+  const isNewProduct = product => {
+    const createdAt = Date.parse(product?.createdAt || "");
+    const age = Date.now() - createdAt;
+    return Number.isFinite(createdAt) && age >= 0 && age < NEW_PRODUCT_WINDOW_MS;
+  };
+  let noveltyTimer = null;
   const grid = document.querySelector("#product-grid");
   const search = document.querySelector("#search");
   const categoryFilters = document.querySelector("#category-filters");
@@ -114,12 +121,12 @@ async function initializeStore() {
   function renderProducts() {
     const q = normalizeSearch(search.value.trim());
     const found = PRODUCTS.filter(p => {
-      const inCategory = activeCategory === "Todos" || (activeCategory === "Novedades" ? p.id.startsWith("nuevo-") : p.category === activeCategory);
+      const inCategory = activeCategory === "Todos" || (activeCategory === "Novedades" ? isNewProduct(p) : p.category === activeCategory);
       return inCategory && normalizeSearch(`${p.name} ${p.description || ""}`).includes(q);
     }).sort((a, b) => {
-      const aNew = /^nuevo-\d+$/i.test(a.id), bNew = /^nuevo-\d+$/i.test(b.id);
+      const aNew = isNewProduct(a), bNew = isNewProduct(b);
       if (aNew !== bNew) return aNew ? -1 : 1;
-      if (aNew && bNew) return Number(b.id.match(/\d+/)[0]) - Number(a.id.match(/\d+/)[0]);
+      if (aNew && bNew) return Date.parse(b.createdAt) - Date.parse(a.createdAt);
       return 0;
     });
     catalogResults.textContent = ` ${found.length} ${found.length === 1 ? "producto" : "productos"}${q ? " encontrados" : activeCategory === "Novedades" ? " nuevos" : " en el catálogo"}`;
@@ -131,7 +138,7 @@ async function initializeStore() {
       const quantity = selections[p.id] || 1;
       const categoryLabel = `<p class="product-category">${escapeHtml(p.category)}</p>`;
       const description = p.description ? `<p class="product-description">${escapeHtml(p.description)}</p>` : "";
-      const newBadge = p.id.startsWith("nuevo-") ? `<span class="new-badge">Novedad</span>` : "";
+      const newBadge = isNewProduct(p) ? `<span class="new-badge">Novedad</span>` : "";
       const soldOutBadge = p.soldOut ? `<span class="sold-out-badge">AGOTADO</span>` : "";
       const availability = p.soldOut
         ? `<p class="availability-note is-sold-out"><span aria-hidden="true">●</span> Agotado por ahora</p>`
@@ -191,9 +198,10 @@ async function initializeStore() {
   document.querySelector("#detail-next").addEventListener("click", () => { detailGalleryIndex += 1; renderProductDetail(); });
   document.querySelector("#detail-add").addEventListener("click", () => { add(detailProductId, detailQuantity); productDetail.close(); });
   function renderCategoryFilters() {
-    const categories = ["Todos", ...(PRODUCTS.some(p => p.id.startsWith("nuevo-")) ? ["Novedades"] : []), ...CATEGORY_ORDER.filter(category => PRODUCTS.some(product => product.category === category))];
+    if (activeCategory === "Novedades" && !PRODUCTS.some(isNewProduct)) activeCategory = "Todos";
+    const categories = ["Todos", ...(PRODUCTS.some(isNewProduct) ? ["Novedades"] : []), ...CATEGORY_ORDER.filter(category => PRODUCTS.some(product => product.category === category))];
     categoryFilters.innerHTML = categories.map(category => {
-      const count = category === "Todos" ? PRODUCTS.length : category === "Novedades" ? PRODUCTS.filter(p => p.id.startsWith("nuevo-")).length : PRODUCTS.filter(p => p.category === category).length;
+      const count = category === "Todos" ? PRODUCTS.length : category === "Novedades" ? PRODUCTS.filter(isNewProduct).length : PRODUCTS.filter(p => p.category === category).length;
       return `<button class="filter${activeCategory === category ? " active" : ""}" type="button" data-category="${escapeAttr(category)}" aria-pressed="${activeCategory === category}">${escapeHtml(category)} <span>${count}</span></button>`;
     }).join("");
     categoryFilters.querySelectorAll("[data-category]").forEach(button => button.addEventListener("click", () => {
@@ -202,6 +210,18 @@ async function initializeStore() {
       renderProducts();
       categoryFilters.querySelector(`[data-category="${activeCategory}"]`)?.focus({ preventScroll: true });
     }));
+  }
+  function scheduleNoveltyExpiry() {
+    clearTimeout(noveltyTimer);
+    const now = Date.now();
+    const expirations = PRODUCTS.map(product => Date.parse(product.createdAt || "") + NEW_PRODUCT_WINDOW_MS).filter(expiration => Number.isFinite(expiration) && expiration > now);
+    if (!expirations.length) return;
+    const nextExpiry = Math.min(...expirations);
+    noveltyTimer = setTimeout(() => {
+      renderCategoryFilters();
+      renderProducts();
+      scheduleNoveltyExpiry();
+    }, Math.min(nextExpiry - now + 20, 2147483647));
   }
   function changeGallery(id, delta) {
     const product = PRODUCTS.find(item => item.id === id);
@@ -310,7 +330,7 @@ async function initializeStore() {
   }));
   whatsappChoice.addEventListener("click", event => { if (event.target === whatsappChoice) whatsappChoice.close(); });
   document.addEventListener("keydown", e => { if (e.key === "Escape") closeCart(); });
-  renderCategoryFilters(); renderProducts(); renderCart();
+  renderCategoryFilters(); renderProducts(); renderCart(); scheduleNoveltyExpiry();
 }
 
 initializeStore();

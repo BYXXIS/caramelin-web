@@ -513,8 +513,10 @@ footer{border-top:1px solid #f2e9ef;background:#fffdfd}
 .catalog .product-order .add-button{min-height:38px;padding:9px 14px;border-radius:13px;background:#d28eac;color:#fff;font-size:11px;box-shadow:0 5px 12px #d28eac2b}
 .catalog .product-order .add-button:hover{background:#bd7597}
 .catalog .new-badge{top:12px;left:12px;border:1px solid #fff;background:#fffdf0f2;color:#835872;box-shadow:0 4px 12px #40334618}
-.catalog .sold-out-badge{position:absolute;top:12px;right:12px;z-index:3;display:inline-flex;align-items:center;min-height:28px;padding:5px 10px;border:1px solid #eadce5;border-radius:30px;background:#fff;color:#8d536d;font:700 10px/1 var(--sans);box-shadow:0 4px 12px #40334613}
-.catalog .product-card.is-sold-out .product-photo img{filter:saturate(.62);opacity:.82}
+.catalog .sold-out-badge{position:absolute;inset:0;z-index:3;display:grid;place-items:center;padding:16px;background:linear-gradient(135deg,#34313962,#312b3574);color:#fff;font:800 15px/1 var(--sans);letter-spacing:.2em;text-shadow:0 2px 10px #17151a99;pointer-events:none}
+.catalog .product-card.is-sold-out .product-photo{background:#e6e3e7}
+.catalog .product-card.is-sold-out .product-photo img{filter:grayscale(1) saturate(.35);opacity:.76}
+.catalog .product-card.is-sold-out .photo-arrow,.catalog .product-card.is-sold-out .photo-count{z-index:4}
 .catalog .availability-note.is-sold-out{color:#985a76;font-weight:700}
 .catalog .availability-note.is-sold-out span{color:#c76591}
 .catalog .product-order.is-unavailable{color:#9b7186;font-size:10px;font-weight:600}
@@ -532,6 +534,10 @@ footer{border-top:1px solid #f2e9ef;background:#fffdfd}
 .product-detail-shell{grid-template-columns:minmax(0,1.05fr) minmax(360px,.95fr);min-height:560px}
 .detail-gallery{min-height:0;background:radial-gradient(circle at 50% 43%,#fff 0,#fff8fb 54%,#f5eef8 100%);padding:30px}
 .detail-gallery img{width:100%;height:100%;max-height:690px;border-radius:18px;object-fit:contain;mix-blend-mode:multiply}
+.detail-gallery.is-sold-out{background:#e6e3e7}
+.detail-gallery.is-sold-out img{filter:grayscale(1) saturate(.35);opacity:.76}
+.detail-gallery.is-sold-out::after{content:"AGOTADO";position:absolute;inset:0;z-index:1;display:grid;place-items:center;padding:16px;background:linear-gradient(135deg,#34313962,#312b3574);color:#fff;font:800 17px/1 var(--sans);letter-spacing:.22em;text-shadow:0 2px 10px #17151a99;pointer-events:none}
+.detail-gallery.is-sold-out .detail-arrow,.detail-gallery.is-sold-out .detail-photo-count{z-index:2}
 .detail-content{justify-content:center;padding:64px 48px 40px;text-align:left}
 .detail-content .product-category{margin-bottom:9px;font-size:10px}
 .detail-content h2{margin-bottom:12px;font-size:clamp(27px,3vw,36px);letter-spacing:-.025em}
@@ -568,9 +574,8 @@ footer{border-top:1px solid #f2e9ef;background:#fffdfd}
   .catalog .availability-note.is-sold-out{display:flex;margin:0 0 8px;font-size:9px}
   .catalog .product-detail-link{display:flex;width:100%;min-height:36px;align-items:center;justify-content:space-between;margin-top:auto;padding:8px 10px;border:1px solid #f0e3eb;border-radius:11px;background:#fff9fc;color:#8d5f7c;font:700 10px var(--sans);cursor:pointer}
   .catalog .product-detail-link span{font-size:13px}
-  .catalog .sold-out-badge,.catalog .new-badge{top:8px;padding:5px 8px;font-size:9px}
-  .catalog .sold-out-badge{right:8px}
-  .catalog .new-badge{left:8px}
+  .catalog .new-badge{top:8px;left:8px;padding:5px 8px;font-size:9px}
+  .catalog .sold-out-badge{font-size:12px;letter-spacing:.16em}
   .product-detail-dialog{width:calc(100vw - 20px);max-height:calc(100svh - 20px);border-radius:23px}
   .product-detail-shell{grid-template-columns:1fr;min-height:0}
   .detail-gallery{height:auto;aspect-ratio:1/1;max-height:42svh;min-height:0;padding:14px}

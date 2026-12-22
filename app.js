@@ -132,7 +132,7 @@ async function initializeStore() {
       const categoryLabel = `<p class="product-category">${escapeHtml(p.category)}</p>`;
       const description = p.description ? `<p class="product-description">${escapeHtml(p.description)}</p>` : "";
       const newBadge = p.id.startsWith("nuevo-") ? `<span class="new-badge">Novedad</span>` : "";
-      const soldOutBadge = p.soldOut ? `<span class="sold-out-badge">Agotado</span>` : "";
+      const soldOutBadge = p.soldOut ? `<span class="sold-out-badge">AGOTADO</span>` : "";
       const availability = p.soldOut
         ? `<p class="availability-note is-sold-out"><span aria-hidden="true">●</span> Agotado por ahora</p>`
         : `<p class="availability-note"><span aria-hidden="true">●</span> Confirma disponibilidad al pedir</p>`;
@@ -162,6 +162,7 @@ async function initializeStore() {
     document.querySelector("#detail-price").innerHTML = `${priceSummaryMarkup(p, detailQuantity)}${priceFor(p, detailQuantity) !== null ? `<p class="detail-subtotal">Subtotal por ${quantityLabel(detailQuantity)}: <strong>${money(priceFor(p, detailQuantity) * detailQuantity)}</strong></p>` : ""}`;
     document.querySelector("#detail-quantity").textContent = detailQuantity;
     const availability = document.querySelector("#detail-availability");
+    document.querySelector("#detail-gallery").classList.toggle("is-sold-out", p.soldOut);
     availability.classList.toggle("is-sold-out", p.soldOut);
     availability.innerHTML = `<span aria-hidden="true">●</span> ${p.soldOut ? "Agotado por ahora" : "Confirma disponibilidad al pedir"}`;
     document.querySelector("#detail-minus").disabled = p.soldOut;

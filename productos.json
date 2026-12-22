@@ -1,5 +1,112 @@
 [
   {
+    "id": "nuevo-145",
+    "name": "cuadernos de one piece",
+    "category": "Accesorios y moda",
+    "description": "set de 4 cuadernos",
+    "unitPrice": 43,
+    "tiers": [],
+    "priceNote": "",
+    "image": "assets/products/nuevos/nuevo-145-1.png",
+    "secondImage": null
+  },
+  {
+    "id": "nuevo-144",
+    "name": "set de barbie",
+    "category": "Juguetes y colección",
+    "description": "",
+    "unitPrice": 19,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 18
+      }
+    ],
+    "priceNote": "",
+    "image": "assets/products/nuevos/nuevo-144-1.png",
+    "secondImage": null
+  },
+  {
+    "id": "nuevo-143",
+    "name": "Grabadora de voz",
+    "category": "Juguetes y colección",
+    "description": "",
+    "unitPrice": 7,
+    "tiers": [
+      {
+        "minimum": 3,
+        "unitPrice": 5.5
+      }
+    ],
+    "priceNote": "",
+    "image": "assets/products/nuevos/nuevo-143-1.png",
+    "secondImage": null
+  },
+  {
+    "id": "nuevo-142",
+    "name": "ventilador de auto",
+    "category": "Juguetes y colección",
+    "description": "",
+    "unitPrice": 21,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 20
+      }
+    ],
+    "priceNote": "",
+    "image": "assets/products/nuevos/nuevo-142-1.png",
+    "secondImage": null
+  },
+  {
+    "id": "nuevo-141",
+    "name": "Ventilador de Mano",
+    "category": "Juguetes y colección",
+    "description": "",
+    "unitPrice": 13,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 11.5
+      }
+    ],
+    "priceNote": "",
+    "image": "assets/products/nuevos/nuevo-141-1.png",
+    "secondImage": null
+  },
+  {
+    "id": "nuevo-140",
+    "name": "Mesa de Bloques",
+    "category": "Juguetes y colección",
+    "description": "",
+    "unitPrice": 41,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 39
+      }
+    ],
+    "priceNote": "",
+    "image": "assets/products/nuevos/nuevo-140-1.png",
+    "secondImage": null
+  },
+  {
+    "id": "nuevo-139",
+    "name": "Vaso Hielera",
+    "category": "Hogar y otros",
+    "description": "",
+    "unitPrice": 6,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 4.5
+      }
+    ],
+    "priceNote": "",
+    "image": "assets/products/nuevos/nuevo-139-1.png",
+    "secondImage": null
+  },
+  {
     "id": "nuevo-138",
     "name": "Pistola Hidrogel",
     "category": "Juguetes y colección",
@@ -144,22 +251,6 @@
     "secondImage": null
   },
   {
-    "id": "nuevo-129",
-    "name": "Visera con ventilador",
-    "category": "Juguetes y colección",
-    "description": "",
-    "unitPrice": 21,
-    "tiers": [
-      {
-        "minimum": 2,
-        "unitPrice": 19
-      }
-    ],
-    "priceNote": "",
-    "image": "assets/products/nuevos/nuevo-129-1.png",
-    "secondImage": null
-  },
-  {
     "id": "nuevo-128",
     "name": "magic squishy",
     "category": "Juguetes y colección",
@@ -233,18 +324,6 @@
     "priceNote": "",
     "image": "assets/products/nuevos/nuevo-121-1.png",
     "secondImage": null
-  },
-  {
-    "id": "nuevo-120",
-    "name": "Squishy magico",
-    "category": "Juguetes y colección",
-    "description": "",
-    "unitPrice": 45,
-    "tiers": [],
-    "priceNote": "",
-    "image": "assets/products/nuevos/nuevo-120-1.jpeg",
-    "secondImage": null,
-    "active": false
   },
   {
     "id": "nuevo-117",
@@ -376,38 +455,6 @@
     "secondImage": null
   },
   {
-    "id": "nuevo-105",
-    "name": "mecha de construccion",
-    "category": "Juguetes y colección",
-    "description": "",
-    "unitPrice": 54,
-    "tiers": [
-      {
-        "minimum": 2,
-        "unitPrice": 53
-      }
-    ],
-    "priceNote": "",
-    "image": "assets/products/nuevos/nuevo-105-1.jpeg",
-    "secondImage": null
-  },
-  {
-    "id": "nuevo-104",
-    "name": "optimus",
-    "category": "Juguetes y colección",
-    "description": "",
-    "unitPrice": 43,
-    "tiers": [
-      {
-        "minimum": 2,
-        "unitPrice": 42
-      }
-    ],
-    "priceNote": "",
-    "image": "assets/products/nuevos/nuevo-104-1.jpeg",
-    "secondImage": null
-  },
-  {
     "id": "nuevo-103",
     "name": "bumblebee",
     "category": "Juguetes y colección",
@@ -501,22 +548,6 @@
     ],
     "priceNote": "",
     "image": "assets/products/nuevos/nuevo-097-1.jpeg",
-    "secondImage": null
-  },
-  {
-    "id": "nuevo-096",
-    "name": "mesa de bloques",
-    "category": "Juguetes y colección",
-    "description": "",
-    "unitPrice": 40,
-    "tiers": [
-      {
-        "minimum": 2,
-        "unitPrice": 39
-      }
-    ],
-    "priceNote": "",
-    "image": "assets/products/nuevos/nuevo-096-1.jpeg",
     "secondImage": null
   },
   {
@@ -680,18 +711,6 @@
     "priceNote": "",
     "image": "assets/products/nuevos/nuevo-058-1.jpg",
     "secondImage": "assets/products/nuevos/nuevo-058-2.webp"
-  },
-  {
-    "id": "nuevo-055",
-    "name": "auto deportivo rojo con control remoto",
-    "category": "Juguetes y colección",
-    "description": "",
-    "unitPrice": 55,
-    "tiers": [],
-    "priceNote": "",
-    "image": "assets/products/nuevos/nuevo-055-1.webp",
-    "secondImage": "assets/products/nuevos/nuevo-055-2.jpg",
-    "active": false
   },
   {
     "id": "ficha-4",

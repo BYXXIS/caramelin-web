@@ -453,7 +453,7 @@
     "priceNote": "",
     "image": "assets/products/nuevos/nuevo-103-1.jpeg",
     "secondImage": null,
-    "active": false,
+    "active": true,
     "stockStatus": "agotado"
   },
   {

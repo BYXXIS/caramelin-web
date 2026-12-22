@@ -520,7 +520,6 @@ footer{border-top:1px solid #f2e9ef;background:#fffdfd}
 .catalog .availability-note.is-sold-out{color:#985a76;font-weight:700}
 .catalog .availability-note.is-sold-out span{color:#c76591}
 .catalog .product-order.is-unavailable{color:#9b7186;font-size:10px;font-weight:600}
-.catalog .product-detail-link{display:none}
 .cart-label{white-space:nowrap}
 .cart-sold-out{margin:7px 0 0!important;color:#a04f72!important;font-size:10px!important;font-weight:700}
 .cart-line.is-unavailable .cart-thumb{filter:saturate(.55);opacity:.78}
@@ -572,8 +571,6 @@ footer{border-top:1px solid #f2e9ef;background:#fffdfd}
   .catalog .price-wholesale strong{font-size:9px}
   .catalog .product-order,.catalog .availability-note:not(.is-sold-out){display:none}
   .catalog .availability-note.is-sold-out{display:flex;margin:0 0 8px;font-size:9px}
-  .catalog .product-detail-link{display:flex;width:100%;min-height:36px;align-items:center;justify-content:space-between;margin-top:auto;padding:8px 10px;border:1px solid #f0e3eb;border-radius:11px;background:#fff9fc;color:#8d5f7c;font:700 10px var(--sans);cursor:pointer}
-  .catalog .product-detail-link span{font-size:13px}
   .catalog .new-badge{top:8px;left:8px;padding:5px 8px;font-size:9px}
   .catalog .sold-out-badge{font-size:12px;letter-spacing:.16em}
   .product-detail-dialog{width:calc(100vw - 20px);max-height:calc(100svh - 20px);border-radius:23px}
@@ -596,7 +593,6 @@ footer{border-top:1px solid #f2e9ef;background:#fffdfd}
 @media(max-width:380px){
   .catalog .product-info{padding:9px}
   .catalog .product-info h3{font-size:12px}
-  .catalog .product-detail-link{min-height:34px;padding:7px 8px}
 }
 
 /* Compact, scroll-safe product details on phones. */

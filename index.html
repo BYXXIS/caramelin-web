@@ -9,8 +9,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=20261222-5">
-  <script src="app.js?v=20261222-5" defer></script>
+  <link rel="stylesheet" href="styles.css?v=20261222-6">
+  <script src="app.js?v=20261222-6" defer></script>
 </head>
 <body>
   <header class="topbar">
@@ -79,9 +79,13 @@
   <dialog class="product-detail-dialog" id="product-detail-dialog" aria-labelledby="detail-title">
     <div class="product-detail-shell">
       <button class="detail-close" id="detail-close" type="button" aria-label="Cerrar detalle">×</button>
-      <div class="detail-gallery" id="detail-gallery"><img id="detail-image" src="" alt=""><button class="detail-arrow detail-prev" id="detail-prev" type="button" aria-label="Ver foto anterior">‹</button><button class="detail-arrow detail-next" id="detail-next" type="button" aria-label="Ver siguiente foto">›</button><span class="detail-photo-count" id="detail-photo-count"></span></div>
+      <div class="detail-gallery" id="detail-gallery"><button class="detail-zoom-trigger" id="detail-zoom-trigger" type="button" aria-label="Ampliar foto del producto"><img id="detail-image" src="" alt=""></button><span class="detail-zoom-hint" aria-hidden="true">⤢ Ampliar</span><button class="detail-arrow detail-prev" id="detail-prev" type="button" aria-label="Ver foto anterior">‹</button><button class="detail-arrow detail-next" id="detail-next" type="button" aria-label="Ver siguiente foto">›</button><span class="detail-photo-count" id="detail-photo-count"></span></div>
       <div class="detail-content"><p class="product-category" id="detail-category"></p><h2 id="detail-title"></h2><p class="detail-description" id="detail-description"></p><div class="detail-price" id="detail-price"></div><p class="availability-note" id="detail-availability"><span aria-hidden="true">●</span> Confirma disponibilidad al pedir</p><div class="detail-order" id="detail-order"><span>Cantidad</span><div class="quantity-picker"><button id="detail-minus" type="button" aria-label="Restar una unidad">−</button><span id="detail-quantity">1</span><button id="detail-plus" type="button" aria-label="Sumar una unidad">+</button></div><button class="add-button" id="detail-add" type="button">Agregar al carrito</button></div></div>
     </div>
+  </dialog>
+  <dialog class="photo-zoom-dialog" id="photo-zoom-dialog" aria-label="Foto ampliada del producto">
+    <button class="photo-zoom-close" id="photo-zoom-close" type="button" aria-label="Cerrar foto ampliada">×</button>
+    <img id="photo-zoom-image" src="" alt="">
   </dialog>
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 </body>

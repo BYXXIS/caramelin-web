@@ -84,6 +84,7 @@ async function initializeStore() {
   const catalogResults = document.querySelector("#catalog-results");
   const whatsappChoice = document.querySelector("#whatsapp-choice");
   const productDetail = document.querySelector("#product-detail-dialog");
+  const photoZoom = document.querySelector("#photo-zoom-dialog");
   let detailProductId = null, detailQuantity = 1, detailGalleryIndex = 0;
   let pendingWhatsAppMessage = "Hola, Caramelin. Quisiera hacer una consulta.";
   const money = value => `S/ ${Number(value).toFixed(2)}`;
@@ -195,6 +196,15 @@ async function initializeStore() {
   document.querySelector("#detail-plus").addEventListener("click", () => { detailQuantity += 1; renderProductDetail(); });
   document.querySelector("#detail-prev").addEventListener("click", () => { detailGalleryIndex -= 1; renderProductDetail(); });
   document.querySelector("#detail-next").addEventListener("click", () => { detailGalleryIndex += 1; renderProductDetail(); });
+  document.querySelector("#detail-zoom-trigger").addEventListener("click", () => {
+    const detailImage = document.querySelector("#detail-image");
+    const zoomImage = document.querySelector("#photo-zoom-image");
+    zoomImage.src = detailImage.src;
+    zoomImage.alt = detailImage.alt;
+    photoZoom.showModal();
+  });
+  document.querySelector("#photo-zoom-close").addEventListener("click", () => photoZoom.close());
+  photoZoom.addEventListener("click", event => { if (event.target === photoZoom) photoZoom.close(); });
   document.querySelector("#detail-add").addEventListener("click", () => { add(detailProductId, detailQuantity); productDetail.close(); });
   function renderCategoryFilters() {
     if (activeCategory === "Novedades" && !PRODUCTS.some(isNewProduct)) activeCategory = "Todos";

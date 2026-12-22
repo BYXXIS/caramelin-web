@@ -259,7 +259,8 @@
     "tiers": [],
     "priceNote": "",
     "image": "assets/products/nuevos/nuevo-127-1.png",
-    "secondImage": null
+    "secondImage": null,
+    "stockStatus": "agotado"
   },
   {
     "id": "nuevo-126",
@@ -470,7 +471,8 @@
     ],
     "priceNote": "",
     "image": "assets/products/nuevos/nuevo-100-1.jpeg",
-    "secondImage": null
+    "secondImage": null,
+    "stockStatus": "agotado"
   },
   {
     "id": "nuevo-099",
@@ -1039,7 +1041,8 @@
     "priceNote": "",
     "image": "assets/products/nuevos/ficha-57-1.png",
     "secondImage": null,
-    "page": 57
+    "page": 57,
+    "stockStatus": "agotado"
   },
   {
     "id": "ficha-58",
@@ -2854,7 +2857,8 @@
     "priceNote": "",
     "image": "assets/products/nuevos/nuevo-010-1.webp",
     "secondImage": "assets/products/nuevos/nuevo-010-2.jpg",
-    "page": null
+    "page": null,
+    "stockStatus": "agotado"
   },
   {
     "id": "nuevo-015",
@@ -2949,7 +2953,8 @@
     ],
     "priceNote": "",
     "image": "assets/products/nuevos/nuevo-044-1.png",
-    "secondImage": "assets/products/nuevos/nuevo-044-2.png"
+    "secondImage": "assets/products/nuevos/nuevo-044-2.png",
+    "stockStatus": "agotado"
   },
   {
     "id": "nuevo-045",

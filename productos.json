@@ -107,22 +107,6 @@
     "secondImage": null
   },
   {
-    "id": "nuevo-138",
-    "name": "Pistola de Agua",
-    "category": "Juguetes y colección",
-    "description": "",
-    "unitPrice": 20,
-    "tiers": [
-      {
-        "minimum": 2,
-        "unitPrice": 18
-      }
-    ],
-    "priceNote": "",
-    "image": "assets/products/nuevos/nuevo-138-1.png",
-    "secondImage": null
-  },
-  {
     "id": "nuevo-137",
     "name": "Brasier adhesivo",
     "category": "Belleza y cuidado",
@@ -468,23 +452,8 @@
     ],
     "priceNote": "",
     "image": "assets/products/nuevos/nuevo-103-1.jpeg",
-    "secondImage": null
-  },
-  {
-    "id": "nuevo-101",
-    "name": "castillo",
-    "category": "Juguetes y colección",
-    "description": "",
-    "unitPrice": 43,
-    "tiers": [
-      {
-        "minimum": 2,
-        "unitPrice": 42
-      }
-    ],
-    "priceNote": "",
-    "image": "assets/products/nuevos/nuevo-101-1.jpeg",
-    "secondImage": null
+    "secondImage": null,
+    "active": false
   },
   {
     "id": "nuevo-100",

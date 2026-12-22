@@ -46,6 +46,7 @@ async function initializeStore() {
           priceNote: String(entry.priceNote || ""),
           image,
           secondImage: entry.secondImage ? String(entry.secondImage) : null,
+          soldOut: ["agotado", "sold-out", "sold_out"].includes(String(entry.stockStatus || "").trim().toLocaleLowerCase("es")) || entry.available === false,
           page: entry.page ?? null
         };
       })
@@ -55,7 +56,7 @@ async function initializeStore() {
     if (new Set(ids).size !== ids.length) throw new Error("Hay identificadores repetidos en productos.json");
   } catch (error) {
     console.error("No se pudo cargar productos.json:", error);
-    document.querySelector("#product-grid").innerHTML = '<div class="empty-state"><strong>No pudimos abrir el catálogo 🌷</strong>Revisa el archivo productos.json y vuelve a subir la carpeta a Netlify.</div>';
+    document.querySelector("#product-grid").innerHTML = '<div class="empty-state"><strong>No pudimos abrir el catálogo 🌷</strong>Revisa que productos.json esté disponible y vuelve a cargar la página.</div>';
     return;
   }
 
@@ -131,12 +132,19 @@ async function initializeStore() {
       const categoryLabel = `<p class="product-category">${escapeHtml(p.category)}</p>`;
       const description = p.description ? `<p class="product-description">${escapeHtml(p.description)}</p>` : "";
       const newBadge = p.id.startsWith("nuevo-") ? `<span class="new-badge">Novedad</span>` : "";
-      const availability = `<p class="availability-note"><span aria-hidden="true">●</span> Confirma disponibilidad al pedir</p>`;
+      const soldOutBadge = p.soldOut ? `<span class="sold-out-badge">Agotado</span>` : "";
+      const availability = p.soldOut
+        ? `<p class="availability-note is-sold-out"><span aria-hidden="true">●</span> Agotado por ahora</p>`
+        : `<p class="availability-note"><span aria-hidden="true">●</span> Confirma disponibilidad al pedir</p>`;
       const gallery = p.secondImage ? `<button class="photo-arrow photo-prev" data-gallery-change="${escapeAttr(p.id)}" data-delta="-1" aria-label="Ver foto anterior">‹</button><span class="photo-count" data-gallery-count="${escapeAttr(p.id)}">1 / 2</span><button class="photo-arrow photo-next" data-gallery-change="${escapeAttr(p.id)}" data-delta="1" aria-label="Ver segunda foto">›</button>` : "";
-      return `<article class="product-card" data-open-product="${escapeAttr(p.id)}" tabindex="0" aria-label="Ver detalles de ${escapeAttr(p.name)}"><div class="product-photo">${newBadge}<img data-product-image="${escapeAttr(p.id)}" src="${escapeAttr(p.image)}" alt="${escapeAttr(p.name)}" loading="lazy">${gallery}</div><div class="product-info">${categoryLabel}<h3>${escapeHtml(p.name)}</h3>${description}<div class="product-price-detail" data-price-for="${escapeAttr(p.id)}">${priceSummaryMarkup(p, quantity)}</div>${availability}<div class="product-order"><div class="quantity-picker" aria-label="Cantidad"><button data-select-change="${escapeAttr(p.id)}" data-delta="-1" aria-label="Restar una unidad">−</button><span data-select-count="${escapeAttr(p.id)}">${quantity}</span><button data-select-change="${escapeAttr(p.id)}" data-delta="1" aria-label="Sumar una unidad">+</button></div><button class="add-button" data-add="${escapeAttr(p.id)}">Agregar</button></div></div></article>`;
+      const orderControls = p.soldOut
+        ? `<div class="product-order is-unavailable"><span>Sin stock disponible</span></div>`
+        : `<div class="product-order"><div class="quantity-picker" aria-label="Cantidad"><button data-select-change="${escapeAttr(p.id)}" data-delta="-1" aria-label="Restar una unidad">−</button><span data-select-count="${escapeAttr(p.id)}">${quantity}</span><button data-select-change="${escapeAttr(p.id)}" data-delta="1" aria-label="Sumar una unidad">+</button></div><button class="add-button" data-add="${escapeAttr(p.id)}">Agregar</button></div>`;
+      return `<article class="product-card${p.soldOut ? " is-sold-out" : ""}" data-open-product="${escapeAttr(p.id)}" tabindex="0" aria-label="Ver detalles de ${escapeAttr(p.name)}${p.soldOut ? ", agotado" : ""}"><div class="product-photo">${newBadge}${soldOutBadge}<img data-product-image="${escapeAttr(p.id)}" src="${escapeAttr(p.image)}" alt="${escapeAttr(p.name)}" loading="lazy">${gallery}</div><div class="product-info">${categoryLabel}<h3>${escapeHtml(p.name)}</h3>${description}<div class="product-price-detail" data-price-for="${escapeAttr(p.id)}">${priceSummaryMarkup(p, quantity)}</div>${availability}${orderControls}<button class="product-detail-link" type="button" data-open-detail="${escapeAttr(p.id)}">${p.soldOut ? "Ver producto" : "Ver detalles"}<span aria-hidden="true">↗</span></button></div></article>`;
     }).join("");
     grid.querySelectorAll("[data-select-change]").forEach(b => b.addEventListener("click", () => changeSelection(b.dataset.selectChange, Number(b.dataset.delta))));
     grid.querySelectorAll("[data-add]").forEach(b => b.addEventListener("click", () => add(b.dataset.add)));
+    grid.querySelectorAll("[data-open-detail]").forEach(b => b.addEventListener("click", () => openProductDetail(b.dataset.openDetail)));
     grid.querySelectorAll("[data-gallery-change]").forEach(b => b.addEventListener("click", () => changeGallery(b.dataset.galleryChange, Number(b.dataset.delta))));
   }
   function renderProductDetail() {
@@ -153,6 +161,15 @@ async function initializeStore() {
     document.querySelector("#detail-description").textContent = p.description || "Un favorito de Caramelin. Consulta los detalles y disponibilidad al hacer tu pedido.";
     document.querySelector("#detail-price").innerHTML = `${priceSummaryMarkup(p, detailQuantity)}${priceFor(p, detailQuantity) !== null ? `<p class="detail-subtotal">Subtotal por ${quantityLabel(detailQuantity)}: <strong>${money(priceFor(p, detailQuantity) * detailQuantity)}</strong></p>` : ""}`;
     document.querySelector("#detail-quantity").textContent = detailQuantity;
+    const availability = document.querySelector("#detail-availability");
+    availability.classList.toggle("is-sold-out", p.soldOut);
+    availability.innerHTML = `<span aria-hidden="true">●</span> ${p.soldOut ? "Agotado por ahora" : "Confirma disponibilidad al pedir"}`;
+    document.querySelector("#detail-minus").disabled = p.soldOut;
+    document.querySelector("#detail-plus").disabled = p.soldOut;
+    const detailAdd = document.querySelector("#detail-add");
+    detailAdd.disabled = p.soldOut;
+    detailAdd.textContent = p.soldOut ? "Agotado" : "Agregar al carrito";
+    document.querySelector("#detail-order").classList.toggle("is-unavailable", p.soldOut);
   }
   function openProductDetail(id) {
     const p = PRODUCTS.find(item => item.id === id); if (!p) return;
@@ -199,8 +216,9 @@ async function initializeStore() {
     if (count) count.textContent = `${index + 1} / 2`;
   }
   function changeSelection(id, delta) {
-    selections[id] = Math.max(1, (selections[id] || 1) + delta);
     const product = PRODUCTS.find(p => p.id === id);
+    if (!product || product.soldOut) return;
+    selections[id] = Math.max(1, (selections[id] || 1) + delta);
     const count = grid.querySelector(`[data-select-count="${id}"]`);
     const price = grid.querySelector(`[data-price-for="${id}"]`);
     if (count) count.textContent = selections[id];
@@ -208,10 +226,13 @@ async function initializeStore() {
   }
   function save() { localStorage.setItem(CART_KEY, JSON.stringify(cart)); renderCart(); }
   function add(id, quantityOverride) {
+    const product = PRODUCTS.find(p => p.id === id);
+    if (!product || product.soldOut) { showToast("Este producto está agotado por ahora."); return false; }
     const item = cart.find(x => x.id === id);
     const quantity = quantityOverride || selections[id] || 1;
     item ? item.qty += quantity : cart.push({ id, qty: quantity });
-    save(); showToast(`${quantityLabel(quantity)} agregada${quantity === 1 ? "" : "s"} a tu bolsa ✿`);
+    save(); showToast(`${quantityLabel(quantity)} agregada${quantity === 1 ? "" : "s"} a tu carrito ✿`);
+    return true;
   }
   function change(id, delta) { const item = cart.find(x => x.id === id); if (!item) return; item.qty += delta; if (item.qty < 1) cart = cart.filter(x => x.id !== id); save(); }
   function remove(id) { cart = cart.filter(x => x.id !== id); save(); }
@@ -219,23 +240,30 @@ async function initializeStore() {
     const count = cart.reduce((n, x) => n + x.qty, 0);
     document.querySelector("#cart-count").textContent = count;
     document.querySelector("#drawer-count").textContent = `(${count})`;
+    document.querySelector("#open-cart").setAttribute("aria-label", `Abrir carrito, ${count} ${count === 1 ? "producto" : "productos"}`);
     const items = cart.map(x => ({ ...x, product: PRODUCTS.find(p => p.id === x.id) })).filter(x => x.product);
     document.querySelector("#cart-items").innerHTML = items.length ? items.map(({ id, qty, product: p }) => {
       const unit = priceFor(p, qty);
       const lineTotal = unit === null ? "" : ` · Total: ${money(unit * qty)}`;
       const unitLabel = priceSummary(p, qty);
-      return `<div class="cart-line"><img class="cart-thumb" src="${escapeAttr(p.image)}" alt=""><div><h3>${escapeHtml(p.name)}</h3><p>${escapeHtml(unitLabel)}${lineTotal}</p><div class="quantity"><button data-change="${escapeAttr(id)}" data-delta="-1" aria-label="Restar">−</button><span>${qty}</span><button data-change="${escapeAttr(id)}" data-delta="1" aria-label="Sumar">+</button></div></div><button class="remove" data-remove="${escapeAttr(id)}" aria-label="Quitar ${escapeAttr(p.name)}">×</button></div>`;
-    }).join("") : `<div class="empty-state"><strong>Tu bolsa está esperando</strong>Agrega tus favoritos del catálogo.</div>`;
+      const quantityControls = p.soldOut
+        ? `<p class="cart-sold-out">Agotado por ahora · quítalo para continuar</p>`
+        : `<div class="quantity"><button data-change="${escapeAttr(id)}" data-delta="-1" aria-label="Restar">−</button><span>${qty}</span><button data-change="${escapeAttr(id)}" data-delta="1" aria-label="Sumar">+</button></div>`;
+      return `<div class="cart-line${p.soldOut ? " is-unavailable" : ""}"><img class="cart-thumb" src="${escapeAttr(p.image)}" alt=""><div><h3>${escapeHtml(p.name)}</h3><p>${escapeHtml(unitLabel)}${lineTotal}</p>${quantityControls}</div><button class="remove" data-remove="${escapeAttr(id)}" aria-label="Quitar ${escapeAttr(p.name)}">×</button></div>`;
+    }).join("") : `<div class="empty-state"><strong>Tu carrito está vacío</strong>Agrega tus favoritos del catálogo.</div>`;
     document.querySelectorAll("[data-change]").forEach(b => b.addEventListener("click", () => change(b.dataset.change, Number(b.dataset.delta))));
     document.querySelectorAll("[data-remove]").forEach(b => b.addEventListener("click", () => remove(b.dataset.remove)));
     const allPriced = items.every(x => priceFor(x.product, x.qty) !== null);
+    const hasSoldOut = items.some(x => x.product.soldOut);
     const total = items.reduce((n, x) => { const unit = priceFor(x.product, x.qty); return n + (unit === null ? 0 : unit * x.qty); }, 0);
-    document.querySelector("#cart-total").textContent = allPriced ? money(total) : `${money(total)} + confirmar`;
-    document.querySelector("#checkout").disabled = !items.length;
+    document.querySelector("#cart-total").textContent = hasSoldOut ? `${money(total)} · revisar` : allPriced ? money(total) : `${money(total)} + confirmar`;
+    document.querySelector("#checkout").disabled = !items.length || hasSoldOut;
+    document.querySelector("#checkout-hint").textContent = hasSoldOut ? "Quita los productos agotados para continuar." : "";
   }
   function openCart() { document.querySelector("#cart-drawer").classList.add("open"); document.querySelector("#cart-drawer").setAttribute("aria-hidden", "false"); document.querySelector("#overlay").hidden = false; document.body.style.overflow = "hidden"; }
   function closeCart() { document.querySelector("#cart-drawer").classList.remove("open"); document.querySelector("#cart-drawer").setAttribute("aria-hidden", "true"); document.querySelector("#overlay").hidden = true; document.body.style.overflow = ""; }
   function checkout() {
+    if (cart.some(item => PRODUCTS.find(p => p.id === item.id)?.soldOut)) return;
     const pricedItems = [];
     const rows = cart.map(x => {
       const p = PRODUCTS.find(y => y.id === x.id);

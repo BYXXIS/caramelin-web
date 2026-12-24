@@ -1,5 +1,95 @@
 [
   {
+    "id": "nuevo-150",
+    "name": "Bicicleta de equilibrio",
+    "category": "Juguetes y colección",
+    "description": "",
+    "stockStatus": "disponible",
+    "createdAt": "2026-12-24T18:03:47.541Z",
+    "unitPrice": 40,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 36
+      }
+    ],
+    "priceNote": "",
+    "image": "assets/products/nuevos/nuevo-150-1.png",
+    "secondImage": null
+  },
+  {
+    "id": "nuevo-149",
+    "name": "Plantilla elevadora",
+    "category": "Accesorios y moda",
+    "description": "Plantilla elevadora. Consulta por WhatsApp para conocer sus detalles y disponibilidad.",
+    "stockStatus": "disponible",
+    "createdAt": "2026-12-24T18:03:11.396Z",
+    "unitPrice": 10,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 8
+      }
+    ],
+    "priceNote": "",
+    "image": "assets/products/nuevos/nuevo-149-1.png",
+    "secondImage": null
+  },
+  {
+    "id": "nuevo-148",
+    "name": "Mini Fan",
+    "category": "Accesorios y moda",
+    "description": "",
+    "stockStatus": "disponible",
+    "createdAt": "2026-12-24T18:02:43.672Z",
+    "unitPrice": 13,
+    "tiers": [
+      {
+        "minimum": 3,
+        "unitPrice": 11.5
+      }
+    ],
+    "priceNote": "",
+    "image": "assets/products/nuevos/nuevo-148-1.png",
+    "secondImage": null
+  },
+  {
+    "id": "nuevo-147",
+    "name": "Crea tu Squishy",
+    "category": "Juguetes y colección",
+    "description": "Crea tu Squishy.",
+    "stockStatus": "disponible",
+    "createdAt": "2026-12-24T18:02:12.241Z",
+    "unitPrice": 50,
+    "tiers": [
+      {
+        "minimum": 3,
+        "unitPrice": 45
+      }
+    ],
+    "priceNote": "",
+    "image": "assets/products/nuevos/nuevo-147-1.png",
+    "secondImage": null
+  },
+  {
+    "id": "nuevo-146",
+    "name": "Mini ventilador con clip",
+    "category": "Accesorios y moda",
+    "description": "¡Descubre Mini ventilador con clip!",
+    "stockStatus": "disponible",
+    "createdAt": "2026-12-24T18:01:22.999Z",
+    "unitPrice": 23,
+    "tiers": [
+      {
+        "minimum": 3,
+        "unitPrice": 22
+      }
+    ],
+    "priceNote": "",
+    "image": "assets/products/nuevos/nuevo-146-1.png",
+    "secondImage": null
+  },
+  {
     "id": "nuevo-145",
     "name": "cuadernos de one piece",
     "category": "Accesorios y moda",
@@ -259,7 +349,8 @@
     "tiers": [],
     "priceNote": "",
     "image": "assets/products/nuevos/nuevo-127-1.png",
-    "secondImage": null
+    "secondImage": null,
+    "stockStatus": "agotado"
   },
   {
     "id": "nuevo-126",
@@ -373,11 +464,17 @@
     "name": "ducha portatil",
     "category": "Hogar y otros",
     "description": "",
-    "unitPrice": 25,
-    "tiers": [],
+    "unitPrice": 28,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 25
+      }
+    ],
     "priceNote": "",
     "image": "assets/products/nuevos/nuevo-111-1.jpeg",
-    "secondImage": null
+    "secondImage": null,
+    "stockStatus": "disponible"
   },
   {
     "id": "nuevo-110",

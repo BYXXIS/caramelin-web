@@ -290,7 +290,8 @@
     ],
     "priceNote": "",
     "image": "assets/products/nuevos/nuevo-132-1.png",
-    "secondImage": null
+    "secondImage": null,
+    "stockStatus": "agotado"
   },
   {
     "id": "nuevo-131",
@@ -791,7 +792,8 @@
     "image": "assets/products/nuevos/ficha-4-1.png",
     "secondImage": "assets/products/nuevos/ficha-4-2.jpg",
     "page": 4,
-    "active": true
+    "active": true,
+    "stockStatus": "agotado"
   },
   {
     "id": "ficha-5",

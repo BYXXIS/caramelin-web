@@ -40,7 +40,7 @@
     "name": "Mini Fan",
     "category": "Accesorios y moda",
     "description": "",
-    "stockStatus": "disponible",
+    "stockStatus": "agotado",
     "createdAt": "2026-12-24T18:02:43.672Z",
     "unitPrice": 13,
     "tiers": [
@@ -162,7 +162,8 @@
     ],
     "priceNote": "",
     "image": "assets/products/nuevos/nuevo-141-1.png",
-    "secondImage": null
+    "secondImage": null,
+    "stockStatus": "agotado"
   },
   {
     "id": "nuevo-140",
@@ -519,7 +520,8 @@
     ],
     "priceNote": "",
     "image": "assets/products/nuevos/nuevo-108-1.jpeg",
-    "secondImage": null
+    "secondImage": null,
+    "stockStatus": "agotado"
   },
   {
     "id": "nuevo-106",
@@ -586,7 +588,8 @@
     ],
     "priceNote": "",
     "image": "assets/products/nuevos/nuevo-099-1.jpeg",
-    "secondImage": null
+    "secondImage": null,
+    "stockStatus": "agotado"
   },
   {
     "id": "nuevo-098",

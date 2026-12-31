@@ -70,7 +70,7 @@ async function initializeStore() {
   }
   const selections = {};
   const galleryIndexes = {};
-  let activeCategory = "Todos";
+  let activeCategory = "Disponibles";
   const NEW_PRODUCT_WINDOW_MS = 24 * 60 * 60 * 1000;
   const isNewProduct = product => {
     const createdAt = Date.parse(product?.createdAt || "");
@@ -122,7 +122,13 @@ async function initializeStore() {
   function renderProducts() {
     const q = normalizeSearch(search.value.trim());
     const found = PRODUCTS.filter(p => {
-      const inCategory = activeCategory === "Todos" || (activeCategory === "Novedades" ? isNewProduct(p) : p.category === activeCategory);
+      const inCategory = activeCategory === "Agotados"
+        ? p.soldOut
+        : activeCategory === "Novedades"
+          ? !p.soldOut && isNewProduct(p)
+          : activeCategory === "Disponibles"
+            ? !p.soldOut
+            : !p.soldOut && p.category === activeCategory;
       return inCategory && normalizeSearch(`${p.name} ${p.description || ""}`).includes(q);
     }).sort((a, b) => {
       const aNew = isNewProduct(a), bNew = isNewProduct(b);
@@ -130,9 +136,16 @@ async function initializeStore() {
       if (aNew && bNew) return Date.parse(b.createdAt) - Date.parse(a.createdAt);
       return 0;
     });
-    catalogResults.textContent = ` ${found.length} ${found.length === 1 ? "producto" : "productos"}${q ? " encontrados" : activeCategory === "Novedades" ? " nuevos" : " en el catálogo"}`;
+    catalogResults.textContent = ` ${found.length} ${found.length === 1 ? "producto" : "productos"}${q ? " encontrados" : activeCategory === "Agotados" ? " agotados" : activeCategory === "Novedades" ? " nuevos" : activeCategory === "Disponibles" ? " disponibles" : " disponibles en esta categoría"}`;
     if (!found.length) {
-      grid.innerHTML = `<div class="empty-state"><strong>Estamos preparando algo bonito 🌷</strong>${PRODUCTS.length ? "No encontramos productos con esa búsqueda." : "Pronto estará aquí el catálogo Caramelin. Escríbenos por WhatsApp para consultar los productos disponibles."}</div>`;
+      const noProductsMatch = Boolean(q) || activeCategory !== "Agotados" && activeCategory !== "Disponibles";
+      const emptyTitle = activeCategory === "Agotados" && !q ? "¡Qué buena noticia! 🌷" : "Estamos preparando algo bonito 🌷";
+      const emptyMessage = activeCategory === "Agotados" && !q
+        ? "No hay productos agotados para mostrar ahora."
+        : activeCategory === "Disponibles" && !q && PRODUCTS.length
+          ? "Por ahora no hay productos disponibles. Puedes revisar la sección de agotados."
+          : noProductsMatch && PRODUCTS.length ? "No encontramos productos con esa búsqueda." : "Pronto estará aquí el catálogo Caramelin. Escríbenos por WhatsApp para consultar los productos disponibles.";
+      grid.innerHTML = `<div class="empty-state"><strong>${emptyTitle}</strong>${emptyMessage}</div>`;
       return;
     }
     grid.innerHTML = found.map(p => {
@@ -207,10 +220,18 @@ async function initializeStore() {
   photoZoom.addEventListener("click", event => { if (event.target === photoZoom) photoZoom.close(); });
   document.querySelector("#detail-add").addEventListener("click", () => { add(detailProductId, detailQuantity); productDetail.close(); });
   function renderCategoryFilters() {
-    if (activeCategory === "Novedades" && !PRODUCTS.some(isNewProduct)) activeCategory = "Todos";
-    const categories = ["Todos", ...(PRODUCTS.some(isNewProduct) ? ["Novedades"] : []), ...CATEGORY_ORDER.filter(category => PRODUCTS.some(product => product.category === category))];
+    if (activeCategory === "Novedades" && !PRODUCTS.some(product => !product.soldOut && isNewProduct(product))) activeCategory = "Disponibles";
+    const categories = [
+      "Disponibles",
+      "Agotados",
+      ...(PRODUCTS.some(product => !product.soldOut && isNewProduct(product)) ? ["Novedades"] : []),
+      ...CATEGORY_ORDER.filter(category => PRODUCTS.some(product => !product.soldOut && product.category === category))
+    ];
     categoryFilters.innerHTML = categories.map(category => {
-      const count = category === "Todos" ? PRODUCTS.length : category === "Novedades" ? PRODUCTS.filter(isNewProduct).length : PRODUCTS.filter(p => p.category === category).length;
+      const count = category === "Disponibles" ? PRODUCTS.filter(product => !product.soldOut).length
+        : category === "Agotados" ? PRODUCTS.filter(product => product.soldOut).length
+          : category === "Novedades" ? PRODUCTS.filter(product => !product.soldOut && isNewProduct(product)).length
+            : PRODUCTS.filter(product => !product.soldOut && product.category === category).length;
       return `<button class="filter${activeCategory === category ? " active" : ""}" type="button" data-category="${escapeAttr(category)}" aria-pressed="${activeCategory === category}">${escapeHtml(category)} <span>${count}</span></button>`;
     }).join("");
     categoryFilters.querySelectorAll("[data-category]").forEach(button => button.addEventListener("click", () => {

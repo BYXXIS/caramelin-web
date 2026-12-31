@@ -1,5 +1,131 @@
 [
   {
+    "id": "nuevo-157",
+    "name": "tull para cama",
+    "category": "Hogar y otros",
+    "description": "",
+    "stockStatus": "disponible",
+    "createdAt": "2026-12-31T02:23:17.798Z",
+    "unitPrice": 14,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 12.5
+      }
+    ],
+    "priceNote": "",
+    "image": "assets/products/nuevos/nuevo-157-1.png",
+    "secondImage": null
+  },
+  {
+    "id": "nuevo-156",
+    "name": "Soporte con parlante",
+    "category": "Accesorios y moda",
+    "description": "",
+    "stockStatus": "disponible",
+    "createdAt": "2026-12-31T02:19:33.272Z",
+    "unitPrice": 12,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 10.5
+      }
+    ],
+    "priceNote": "",
+    "image": "assets/products/nuevos/nuevo-156-1.png",
+    "secondImage": null
+  },
+  {
+    "id": "nuevo-155",
+    "name": "ventilador de mano",
+    "category": "Accesorios y moda",
+    "description": "",
+    "stockStatus": "disponible",
+    "createdAt": "2026-12-31T02:18:42.201Z",
+    "unitPrice": 15,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 14
+      }
+    ],
+    "priceNote": "",
+    "image": "assets/products/nuevos/nuevo-155-1.png",
+    "secondImage": null
+  },
+  {
+    "id": "nuevo-154",
+    "name": "ventilador de mano",
+    "category": "Accesorios y moda",
+    "description": "",
+    "stockStatus": "disponible",
+    "createdAt": "2026-12-31T02:17:31.647Z",
+    "unitPrice": 15,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 14
+      }
+    ],
+    "priceNote": "",
+    "image": "assets/products/nuevos/nuevo-154-1.png",
+    "secondImage": null
+  },
+  {
+    "id": "nuevo-153",
+    "name": "soporte de celular",
+    "category": "Accesorios y moda",
+    "description": "",
+    "stockStatus": "disponible",
+    "createdAt": "2026-12-31T02:16:26.267Z",
+    "unitPrice": 25,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 23.5
+      }
+    ],
+    "priceNote": "",
+    "image": "assets/products/nuevos/nuevo-153-1.png",
+    "secondImage": null
+  },
+  {
+    "id": "nuevo-152",
+    "name": "ventilador de cuello",
+    "category": "Accesorios y moda",
+    "description": "",
+    "stockStatus": "disponible",
+    "createdAt": "2026-12-31T02:15:44.249Z",
+    "unitPrice": 16,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 15
+      }
+    ],
+    "priceNote": "",
+    "image": "assets/products/nuevos/nuevo-152-1.png",
+    "secondImage": null
+  },
+  {
+    "id": "nuevo-151",
+    "name": "Bicicleta de equilibrio",
+    "category": "Juguetes y colección",
+    "description": "",
+    "stockStatus": "disponible",
+    "createdAt": "2026-12-31T02:14:27.018Z",
+    "unitPrice": 40,
+    "tiers": [
+      {
+        "minimum": 2,
+        "unitPrice": 36
+      }
+    ],
+    "priceNote": "",
+    "image": "assets/products/nuevos/nuevo-151-1.png",
+    "secondImage": null
+  },
+  {
     "id": "nuevo-150",
     "name": "Bicicleta de equilibrio",
     "category": "Juguetes y colección",
@@ -76,7 +202,7 @@
     "name": "Mini ventilador con clip",
     "category": "Accesorios y moda",
     "description": "¡Descubre Mini ventilador con clip!",
-    "stockStatus": "disponible",
+    "stockStatus": "agotado",
     "createdAt": "2026-12-24T18:01:22.999Z",
     "unitPrice": 23,
     "tiers": [
@@ -433,7 +559,8 @@
     ],
     "priceNote": "",
     "image": "assets/products/nuevos/nuevo-116-1.png",
-    "secondImage": null
+    "secondImage": null,
+    "stockStatus": "agotado"
   },
   {
     "id": "nuevo-115",
@@ -3196,7 +3323,8 @@
     "priceNote": "",
     "image": "assets/products/nuevos/nuevo-072-1.jpeg",
     "secondImage": "assets/products/nuevos/nuevo-072-2.jpeg",
-    "active": true
+    "active": true,
+    "stockStatus": "agotado"
   },
   {
     "id": "nuevo-076",

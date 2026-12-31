@@ -1149,7 +1149,8 @@
     "priceNote": "",
     "image": "assets/products/nuevos/ficha-46-1.jpg",
     "secondImage": "assets/products/nuevos/ficha-46-2.jpg",
-    "page": 46
+    "page": 46,
+    "stockStatus": "agotado"
   },
   {
     "id": "ficha-47",
@@ -1576,7 +1577,8 @@
     "priceNote": "",
     "image": "assets/products/nuevos/ficha-90-1.png",
     "secondImage": null,
-    "page": 90
+    "page": 90,
+    "stockStatus": "disponible"
   },
   {
     "id": "ficha-91",

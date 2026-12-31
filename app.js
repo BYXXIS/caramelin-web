@@ -81,6 +81,7 @@ async function initializeStore() {
   const grid = document.querySelector("#product-grid");
   const search = document.querySelector("#search");
   const categoryFilters = document.querySelector("#category-filters");
+  const soldOutTeaser = document.querySelector("#sold-out-teaser");
   const catalogResults = document.querySelector("#catalog-results");
   const whatsappChoice = document.querySelector("#whatsapp-choice");
   const productDetail = document.querySelector("#product-detail-dialog");
@@ -219,8 +220,34 @@ async function initializeStore() {
   document.querySelector("#photo-zoom-close").addEventListener("click", () => photoZoom.close());
   photoZoom.addEventListener("click", event => { if (event.target === photoZoom) photoZoom.close(); });
   document.querySelector("#detail-add").addEventListener("click", () => { add(detailProductId, detailQuantity); productDetail.close(); });
+  soldOutTeaser.addEventListener("click", event => {
+    const productButton = event.target.closest("[data-preview-product]");
+    if (productButton) {
+      openProductDetail(productButton.dataset.previewProduct);
+      return;
+    }
+    if (event.target.closest("[data-show-sold-out]")) {
+      activeCategory = "Agotados";
+      renderCategoryFilters();
+      renderProducts();
+      categoryFilters.querySelector('[data-category="Agotados"]')?.focus({ preventScroll: true });
+    }
+  });
+  function renderSoldOutTeaser() {
+    const soldOutProducts = PRODUCTS.filter(product => product.soldOut);
+    soldOutTeaser.hidden = soldOutProducts.length === 0;
+    if (!soldOutProducts.length) {
+      soldOutTeaser.innerHTML = "";
+      return;
+    }
+    const previewItems = soldOutProducts.slice(0, 3).map(product =>
+      `<button class="sold-out-preview-item" type="button" data-preview-product="${escapeAttr(product.id)}" aria-label="Ver ${escapeAttr(product.name)}, agotado" title="${escapeAttr(product.name)}"><img src="${escapeAttr(product.image)}" alt="" loading="lazy"><span>AGOTADO</span></button>`
+    ).join("");
+    soldOutTeaser.innerHTML = `<div class="sold-out-teaser-copy"><span class="sold-out-teaser-icon" aria-hidden="true">!</span><span><strong>${soldOutProducts.length} agotados</strong><small>Algunos productos no están disponibles</small></span></div><div class="sold-out-preview-items">${previewItems}</div><button class="sold-out-teaser-link" type="button" data-show-sold-out>Ver todos <span aria-hidden="true">→</span></button>`;
+  }
   function renderCategoryFilters() {
     if (activeCategory === "Novedades" && !PRODUCTS.some(product => !product.soldOut && isNewProduct(product))) activeCategory = "Disponibles";
+    renderSoldOutTeaser();
     const categories = [
       "Disponibles",
       "Agotados",

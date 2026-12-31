@@ -241,9 +241,9 @@ async function initializeStore() {
       return;
     }
     const previewItems = soldOutProducts.slice(0, 3).map(product =>
-      `<button class="sold-out-preview-item" type="button" data-preview-product="${escapeAttr(product.id)}" aria-label="Ver ${escapeAttr(product.name)}, agotado" title="${escapeAttr(product.name)}"><img src="${escapeAttr(product.image)}" alt="" loading="lazy"><span>AGOTADO</span></button>`
+      `<button class="sold-out-preview-item" type="button" data-preview-product="${escapeAttr(product.id)}" aria-label="Ver ${escapeAttr(product.name)}, agotado" title="${escapeAttr(product.name)}"><img src="${escapeAttr(product.image)}" alt="" loading="lazy"><span class="sold-out-preview-info"><strong>${escapeHtml(product.name)}</strong><small><i aria-hidden="true"></i> Agotado</small></span></button>`
     ).join("");
-    soldOutTeaser.innerHTML = `<div class="sold-out-teaser-copy"><span class="sold-out-teaser-icon" aria-hidden="true">!</span><span><strong>${soldOutProducts.length} agotados</strong><small>Algunos productos no están disponibles</small></span></div><div class="sold-out-preview-items">${previewItems}</div><button class="sold-out-teaser-link" type="button" data-show-sold-out>Ver todos <span aria-hidden="true">→</span></button>`;
+    soldOutTeaser.innerHTML = `<div class="sold-out-teaser-copy"><span class="sold-out-teaser-icon" aria-hidden="true">!</span><span><strong>${soldOutProducts.length} agotados</strong><small>Productos sin stock por ahora</small></span></div><div class="sold-out-preview-items">${previewItems}</div><button class="sold-out-teaser-link" type="button" data-show-sold-out>Ver los ${soldOutProducts.length} <span aria-hidden="true">→</span></button>`;
   }
   function renderCategoryFilters() {
     if (activeCategory === "Novedades" && !PRODUCTS.some(product => !product.soldOut && isNewProduct(product))) activeCategory = "Disponibles";
